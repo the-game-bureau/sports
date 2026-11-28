@@ -103,7 +103,7 @@
       ]
     },
     "lsu": {
-      "record": "6-5",
+      "record": "7-5",
       "nextGame": {
         "homeAway": "away",
         "opponent": "Arkansas Razorbacks",
@@ -118,34 +118,34 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Saturday morning road game in Fayetteville, Arkansas. A quarter to twelve our time, on the SEC Network. It is the last game of the regular season, and the winner keeps the Golden Boot, the trophy these two teams play for every year. LSU has won six games and lost five, and the Tigers have lost three in a row. Receiver Winston Watkins will not play. Arkansas has won four games and lost seven."
+        "note": "This game has been played. LSU won 25-10 on Saturday morning in Fayetteville, Arkansas, and kept the Golden Boot, the trophy these two teams play for every year. Dilin Jones ran for 184 yards and two touchdowns. The Tigers finished the regular season with seven wins and five losses, so LSU is going to a bowl game. Which bowl it is, and who they play, is announced on Sunday, December 6."
       },
       "lastGame": {
-        "result": "L",
-        "teamScore": 13,
-        "opponentScore": 27,
-        "opponent": "Tennessee Volunteers",
-        "date": "2026-11-21",
-        "utc": "2026-11-21T20:30Z"
+        "result": "W",
+        "teamScore": 25,
+        "opponentScore": 10,
+        "opponent": "Arkansas Razorbacks",
+        "date": "2026-11-28",
+        "utc": "2026-11-28T17:45Z"
       },
       "news": [
         {
-          "id": "71fe5acb0c5b",
+          "id": "c7a7c748183d",
           "teamId": "lsu",
-          "headline": "Winston Watkins will not play at Arkansas",
-          "summary": "LSU's second-leading receiver was ruled out Friday night for Saturday's game. He has 41 catches this season, and the Tigers had trouble throwing the ball without him last week at Tennessee.",
-          "date": "2026-11-27",
-          "source": "Tiger Rag",
-          "url": "https://www.tigerrag.com/lsu-wide-receiver-winston-watkins-jr-ruled-out-vs-arkansas/"
+          "headline": "LSU beats Arkansas 25-10 and keeps the Golden Boot",
+          "summary": "LSU won Saturday in Fayetteville to finish the regular season with seven wins and five losses. The Golden Boot, the trophy the two schools play for every year, stays in Baton Rouge.",
+          "date": "2026-11-28",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/recap?gameId=401856758"
         },
         {
-          "id": "342ad19201ef",
+          "id": "c85d15c436c6",
           "teamId": "lsu",
-          "headline": "A judge turns down the SEC in its fight with LSU",
-          "summary": "A federal judge said no to the league's request for an emergency order against LSU. The SEC's school presidents still plan to meet on December 3 and vote on whether to put LSU out of the conference.",
-          "date": "2026-11-25",
-          "source": "Sports Illustrated",
-          "url": "https://www.si.com/college/lsu/football/the-sec-s-path-to-remove-lsu-just-got-trickier"
+          "headline": "Dilin Jones runs for 184 yards and reaches 1,000",
+          "summary": "Jones carried the ball 23 times for 184 yards at Arkansas and scored two touchdowns. He is the first LSU running back since 2021 to run for 1,000 yards in a season.",
+          "date": "2026-11-28",
+          "source": "The Reveille",
+          "url": "https://lsureveille.com/294755/sports/lsu-football-salvages-win-over-arkansas-to-cap-otherwise-difficult-november-regular-season/"
         },
         {
           "id": "2ba3fc56b75a",
@@ -222,7 +222,8 @@
         "date": "2026-12-04",
         "venue": "Butch Stoker Stadium",
         "city": "Alexandria, LA",
-        "note": "Semifinal of the state playoffs, Friday in Alexandria. The kickoff time has not been announced yet. It is a long drive — Alexandria is in the middle of the state, about three and a half hours from New Orleans. Brother Martin has won nine games and lost three after upsetting St. Augustine 28-27. Alexandria has won eleven games and lost one. The winner plays for the state title at the Superdome on Saturday, December 12, at noon."
+        "note": "Semifinal of the state playoffs, Friday night in Alexandria. Kickoff is at seven o'clock. It is a long drive — Alexandria is in the middle of the state, about three and a half hours from New Orleans. Brother Martin has won nine games and lost three after upsetting St. Augustine 28-27. Alexandria has won eleven games and lost one. The winner plays for the state title at the Superdome on Saturday, December 12, at noon.",
+        "time": "7:00 PM"
       },
       "lastGame": {
         "result": "W",

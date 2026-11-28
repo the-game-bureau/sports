@@ -7,6 +7,24 @@
   },
   "items": [
     {
+      "id": "342ad19201ef",
+      "teamId": "lsu",
+      "headline": "A judge turns down the SEC in its fight with LSU",
+      "summary": "A federal judge said no to the league's request for an emergency order against LSU. The SEC's school presidents still plan to meet on December 3 and vote on whether to put LSU out of the conference.",
+      "date": "2026-11-25",
+      "source": "Sports Illustrated",
+      "url": "https://www.si.com/college/lsu/football/the-sec-s-path-to-remove-lsu-just-got-trickier"
+    },
+    {
+      "id": "71fe5acb0c5b",
+      "teamId": "lsu",
+      "headline": "Winston Watkins will not play at Arkansas",
+      "summary": "LSU's second-leading receiver was ruled out Friday night for Saturday's game. He has 41 catches this season, and the Tigers had trouble throwing the ball without him last week at Tennessee.",
+      "date": "2026-11-27",
+      "source": "Tiger Rag",
+      "url": "https://www.tigerrag.com/lsu-wide-receiver-winston-watkins-jr-ruled-out-vs-arkansas/"
+    },
+    {
       "id": "f192884abe40",
       "teamId": "brother-martin",
       "headline": "St. Augustine beat Holy Cross 47-7 to reach Friday",
