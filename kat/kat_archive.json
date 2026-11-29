@@ -2,10 +2,28 @@
   "meta": {
     "title": "Older Stories",
     "byline": "by Kevin Kolb",
-    "updated": "2026-11-28",
+    "updated": "2026-11-29",
     "note": "Stories that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "8659924f052c",
+      "teamId": "tulane",
+      "headline": "Tulane beats North Texas 28-24 and makes a bowl",
+      "summary": "Trace Johnson threw four touchdown passes, and the last one, to Cameron Roberts with 2:13 left, put Tulane ahead for the first time. The Green Wave has won six games and lost five and is going to a bowl game for the fifth year in a row.",
+      "date": "2026-11-21",
+      "source": "Tulane Athletics",
+      "url": "https://tulanegreenwave.com/news/2026/11/21/fourth-quarter-comeback-leads-football-to-28-24-victory-over-north-texas"
+    },
+    {
+      "id": "c6d19f90c1c6",
+      "teamId": "tulane",
+      "headline": "Trace Johnson honored for his four touchdown passes",
+      "summary": "The American Conference put the freshman quarterback on its weekly honor roll Monday. He completed 17 of his 21 throws for 283 yards and four touchdowns in Saturday's comeback win over North Texas.",
+      "date": "2026-11-23",
+      "source": "Tulane Athletics",
+      "url": "https://tulanegreenwave.com/news/2026/11/23/footballs-trace-johnson-honored-by-the-american-conference"
+    },
     {
       "id": "342ad19201ef",
       "teamId": "lsu",

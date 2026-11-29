@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links and leagues live in kevin.json and are never touched.",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "teams": {
     "saints": {
       "record": "3-7",
@@ -105,20 +105,8 @@
     "lsu": {
       "record": "7-5",
       "nextGame": {
-        "homeAway": "away",
-        "opponent": "Arkansas Razorbacks",
-        "date": "2026-11-28",
-        "utc": "2026-11-28T17:45Z",
-        "time": "11:45 AM",
-        "venue": "Donald W. Reynolds Razorback Stadium",
-        "city": "Fayetteville, AR",
-        "tv": {
-          "name": "SEC Network",
-          "logo": "",
-          "url": "",
-          "note": "On YouTube TV"
-        },
-        "note": "This game has been played. LSU won 25-10 on Saturday morning in Fayetteville, Arkansas, and kept the Golden Boot, the trophy these two teams play for every year. Dilin Jones ran for 184 yards and two touchdowns. The Tigers finished the regular season with seven wins and five losses, so LSU is going to a bowl game. Which bowl it is, and who they play, is announced on Sunday, December 6."
+        "label": "Bowl game — not picked yet",
+        "note": "The regular season is over. LSU won seven games and lost five, so the Tigers are going to a bowl game. Which bowl it is, and who they play, is announced on Sunday, December 6."
       },
       "lastGame": {
         "result": "W",
@@ -159,32 +147,38 @@
       ]
     },
     "tulane": {
-      "record": "6-5",
+      "record": "6-6",
       "nextGame": {
-        "homeAway": "away",
-        "opponent": "South Florida Bulls",
-        "date": "2026-11-28",
-        "utc": "2026-11-28T20:30Z",
-        "time": "2:30 PM",
-        "venue": "Raymond James Stadium",
-        "city": "Tampa, FL",
-        "tv": {
-          "name": "ESPN+",
-          "logo": "images/espnplus.webp",
-          "url": "",
-          "note": "On ESPN Unlimited (comes with YouTube TV)"
-        },
-        "note": "Saturday afternoon road game in Tampa, Florida. Half past two our time. The game is on ESPN+, which comes with YouTube TV at no extra charge, so it plays in the ESPN app instead of the channel list. It is the last game of the regular season. Tulane beat North Texas on Saturday to reach six wins and five losses, so the Green Wave is going to a bowl game. South Florida has won six games and lost five."
+        "label": "Bowl game — not picked yet",
+        "note": "The regular season is over. Tulane won six games and lost six after losing at South Florida 34-24. Six wins is enough to play in a bowl game, but there are more teams than there are spots, so the Green Wave has to wait and see. The bowl matchups are announced on Sunday, December 6."
       },
       "lastGame": {
-        "result": "W",
-        "teamScore": 28,
-        "opponentScore": 24,
-        "opponent": "North Texas Mean Green",
-        "date": "2026-11-21",
-        "utc": "2026-11-21T17:00Z"
+        "result": "L",
+        "teamScore": 24,
+        "opponentScore": 34,
+        "opponent": "South Florida Bulls",
+        "date": "2026-11-28",
+        "utc": "2026-11-28T20:30Z"
       },
       "news": [
+        {
+          "id": "96cec3db6177",
+          "teamId": "tulane",
+          "headline": "South Florida beats Tulane 34-24",
+          "summary": "Tulane led 24-17 early in the third quarter on Saturday in Tampa, then did not score again. South Florida went ahead on a field goal and finished it off when Zavier Hamilton caught a Tulane pass and ran it back 62 yards for a touchdown.",
+          "date": "2026-11-28",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/game/_/gameId/401862839"
+        },
+        {
+          "id": "d8a6168c192f",
+          "teamId": "tulane",
+          "headline": "Jaylin Lucas runs 75 yards for a touchdown",
+          "summary": "Lucas broke loose for a 75-yard touchdown run in the last seconds of the first quarter at South Florida. He had 104 yards running and 64 more catching the ball, the most of any Tulane player.",
+          "date": "2026-11-28",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401862839"
+        },
         {
           "id": "171030328180",
           "teamId": "tulane",
@@ -193,24 +187,6 @@
           "date": "2026-11-24",
           "source": "Crescent City Sports",
           "url": "https://crescentcitysports.com/tulanes-chris-forestier-nominated-broyles-award/"
-        },
-        {
-          "id": "c6d19f90c1c6",
-          "teamId": "tulane",
-          "headline": "Trace Johnson honored for his four touchdown passes",
-          "summary": "The American Conference put the freshman quarterback on its weekly honor roll Monday. He completed 17 of his 21 throws for 283 yards and four touchdowns in Saturday's comeback win over North Texas.",
-          "date": "2026-11-23",
-          "source": "Tulane Athletics",
-          "url": "https://tulanegreenwave.com/news/2026/11/23/footballs-trace-johnson-honored-by-the-american-conference"
-        },
-        {
-          "id": "8659924f052c",
-          "teamId": "tulane",
-          "headline": "Tulane beats North Texas 28-24 and makes a bowl",
-          "summary": "Trace Johnson threw four touchdown passes, and the last one, to Cameron Roberts with 2:13 left, put Tulane ahead for the first time. The Green Wave has won six games and lost five and is going to a bowl game for the fifth year in a row.",
-          "date": "2026-11-21",
-          "source": "Tulane Athletics",
-          "url": "https://tulanegreenwave.com/news/2026/11/21/fourth-quarter-comeback-leads-football-to-28-24-victory-over-north-texas"
         }
       ]
     },
