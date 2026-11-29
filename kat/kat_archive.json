@@ -7,6 +7,51 @@
   },
   "items": [
     {
+      "id": "844d596c70a5",
+      "teamId": "saints",
+      "headline": "Three more Saints may miss Sunday's game",
+      "summary": "Tight end Noah Fant, Taliese Fuaga and Asim Richards are all listed as a question mark for the game at Cincinnati. Juwan Johnson is already ruled out, so the Saints could be thin at tight end.",
+      "date": "2026-11-27",
+      "source": "Canal Street Chronicles",
+      "url": "https://www.canalstreetchronicles.com/new-orleans-saints-injuries/118633/fridays-final-saints-vs-bengals-injury-report-3-players-questionable-one-ruled-out"
+    },
+    {
+      "id": "06e785ef7ad0",
+      "teamId": "saints",
+      "headline": "Juwan Johnson is out for Sunday's game",
+      "summary": "The Saints ruled the tight end out on Friday. He has a hurt hamstring and a hurt wrist and has not practiced all week. Center Erik McCoy is cleared to play.",
+      "date": "2026-11-27",
+      "source": "NewOrleansSaints.com",
+      "url": "https://www.neworleanssaints.com/news/injury-report-cincinnati-bengals-vs-new-orleans-saints-2026-nfl-week-12-friday"
+    },
+    {
+      "id": "cc904aa0a419",
+      "teamId": "saints",
+      "headline": "Erik McCoy practices full, Juwan Johnson still out",
+      "summary": "The Saints center took a full practice on Thursday, his first since he hurt his biceps against Cleveland on November 8. Tight end Juwan Johnson missed practice again with a hurt hamstring and a hurt wrist, three days before the game at Cincinnati.",
+      "date": "2026-11-26",
+      "source": "NewOrleansSaints.com",
+      "url": "https://www.neworleanssaints.com/news/injury-report-cincinnati-bengals-vs-new-orleans-saints-2026-nfl-week-12-thursday"
+    },
+    {
+      "id": "1c60b646ad2b",
+      "teamId": "florida",
+      "headline": "Vernell Brown is done for the season",
+      "summary": "Florida said Tuesday that receiver Vernell Brown will have surgery on his right knee and will not play again this year. He hurt the knee against Ole Miss in late September and has missed the last seven games.",
+      "date": "2026-11-24",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50586755/no-20-florida-shuts-wr-vernell-brown-season-ending-knee-surgery"
+    },
+    {
+      "id": "171030328180",
+      "teamId": "tulane",
+      "headline": "Tulane coach Chris Forestier up for a national award",
+      "summary": "Forestier runs Tulane's kicking and punting teams, and he is one of 60 assistant coaches in the country nominated for the Broyles Award. Tulane has blocked four kicks this season, more than any other team in its league.",
+      "date": "2026-11-24",
+      "source": "Crescent City Sports",
+      "url": "https://crescentcitysports.com/tulanes-chris-forestier-nominated-broyles-award/"
+    },
+    {
       "id": "8659924f052c",
       "teamId": "tulane",
       "headline": "Tulane beats North Texas 28-24 and makes a bowl",

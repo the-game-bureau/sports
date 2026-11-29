@@ -7,6 +7,60 @@
   },
   "items": [
     {
+      "id": "844d596c70a5",
+      "teamId": "saints",
+      "headline": "Three more Saints may miss Sunday's game",
+      "summary": "Tight end Noah Fant, Taliese Fuaga and Asim Richards are all listed as a question mark for the game at Cincinnati. Juwan Johnson is already ruled out, so the Saints could be thin at tight end.",
+      "date": "2026-11-27",
+      "source": "Canal Street Chronicles",
+      "url": "https://www.canalstreetchronicles.com/new-orleans-saints-injuries/118633/fridays-final-saints-vs-bengals-injury-report-3-players-questionable-one-ruled-out"
+    },
+    {
+      "id": "06e785ef7ad0",
+      "teamId": "saints",
+      "headline": "Juwan Johnson is out for Sunday's game",
+      "summary": "The Saints ruled the tight end out on Friday. He has a hurt hamstring and a hurt wrist and has not practiced all week. Center Erik McCoy is cleared to play.",
+      "date": "2026-11-27",
+      "source": "NewOrleansSaints.com",
+      "url": "https://www.neworleanssaints.com/news/injury-report-cincinnati-bengals-vs-new-orleans-saints-2026-nfl-week-12-friday"
+    },
+    {
+      "id": "cc904aa0a419",
+      "teamId": "saints",
+      "headline": "Erik McCoy practices full, Juwan Johnson still out",
+      "summary": "The Saints center took a full practice on Thursday, his first since he hurt his biceps against Cleveland on November 8. Tight end Juwan Johnson missed practice again with a hurt hamstring and a hurt wrist, three days before the game at Cincinnati.",
+      "date": "2026-11-26",
+      "source": "NewOrleansSaints.com",
+      "url": "https://www.neworleanssaints.com/news/injury-report-cincinnati-bengals-vs-new-orleans-saints-2026-nfl-week-12-thursday"
+    },
+    {
+      "id": "7d638f97e06e",
+      "teamId": "yankees",
+      "headline": "Baseball could shut down on December 1",
+      "summary": "The contract between the team owners and the players ends Tuesday night, and on Wednesday the owners asked a court to rule that shutting the players out would be legal. While a shutdown lasts no team can sign or trade anyone, so the Yankees would have to stop making moves.",
+      "date": "2026-11-25",
+      "source": "Associated Press",
+      "url": "https://www.tsn.ca/mlb/article/major-league-baseball-sues-players-union-asking-court-to-declare-lockout-is-legal/"
+    },
+    {
+      "id": "1c60b646ad2b",
+      "teamId": "florida",
+      "headline": "Vernell Brown is done for the season",
+      "summary": "Florida said Tuesday that receiver Vernell Brown will have surgery on his right knee and will not play again this year. He hurt the knee against Ole Miss in late September and has missed the last seven games.",
+      "date": "2026-11-24",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50586755/no-20-florida-shuts-wr-vernell-brown-season-ending-knee-surgery"
+    },
+    {
+      "id": "171030328180",
+      "teamId": "tulane",
+      "headline": "Tulane coach Chris Forestier up for a national award",
+      "summary": "Forestier runs Tulane's kicking and punting teams, and he is one of 60 assistant coaches in the country nominated for the Broyles Award. Tulane has blocked four kicks this season, more than any other team in its league.",
+      "date": "2026-11-24",
+      "source": "Crescent City Sports",
+      "url": "https://crescentcitysports.com/tulanes-chris-forestier-nominated-broyles-award/"
+    },
+    {
       "id": "e6b95016903a",
       "teamId": "yankees",
       "headline": "The Yankees hire Brandon Hyde as bench coach",
@@ -4451,60 +4505,6 @@
       "date": "2026-08-31",
       "source": "Burnt Orange Nation",
       "url": "https://www.burntorangenation.com/texas-longhorns-football/104088/texas-longhorns-specialists-jeff-banks"
-    },
-    {
-      "id": "ad84be4f442f",
-      "teamId": "texas",
-      "headline": "Two hurt Texas linemen return to practice",
-      "summary": "Left tackle Trevor Goosby and lineman Laurence Seymore both practiced on Monday. Coach Steve Sarkisian said they both looked really good, but he did not say whether they will play Saturday.",
-      "date": "2026-08-31",
-      "source": "Sports Illustrated",
-      "url": "https://www.si.com/college/texas/football/trevor-goosby-injury-update-before-texas-longhorns-season-opener"
-    },
-    {
-      "id": "3aa4508421b4",
-      "teamId": "yankees",
-      "headline": "Aaron Judge could be back in the lineup September 8",
-      "summary": "Manager Aaron Boone said Monday night that Judge might play when the Yankees get home to face Colorado on September 8. Judge has not played since May 31 because of a cracked rib.",
-      "date": "2026-08-31",
-      "source": "ESPN",
-      "url": "https://www.espn.com/mlb/story/_/id/49789903/aaron-judge-return-new-york-yankees-lineup-sept-8"
-    },
-    {
-      "id": "3301700a0a14",
-      "teamId": "saints",
-      "headline": "Daniel Carlson will be the Saints kicker",
-      "summary": "The Saints kept Carlson for the job after he signed only days before the last preseason game. He kicked the 53-yard field goal that beat Dallas, and coach Kellen Moore said Carlson will do a great job.",
-      "date": "2026-08-31",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/kicker-daniel-carlson-made-most-of-limited-preseason-time-with-new-orleans-saints"
-    },
-    {
-      "id": "98771e1b705e",
-      "teamId": "yankees",
-      "headline": "Yankees claim relief pitcher John Schreiber",
-      "summary": "New York claimed the right-hander off waivers from Kansas City on Monday. He got in before the deadline, so he can pitch for the Yankees in the playoffs.",
-      "date": "2026-08-31",
-      "source": "MLB.com",
-      "url": "https://www.mlb.com/news/yankees-claim-john-schreiber-off-waivers"
-    },
-    {
-      "id": "73e2f66277cf",
-      "teamId": "yankees",
-      "headline": "Angels beat Yankees 10-1",
-      "summary": "New York made three errors Monday night in Anaheim and lost the first game of the series. Spencer Jones hit a home run for the only Yankees run.",
-      "date": "2026-08-31",
-      "source": "ESPN",
-      "url": "https://www.espn.com/mlb/recap?gameId=401816756"
-    },
-    {
-      "id": "db576a7ea482",
-      "teamId": "saints",
-      "headline": "Saints claim two linemen off waivers",
-      "summary": "New Orleans added defensive tackle Colby Wooden from the Colts and offensive tackle Mason Murphy from the Bears on Monday. Both had been let go by their old teams in the league-wide cuts on Sunday.",
-      "date": "2026-08-31",
-      "source": "Crescent City Sports",
-      "url": "https://crescentcitysports.com/saints-claim-two-off-waivers-recently-released-players-join-new-teams/"
     }
   ]
 }

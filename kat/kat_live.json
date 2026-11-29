@@ -3,7 +3,7 @@
   "updated": "2026-11-29",
   "teams": {
     "saints": {
-      "record": "3-7",
+      "record": "3-8",
       "nextGame": {
         "homeAway": "away",
         "opponent": "Cincinnati Bengals",
@@ -18,43 +18,43 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Sunday road game at Cincinnati. Noon our time, on Channel 4. The Saints have won three games and lost seven after losing at Chicago 21-13. Tight end Juwan Johnson will not play, and three more players may not either. Cincinnati has the best passing offense in the league."
+        "note": "Sunday road game at Cincinnati. That game is over: the Saints lost 19-9 in the rain. New Orleans has now won three games and lost eight. Next Sunday, December 6, the Saints are home in the Superdome against Green Bay at noon on Channel 8."
       },
       "lastGame": {
         "result": "L",
-        "teamScore": 13,
-        "opponentScore": 21,
-        "opponent": "Chicago Bears",
-        "date": "2026-11-22",
-        "utc": "2026-11-22T18:00Z"
+        "teamScore": 9,
+        "opponentScore": 19,
+        "opponent": "Cincinnati Bengals",
+        "date": "2026-11-29",
+        "utc": "2026-11-29T18:00Z"
       },
       "news": [
         {
-          "id": "844d596c70a5",
           "teamId": "saints",
-          "headline": "Three more Saints may miss Sunday's game",
-          "summary": "Tight end Noah Fant, Taliese Fuaga and Asim Richards are all listed as a question mark for the game at Cincinnati. Juwan Johnson is already ruled out, so the Saints could be thin at tight end.",
-          "date": "2026-11-27",
-          "source": "Canal Street Chronicles",
-          "url": "https://www.canalstreetchronicles.com/new-orleans-saints-injuries/118633/fridays-final-saints-vs-bengals-injury-report-3-players-questionable-one-ruled-out"
+          "id": "76dd9582a866",
+          "headline": "Cincinnati beats the Saints 19-9",
+          "summary": "The Saints lost in the rain at Cincinnati on Sunday afternoon. It is three losses in a row, and New Orleans has now won three games and lost eight.",
+          "date": "2026-11-29",
+          "source": "NewOrleansSaints.com",
+          "url": "https://www.neworleanssaints.com/news/cincinnati-bengals-vs-new-orleans-saints-2026-week-12-game-recap"
         },
         {
-          "id": "06e785ef7ad0",
           "teamId": "saints",
-          "headline": "Juwan Johnson is out for Sunday's game",
-          "summary": "The Saints ruled the tight end out on Friday. He has a hurt hamstring and a hurt wrist and has not practiced all week. Center Erik McCoy is cleared to play.",
-          "date": "2026-11-27",
-          "source": "NewOrleansSaints.com",
-          "url": "https://www.neworleanssaints.com/news/injury-report-cincinnati-bengals-vs-new-orleans-saints-2026-nfl-week-12-friday"
+          "id": "29ba8ade2f18",
+          "headline": "Tyler Shough hurts his throwing shoulder",
+          "summary": "The Saints quarterback hurt his right shoulder diving on a run and came off early in the second half. Spencer Rattler took over for a drive, then Shough went back in and threw a touchdown pass in the last minute.",
+          "date": "2026-11-29",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/tyler-shough-injury-deals-another-205514835.html"
         },
         {
-          "id": "cc904aa0a419",
           "teamId": "saints",
-          "headline": "Erik McCoy practices full, Juwan Johnson still out",
-          "summary": "The Saints center took a full practice on Thursday, his first since he hurt his biceps against Cleveland on November 8. Tight end Juwan Johnson missed practice again with a hurt hamstring and a hurt wrist, three days before the game at Cincinnati.",
-          "date": "2026-11-26",
-          "source": "NewOrleansSaints.com",
-          "url": "https://www.neworleanssaints.com/news/injury-report-cincinnati-bengals-vs-new-orleans-saints-2026-nfl-week-12-thursday"
+          "id": "6c08a8926a0b",
+          "headline": "The Saints missed on all four fourth-down tries",
+          "summary": "New Orleans went for it on fourth down four times at Cincinnati and did not make a single one. The Saints gained more yards than the Bengals, 313 to 261, and still scored only nine points.",
+          "date": "2026-11-29",
+          "source": "Local 12",
+          "url": "https://local12.com/sports/bengals/defense-stops-saints-four-times-on-4th-down-leads-bengals-to-19-9-win"
         }
       ]
     },
@@ -74,6 +74,15 @@
       },
       "news": [
         {
+          "teamId": "florida",
+          "id": "7090ce4a7675",
+          "headline": "Sumrall sets the plan for Florida's bowl game",
+          "summary": "The Gators get fifteen practices before their bowl game, and Coach Jon Sumrall said he will use them to bring the freshmen along. He will also sit down with every player next week to talk about next season.",
+          "date": "2026-11-28",
+          "source": "The Gainesville Sun",
+          "url": "https://sports.yahoo.com/college-football/articles/florida-football-coach-jon-sumrall-160255109.html"
+        },
+        {
           "id": "347cfdb4c671",
           "teamId": "florida",
           "headline": "Florida beats Florida State 26-10",
@@ -90,15 +99,6 @@
           "date": "2026-11-27",
           "source": "WPBF",
           "url": "https://www.wpbf.com/article/jadan-baugh-helps-florida-beat-florida-state-26-10/74553104"
-        },
-        {
-          "id": "1c60b646ad2b",
-          "teamId": "florida",
-          "headline": "Vernell Brown is done for the season",
-          "summary": "Florida said Tuesday that receiver Vernell Brown will have surgery on his right knee and will not play again this year. He hurt the knee against Ole Miss in late September and has missed the last seven games.",
-          "date": "2026-11-24",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50586755/no-20-florida-shuts-wr-vernell-brown-season-ending-knee-surgery"
         }
       ]
     },
@@ -162,6 +162,15 @@
       },
       "news": [
         {
+          "teamId": "tulane",
+          "id": "2ed47e0b91e6",
+          "headline": "Will Hall says Tulane has to win its bowl game",
+          "summary": "The Tulane coach said after the South Florida loss that he is looking forward to the bowl practices and that the Green Wave has to win the game. He said it has been a while since Tulane won one.",
+          "date": "2026-11-29",
+          "source": "Tulane Green Wave On SI",
+          "url": "https://www.si.com/college/tulane/news/tulane-s-hall-speaks-to-loss-to-usf-bowl-possibilities-01m8jm6mrx9v"
+        },
+        {
           "id": "96cec3db6177",
           "teamId": "tulane",
           "headline": "South Florida beats Tulane 34-24",
@@ -178,15 +187,6 @@
           "date": "2026-11-28",
           "source": "ESPN",
           "url": "https://www.espn.com/college-football/boxscore/_/gameId/401862839"
-        },
-        {
-          "id": "171030328180",
-          "teamId": "tulane",
-          "headline": "Tulane coach Chris Forestier up for a national award",
-          "summary": "Forestier runs Tulane's kicking and punting teams, and he is one of 60 assistant coaches in the country nominated for the Broyles Award. Tulane has blocked four kicks this season, more than any other team in its league.",
-          "date": "2026-11-24",
-          "source": "Crescent City Sports",
-          "url": "https://crescentcitysports.com/tulanes-chris-forestier-nominated-broyles-award/"
         }
       ]
     }
