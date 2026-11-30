@@ -2,10 +2,28 @@
   "meta": {
     "title": "Older Stories",
     "byline": "by Kevin Kolb",
-    "updated": "2026-11-29",
+    "updated": "2026-11-30",
     "note": "Stories that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "teamId": "saints",
+      "id": "6c08a8926a0b",
+      "headline": "The Saints missed on all four fourth-down tries",
+      "summary": "New Orleans went for it on fourth down four times at Cincinnati and did not make a single one. The Saints gained more yards than the Bengals, 313 to 261, and still scored only nine points.",
+      "date": "2026-11-29",
+      "source": "Local 12",
+      "url": "https://local12.com/sports/bengals/defense-stops-saints-four-times-on-4th-down-leads-bengals-to-19-9-win"
+    },
+    {
+      "id": "84ea5c142ae2",
+      "teamId": "florida",
+      "headline": "Jadan Baugh runs for 1,000 yards again",
+      "summary": "Baugh ran for 77 yards and a touchdown against Florida State and finished the season with 1,057. He is the first Florida running back ever to run for 1,000 yards two years in a row.",
+      "date": "2026-11-27",
+      "source": "WPBF",
+      "url": "https://www.wpbf.com/article/jadan-baugh-helps-florida-beat-florida-state-26-10/74553104"
+    },
     {
       "id": "844d596c70a5",
       "teamId": "saints",
@@ -25,6 +43,15 @@
       "url": "https://www.neworleanssaints.com/news/injury-report-cincinnati-bengals-vs-new-orleans-saints-2026-nfl-week-12-friday"
     },
     {
+      "id": "71fe5acb0c5b",
+      "teamId": "lsu",
+      "headline": "Winston Watkins will not play at Arkansas",
+      "summary": "LSU's second-leading receiver was ruled out Friday night for Saturday's game. He has 41 catches this season, and the Tigers had trouble throwing the ball without him last week at Tennessee.",
+      "date": "2026-11-27",
+      "source": "Tiger Rag",
+      "url": "https://www.tigerrag.com/lsu-wide-receiver-winston-watkins-jr-ruled-out-vs-arkansas/"
+    },
+    {
       "id": "cc904aa0a419",
       "teamId": "saints",
       "headline": "Erik McCoy practices full, Juwan Johnson still out",
@@ -32,6 +59,42 @@
       "date": "2026-11-26",
       "source": "NewOrleansSaints.com",
       "url": "https://www.neworleanssaints.com/news/injury-report-cincinnati-bengals-vs-new-orleans-saints-2026-nfl-week-12-thursday"
+    },
+    {
+      "id": "2ba3fc56b75a",
+      "teamId": "lsu",
+      "headline": "The SEC will vote next week on removing LSU",
+      "summary": "The conference has sued LSU over players it tried to put on its rosters after those players had signed professional contracts, and its schools will meet December 3 to vote on whether LSU can stay in the SEC. LSU asked a judge Tuesday to throw the lawsuit out.",
+      "date": "2026-11-25",
+      "source": "Fox 8 (WVUE)",
+      "url": "https://www.fox8live.com/2026/11/25/lsu-files-motion-dismiss-sec-lawsuit/"
+    },
+    {
+      "id": "342ad19201ef",
+      "teamId": "lsu",
+      "headline": "A judge turns down the SEC in its fight with LSU",
+      "summary": "A federal judge said no to the league's request for an emergency order against LSU. The SEC's school presidents still plan to meet on December 3 and vote on whether to put LSU out of the conference.",
+      "date": "2026-11-25",
+      "source": "Sports Illustrated",
+      "url": "https://www.si.com/college/lsu/football/the-sec-s-path-to-remove-lsu-just-got-trickier"
+    },
+    {
+      "id": "11162d790539",
+      "teamId": "saints",
+      "headline": "Erik McCoy and Taliese Fuaga are back at practice",
+      "summary": "The center and the right tackle both practiced Wednesday on light duty. They were hurt in the win over Cleveland on November 8 and have missed the last two games, and coach Kellen Moore said the team will see how the week goes before deciding whether they play Sunday.",
+      "date": "2026-11-25",
+      "source": "NewOrleansSaints.com",
+      "url": "https://www.neworleanssaints.com/news/new-orleans-saints-center-erik-mccoy-right-tackle-taliese-fuaga-return-to-practice-on-limited-basis-after-missing-last-two-games"
+    },
+    {
+      "id": "0cff5d522113",
+      "teamId": "saints",
+      "headline": "Juwan Johnson did not practice on Wednesday",
+      "summary": "The tight end sat out practice with a hurt hamstring and a hurt wrist, three days before the Saints play at Cincinnati. Six other Saints practiced, but on light duty, including center Erik McCoy and linebacker Pete Werner.",
+      "date": "2026-11-25",
+      "source": "NewOrleansSaints.com",
+      "url": "https://www.neworleanssaints.com/news/injury-report-cincinnati-bengals-vs-new-orleans-saints-2026-nfl-week-12-wednesday"
     },
     {
       "id": "1c60b646ad2b",
@@ -52,13 +115,13 @@
       "url": "https://crescentcitysports.com/tulanes-chris-forestier-nominated-broyles-award/"
     },
     {
-      "id": "8659924f052c",
-      "teamId": "tulane",
-      "headline": "Tulane beats North Texas 28-24 and makes a bowl",
-      "summary": "Trace Johnson threw four touchdown passes, and the last one, to Cameron Roberts with 2:13 left, put Tulane ahead for the first time. The Green Wave has won six games and lost five and is going to a bowl game for the fifth year in a row.",
-      "date": "2026-11-21",
-      "source": "Tulane Athletics",
-      "url": "https://tulanegreenwave.com/news/2026/11/21/fourth-quarter-comeback-leads-football-to-28-24-victory-over-north-texas"
+      "id": "f38d142eee56",
+      "teamId": "saints",
+      "headline": "Jahri Evans moves closer to the Hall of Fame",
+      "summary": "Evans played right guard for the Saints from 2006 to 2016 and went to the Pro Bowl six times. On Tuesday he was one of 52 players still in the running for the Hall of Fame, and that list gets cut to 25 in about two weeks.",
+      "date": "2026-11-24",
+      "source": "NewOrleansSaints.com",
+      "url": "https://www.neworleanssaints.com/news/jahri-evans-pro-football-hall-of-fame-fourth-bid-former-new-orleans-saints-guard"
     },
     {
       "id": "c6d19f90c1c6",
@@ -70,24 +133,6 @@
       "url": "https://tulanegreenwave.com/news/2026/11/23/footballs-trace-johnson-honored-by-the-american-conference"
     },
     {
-      "id": "342ad19201ef",
-      "teamId": "lsu",
-      "headline": "A judge turns down the SEC in its fight with LSU",
-      "summary": "A federal judge said no to the league's request for an emergency order against LSU. The SEC's school presidents still plan to meet on December 3 and vote on whether to put LSU out of the conference.",
-      "date": "2026-11-25",
-      "source": "Sports Illustrated",
-      "url": "https://www.si.com/college/lsu/football/the-sec-s-path-to-remove-lsu-just-got-trickier"
-    },
-    {
-      "id": "71fe5acb0c5b",
-      "teamId": "lsu",
-      "headline": "Winston Watkins will not play at Arkansas",
-      "summary": "LSU's second-leading receiver was ruled out Friday night for Saturday's game. He has 41 catches this season, and the Tigers had trouble throwing the ball without him last week at Tennessee.",
-      "date": "2026-11-27",
-      "source": "Tiger Rag",
-      "url": "https://www.tigerrag.com/lsu-wide-receiver-winston-watkins-jr-ruled-out-vs-arkansas/"
-    },
-    {
       "id": "47f0b0592e8f",
       "teamId": "lsu",
       "headline": "Kiffin says LSU keeps coming apart in the fourth quarter",
@@ -95,15 +140,6 @@
       "date": "2026-11-23",
       "source": "Louisiana Radio Network",
       "url": "https://louisianaradionetwork.com/2026/11/23/49002/"
-    },
-    {
-      "id": "210e255d55e2",
-      "teamId": "florida",
-      "headline": "Florida moves up to 20th in the country",
-      "summary": "The new Associated Press poll came out Sunday and Florida is 20th, up from 23rd. The win over Vanderbilt moved the Gators up three spots.",
-      "date": "2026-11-22",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/college-football-rankings-ap-top-25-poll-week-13-ucla-indiana-texas/"
     },
     {
       "id": "46d1a9fd00b3",
@@ -115,33 +151,6 @@
       "url": "https://floridagators.com/news/2026/11/23/football-graham-tabbed-sec-co-defensive-player-of-the-week"
     },
     {
-      "id": "11162d790539",
-      "teamId": "saints",
-      "headline": "Erik McCoy and Taliese Fuaga are back at practice",
-      "summary": "The center and the right tackle both practiced Wednesday on light duty. They were hurt in the win over Cleveland on November 8 and have missed the last two games, and coach Kellen Moore said the team will see how the week goes before deciding whether they play Sunday.",
-      "date": "2026-11-25",
-      "source": "NewOrleansSaints.com",
-      "url": "https://www.neworleanssaints.com/news/new-orleans-saints-center-erik-mccoy-right-tackle-taliese-fuaga-return-to-practice-on-limited-basis-after-missing-last-two-games"
-    },
-    {
-      "id": "f38d142eee56",
-      "teamId": "saints",
-      "headline": "Jahri Evans moves closer to the Hall of Fame",
-      "summary": "Evans played right guard for the Saints from 2006 to 2016 and went to the Pro Bowl six times. On Tuesday he was one of 52 players still in the running for the Hall of Fame, and that list gets cut to 25 in about two weeks.",
-      "date": "2026-11-24",
-      "source": "NewOrleansSaints.com",
-      "url": "https://www.neworleanssaints.com/news/jahri-evans-pro-football-hall-of-fame-fourth-bid-former-new-orleans-saints-guard"
-    },
-    {
-      "id": "0cff5d522113",
-      "teamId": "saints",
-      "headline": "Juwan Johnson did not practice on Wednesday",
-      "summary": "The tight end sat out practice with a hurt hamstring and a hurt wrist, three days before the Saints play at Cincinnati. Six other Saints practiced, but on light duty, including center Erik McCoy and linebacker Pete Werner.",
-      "date": "2026-11-25",
-      "source": "NewOrleansSaints.com",
-      "url": "https://www.neworleanssaints.com/news/injury-report-cincinnati-bengals-vs-new-orleans-saints-2026-nfl-week-12-wednesday"
-    },
-    {
       "id": "360b5314cdc4",
       "teamId": "saints",
       "headline": "Coach Moore says the close losses keep piling up",
@@ -149,6 +158,24 @@
       "date": "2026-11-23",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/the-new-orleans-saints-are-trying-to-turn-hard-lessons-into-wins"
+    },
+    {
+      "id": "02e2f102b264",
+      "teamId": "florida",
+      "headline": "Vernell Brown will miss the Florida State game",
+      "summary": "Coach Jon Sumrall said Monday night that the receiver's hurt knee will keep him out on Friday. It will be the eighth game Brown has missed this season.",
+      "date": "2026-11-23",
+      "source": "WRUF",
+      "url": "https://www.wruf.com/headlines/2026/11/23/jon-sumrall-vernell-brown-iii-ruled-out-vs-florida-state/"
+    },
+    {
+      "id": "210e255d55e2",
+      "teamId": "florida",
+      "headline": "Florida moves up to 20th in the country",
+      "summary": "The new Associated Press poll came out Sunday and Florida is 20th, up from 23rd. The win over Vanderbilt moved the Gators up three spots.",
+      "date": "2026-11-22",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/college-football/news/college-football-rankings-ap-top-25-poll-week-13-ucla-indiana-texas/"
     },
     {
       "id": "aa2f1c67035f",
@@ -169,15 +196,6 @@
       "url": "https://www.si.com/nfl/saints/onsi/kellen-moore-addresses-saints-offensive-struggles-after-bears-loss-01m82r83b541"
     },
     {
-      "id": "02e2f102b264",
-      "teamId": "florida",
-      "headline": "Vernell Brown will miss the Florida State game",
-      "summary": "Coach Jon Sumrall said Monday night that the receiver's hurt knee will keep him out on Friday. It will be the eighth game Brown has missed this season.",
-      "date": "2026-11-23",
-      "source": "WRUF",
-      "url": "https://www.wruf.com/headlines/2026/11/23/jon-sumrall-vernell-brown-iii-ruled-out-vs-florida-state/"
-    },
-    {
       "id": "09bb50a5b719",
       "teamId": "lsu",
       "headline": "Tennessee fined $250,000 for fans throwing things on the field",
@@ -194,6 +212,15 @@
       "date": "2026-11-22",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/chicago-bears-new-orleans-saints-2026-nfl-week-11-game-recap"
+    },
+    {
+      "id": "8659924f052c",
+      "teamId": "tulane",
+      "headline": "Tulane beats North Texas 28-24 and makes a bowl",
+      "summary": "Trace Johnson threw four touchdown passes, and the last one, to Cameron Roberts with 2:13 left, put Tulane ahead for the first time. The Green Wave has won six games and lost five and is going to a bowl game for the fifth year in a row.",
+      "date": "2026-11-21",
+      "source": "Tulane Athletics",
+      "url": "https://tulanegreenwave.com/news/2026/11/21/fourth-quarter-comeback-leads-football-to-28-24-victory-over-north-texas"
     },
     {
       "id": "82d48b0bed56",

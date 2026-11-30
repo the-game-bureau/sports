@@ -2,10 +2,37 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "by Kevin Kolb",
-    "updated": "2026-11-29",
+    "updated": "2026-11-30",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "teamId": "saints",
+      "id": "6c08a8926a0b",
+      "headline": "The Saints missed on all four fourth-down tries",
+      "summary": "New Orleans went for it on fourth down four times at Cincinnati and did not make a single one. The Saints gained more yards than the Bengals, 313 to 261, and still scored only nine points.",
+      "date": "2026-11-29",
+      "source": "Local 12",
+      "url": "https://local12.com/sports/bengals/defense-stops-saints-four-times-on-4th-down-leads-bengals-to-19-9-win"
+    },
+    {
+      "id": "8d29cc817759",
+      "teamId": "yankees",
+      "headline": "Jazz Chisholm leaves the Yankees for Toronto",
+      "summary": "The second baseman agreed on Friday to sign with the Toronto Blue Jays, a team in the Yankees' own division. He batted .231 for New York this season and stole 41 bases, the most of his career.",
+      "date": "2026-11-27",
+      "source": "MLB Trade Rumors",
+      "url": "https://www.mlbtraderumors.com/2026/11/blue-jays-nearing-deal-with-jazz-chisholm-jr.html"
+    },
+    {
+      "id": "84ea5c142ae2",
+      "teamId": "florida",
+      "headline": "Jadan Baugh runs for 1,000 yards again",
+      "summary": "Baugh ran for 77 yards and a touchdown against Florida State and finished the season with 1,057. He is the first Florida running back ever to run for 1,000 yards two years in a row.",
+      "date": "2026-11-27",
+      "source": "WPBF",
+      "url": "https://www.wpbf.com/article/jadan-baugh-helps-florida-beat-florida-state-26-10/74553104"
+    },
     {
       "id": "844d596c70a5",
       "teamId": "saints",
@@ -43,24 +70,6 @@
       "url": "https://www.tsn.ca/mlb/article/major-league-baseball-sues-players-union-asking-court-to-declare-lockout-is-legal/"
     },
     {
-      "id": "1c60b646ad2b",
-      "teamId": "florida",
-      "headline": "Vernell Brown is done for the season",
-      "summary": "Florida said Tuesday that receiver Vernell Brown will have surgery on his right knee and will not play again this year. He hurt the knee against Ole Miss in late September and has missed the last seven games.",
-      "date": "2026-11-24",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/50586755/no-20-florida-shuts-wr-vernell-brown-season-ending-knee-surgery"
-    },
-    {
-      "id": "171030328180",
-      "teamId": "tulane",
-      "headline": "Tulane coach Chris Forestier up for a national award",
-      "summary": "Forestier runs Tulane's kicking and punting teams, and he is one of 60 assistant coaches in the country nominated for the Broyles Award. Tulane has blocked four kicks this season, more than any other team in its league.",
-      "date": "2026-11-24",
-      "source": "Crescent City Sports",
-      "url": "https://crescentcitysports.com/tulanes-chris-forestier-nominated-broyles-award/"
-    },
-    {
       "id": "e6b95016903a",
       "teamId": "yankees",
       "headline": "The Yankees hire Brandon Hyde as bench coach",
@@ -70,24 +79,6 @@
       "url": "https://www.mlbtraderumors.com/2026/11/yankees-hire-brandon-hyde-bench-coach-former-orioles-manager.html"
     },
     {
-      "id": "8659924f052c",
-      "teamId": "tulane",
-      "headline": "Tulane beats North Texas 28-24 and makes a bowl",
-      "summary": "Trace Johnson threw four touchdown passes, and the last one, to Cameron Roberts with 2:13 left, put Tulane ahead for the first time. The Green Wave has won six games and lost five and is going to a bowl game for the fifth year in a row.",
-      "date": "2026-11-21",
-      "source": "Tulane Athletics",
-      "url": "https://tulanegreenwave.com/news/2026/11/21/fourth-quarter-comeback-leads-football-to-28-24-victory-over-north-texas"
-    },
-    {
-      "id": "c6d19f90c1c6",
-      "teamId": "tulane",
-      "headline": "Trace Johnson honored for his four touchdown passes",
-      "summary": "The American Conference put the freshman quarterback on its weekly honor roll Monday. He completed 17 of his 21 throws for 283 yards and four touchdowns in Saturday's comeback win over North Texas.",
-      "date": "2026-11-23",
-      "source": "Tulane Athletics",
-      "url": "https://tulanegreenwave.com/news/2026/11/23/footballs-trace-johnson-honored-by-the-american-conference"
-    },
-    {
       "id": "11162d790539",
       "teamId": "saints",
       "headline": "Erik McCoy and Taliese Fuaga are back at practice",
@@ -95,42 +86,6 @@
       "date": "2026-11-25",
       "source": "NewOrleansSaints.com",
       "url": "https://www.neworleanssaints.com/news/new-orleans-saints-center-erik-mccoy-right-tackle-taliese-fuaga-return-to-practice-on-limited-basis-after-missing-last-two-games"
-    },
-    {
-      "id": "8c17b7cb0be3",
-      "teamId": "texas",
-      "headline": "Arch Manning is the Manning Award star of the week",
-      "summary": "The award named for his family picked him Monday for his day against Arkansas. He completed 15 of 17 passes for 230 yards, threw two touchdowns and ran for another one.",
-      "date": "2026-11-23",
-      "source": "Texas Athletics",
-      "url": "https://texassports.com/news/2026/11/23/no-5-6-5-footballs-manning-tabbed-manning-award-star-of-the-week"
-    },
-    {
-      "id": "210e255d55e2",
-      "teamId": "florida",
-      "headline": "Florida moves up to 20th in the country",
-      "summary": "The new Associated Press poll came out Sunday and Florida is 20th, up from 23rd. The win over Vanderbilt moved the Gators up three spots.",
-      "date": "2026-11-22",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/college-football-rankings-ap-top-25-poll-week-13-ucla-indiana-texas/"
-    },
-    {
-      "id": "46d1a9fd00b3",
-      "teamId": "florida",
-      "headline": "Myles Graham is a defensive player of the week",
-      "summary": "The Southeastern Conference picked the Florida linebacker as one of its two best defenders of the week on Monday. He led the Gators with 10 tackles against Vanderbilt and ran a fumble back 57 yards for a touchdown.",
-      "date": "2026-11-23",
-      "source": "Florida Gators",
-      "url": "https://floridagators.com/news/2026/11/23/football-graham-tabbed-sec-co-defensive-player-of-the-week"
-    },
-    {
-      "id": "f38d142eee56",
-      "teamId": "saints",
-      "headline": "Jahri Evans moves closer to the Hall of Fame",
-      "summary": "Evans played right guard for the Saints from 2006 to 2016 and went to the Pro Bowl six times. On Tuesday he was one of 52 players still in the running for the Hall of Fame, and that list gets cut to 25 in about two weeks.",
-      "date": "2026-11-24",
-      "source": "NewOrleansSaints.com",
-      "url": "https://www.neworleanssaints.com/news/jahri-evans-pro-football-hall-of-fame-fourth-bid-former-new-orleans-saints-guard"
     },
     {
       "id": "f6e18b0f6b13",
@@ -151,6 +106,33 @@
       "url": "https://www.neworleanssaints.com/news/injury-report-cincinnati-bengals-vs-new-orleans-saints-2026-nfl-week-12-wednesday"
     },
     {
+      "id": "1c60b646ad2b",
+      "teamId": "florida",
+      "headline": "Vernell Brown is done for the season",
+      "summary": "Florida said Tuesday that receiver Vernell Brown will have surgery on his right knee and will not play again this year. He hurt the knee against Ole Miss in late September and has missed the last seven games.",
+      "date": "2026-11-24",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50586755/no-20-florida-shuts-wr-vernell-brown-season-ending-knee-surgery"
+    },
+    {
+      "id": "171030328180",
+      "teamId": "tulane",
+      "headline": "Tulane coach Chris Forestier up for a national award",
+      "summary": "Forestier runs Tulane's kicking and punting teams, and he is one of 60 assistant coaches in the country nominated for the Broyles Award. Tulane has blocked four kicks this season, more than any other team in its league.",
+      "date": "2026-11-24",
+      "source": "Crescent City Sports",
+      "url": "https://crescentcitysports.com/tulanes-chris-forestier-nominated-broyles-award/"
+    },
+    {
+      "id": "f38d142eee56",
+      "teamId": "saints",
+      "headline": "Jahri Evans moves closer to the Hall of Fame",
+      "summary": "Evans played right guard for the Saints from 2006 to 2016 and went to the Pro Bowl six times. On Tuesday he was one of 52 players still in the running for the Hall of Fame, and that list gets cut to 25 in about two weeks.",
+      "date": "2026-11-24",
+      "source": "NewOrleansSaints.com",
+      "url": "https://www.neworleanssaints.com/news/jahri-evans-pro-football-hall-of-fame-fourth-bid-former-new-orleans-saints-guard"
+    },
+    {
       "id": "6c23d809094f",
       "teamId": "yankees",
       "headline": "The Yankees bring back pitcher Tim Hill",
@@ -158,6 +140,33 @@
       "date": "2026-11-24",
       "source": "MLB Trade Rumors",
       "url": "https://www.mlbtraderumors.com/2026/11/yankees-re-sign-tim-hill-to-one-year-deal.html"
+    },
+    {
+      "id": "c6d19f90c1c6",
+      "teamId": "tulane",
+      "headline": "Trace Johnson honored for his four touchdown passes",
+      "summary": "The American Conference put the freshman quarterback on its weekly honor roll Monday. He completed 17 of his 21 throws for 283 yards and four touchdowns in Saturday's comeback win over North Texas.",
+      "date": "2026-11-23",
+      "source": "Tulane Athletics",
+      "url": "https://tulanegreenwave.com/news/2026/11/23/footballs-trace-johnson-honored-by-the-american-conference"
+    },
+    {
+      "id": "8c17b7cb0be3",
+      "teamId": "texas",
+      "headline": "Arch Manning is the Manning Award star of the week",
+      "summary": "The award named for his family picked him Monday for his day against Arkansas. He completed 15 of 17 passes for 230 yards, threw two touchdowns and ran for another one.",
+      "date": "2026-11-23",
+      "source": "Texas Athletics",
+      "url": "https://texassports.com/news/2026/11/23/no-5-6-5-footballs-manning-tabbed-manning-award-star-of-the-week"
+    },
+    {
+      "id": "46d1a9fd00b3",
+      "teamId": "florida",
+      "headline": "Myles Graham is a defensive player of the week",
+      "summary": "The Southeastern Conference picked the Florida linebacker as one of its two best defenders of the week on Monday. He led the Gators with 10 tackles against Vanderbilt and ran a fumble back 57 yards for a touchdown.",
+      "date": "2026-11-23",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/11/23/football-graham-tabbed-sec-co-defensive-player-of-the-week"
     },
     {
       "id": "360b5314cdc4",
@@ -178,15 +187,6 @@
       "url": "https://www.mlbtraderumors.com/2026/11/mets-sign-paul-goldschmidt.html"
     },
     {
-      "id": "a1b465a45e41",
-      "teamId": "texas",
-      "headline": "Texas runs over Arkansas 45-3",
-      "summary": "Arch Manning threw for 287 yards and two touchdowns and ran for a third, completing 21 of his 25 passes. Texas led 31-3 at halftime and has now won five games in a row.",
-      "date": "2026-11-21",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/arch-manning-accounts-3-tds-011425000.html"
-    },
-    {
       "id": "9f8814357324",
       "teamId": "yankees",
       "headline": "The Yankees sign left-handed pitcher Brent Suter",
@@ -205,15 +205,6 @@
       "url": "https://www.ncaa.com/news/volleyball-women/article/2026-11-21/2026-dii-womens-volleyball-championship-bracket-schedule-scores"
     },
     {
-      "id": "bf3b9c6e0d1c",
-      "teamId": "saints",
-      "headline": "Juwan Johnson hurt his hamstring in Chicago",
-      "summary": "Coach Kellen Moore said the tight end hurt his hamstring Sunday and did not finish the game. Moore said everyone else came out of the game all right.",
-      "date": "2026-11-22",
-      "source": "Sports Illustrated",
-      "url": "https://www.si.com/nfl/saints/onsi/kellen-moore-addresses-saints-offensive-struggles-after-bears-loss-01m82r83b541"
-    },
-    {
       "id": "02e2f102b264",
       "teamId": "florida",
       "headline": "Vernell Brown will miss the Florida State game",
@@ -221,6 +212,24 @@
       "date": "2026-11-23",
       "source": "WRUF",
       "url": "https://www.wruf.com/headlines/2026/11/23/jon-sumrall-vernell-brown-iii-ruled-out-vs-florida-state/"
+    },
+    {
+      "id": "210e255d55e2",
+      "teamId": "florida",
+      "headline": "Florida moves up to 20th in the country",
+      "summary": "The new Associated Press poll came out Sunday and Florida is 20th, up from 23rd. The win over Vanderbilt moved the Gators up three spots.",
+      "date": "2026-11-22",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/college-football/news/college-football-rankings-ap-top-25-poll-week-13-ucla-indiana-texas/"
+    },
+    {
+      "id": "bf3b9c6e0d1c",
+      "teamId": "saints",
+      "headline": "Juwan Johnson hurt his hamstring in Chicago",
+      "summary": "Coach Kellen Moore said the tight end hurt his hamstring Sunday and did not finish the game. Moore said everyone else came out of the game all right.",
+      "date": "2026-11-22",
+      "source": "Sports Illustrated",
+      "url": "https://www.si.com/nfl/saints/onsi/kellen-moore-addresses-saints-offensive-struggles-after-bears-loss-01m82r83b541"
     },
     {
       "id": "317d01ae9bb5",
@@ -248,6 +257,24 @@
       "date": "2026-11-22",
       "source": "IUP Athletics",
       "url": "https://iupathletics.com/news/2026/11/22/womens-volleyball-iup-volleyball-completes-historic-comeback-to-capture-ncaa-atlantic-regional-championship.aspx"
+    },
+    {
+      "id": "8659924f052c",
+      "teamId": "tulane",
+      "headline": "Tulane beats North Texas 28-24 and makes a bowl",
+      "summary": "Trace Johnson threw four touchdown passes, and the last one, to Cameron Roberts with 2:13 left, put Tulane ahead for the first time. The Green Wave has won six games and lost five and is going to a bowl game for the fifth year in a row.",
+      "date": "2026-11-21",
+      "source": "Tulane Athletics",
+      "url": "https://tulanegreenwave.com/news/2026/11/21/fourth-quarter-comeback-leads-football-to-28-24-victory-over-north-texas"
+    },
+    {
+      "id": "a1b465a45e41",
+      "teamId": "texas",
+      "headline": "Texas runs over Arkansas 45-3",
+      "summary": "Arch Manning threw for 287 yards and two touchdowns and ran for a third, completing 21 of his 25 passes. Texas led 31-3 at halftime and has now won five games in a row.",
+      "date": "2026-11-21",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/articles/arch-manning-accounts-3-tds-011425000.html"
     },
     {
       "id": "82d48b0bed56",
@@ -4478,33 +4505,6 @@
       "date": "2026-09-01",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/cedric-tillman-stone-smartt-practice-squad-saints-roster-moves-transactions-9-1-2026"
-    },
-    {
-      "id": "2503a46ec39c",
-      "teamId": "florida",
-      "headline": "Florida is healthy going into Saturday's opener",
-      "summary": "Coach Jon Sumrall said Tuesday that the Gators are pretty healthy and almost everyone is ready to play. Walk-on running back Kelvin Jimenez is out for the year, and tight end Evan Chieca is questionable.",
-      "date": "2026-09-01",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/florida-enters-week-1-encouraging-035756134.html"
-    },
-    {
-      "id": "56c407183322",
-      "teamId": "florida",
-      "headline": "Florida posts its first lineup chart of the year",
-      "summary": "The Gators listed their starters Monday for Saturday's opener against Florida Atlantic. Aaron Philo is the quarterback and Jadan Baugh is the running back, while three players are still competing for the last spot on the defensive line.",
-      "date": "2026-08-31",
-      "source": "Saturday Down South",
-      "url": "https://www.saturdaydownsouth.com/news/college-football/florida-unveils-depth-chart-for-season-opener-against-fau/"
-    },
-    {
-      "id": "8ad7f9076260",
-      "teamId": "texas",
-      "headline": "Texas picks Gio Spetic as its kicker",
-      "summary": "Coach Steve Sarkisian said Monday that Spetic, who transferred in from Memphis, won the kicking job for Saturday's opener. Mac Chiumento will punt and Ryan Niblett will return kicks again.",
-      "date": "2026-08-31",
-      "source": "Burnt Orange Nation",
-      "url": "https://www.burntorangenation.com/texas-longhorns-football/104088/texas-longhorns-specialists-jeff-banks"
     }
   ]
 }

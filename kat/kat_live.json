@@ -1,24 +1,24 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in kat.json and are never touched.",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "teams": {
     "saints": {
       "record": "3-8",
       "nextGame": {
-        "homeAway": "away",
-        "opponent": "Cincinnati Bengals",
-        "date": "2026-11-29",
-        "utc": "2026-11-29T18:00Z",
+        "homeAway": "home",
+        "opponent": "Green Bay Packers",
+        "date": "2026-12-06",
+        "utc": "2026-12-06T18:00Z",
         "time": "12:00 PM",
-        "venue": "Paycor Stadium",
-        "city": "Cincinnati, OH",
+        "venue": "Caesars Superdome",
+        "city": "New Orleans, LA",
         "tv": {
-          "name": "WWL 4 (CBS)",
-          "logo": "",
+          "name": "Fox 8 (WVUE)",
+          "logo": "images/fox8.png",
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Sunday road game at Cincinnati. That game is over: the Saints lost 19-9 in the rain. New Orleans has now won three games and lost eight. Next Sunday, December 6, the Saints are home in the Superdome against Green Bay at noon on Channel 8."
+        "note": "Home game in the Superdome on Sunday at noon, on Channel 8. The Saints play the Green Bay Packers, who have won six games and lost five. New Orleans has won three games and lost eight after losing 19-9 at Cincinnati on Sunday."
       },
       "lastGame": {
         "result": "L",
@@ -48,13 +48,13 @@
           "url": "https://sports.yahoo.com/nfl/articles/tyler-shough-injury-deals-another-205514835.html"
         },
         {
+          "id": "b20c1ab95f86",
           "teamId": "saints",
-          "id": "6c08a8926a0b",
-          "headline": "The Saints missed on all four fourth-down tries",
-          "summary": "New Orleans went for it on fourth down four times at Cincinnati and did not make a single one. The Saints gained more yards than the Bengals, 313 to 261, and still scored only nine points.",
+          "headline": "Chris Olave is five yards short of 1,000",
+          "summary": "Olave caught seven passes for 129 yards at Cincinnati, more than any other Saints player. He has 995 yards for the season and needs five more to reach 1,000.",
           "date": "2026-11-29",
-          "source": "Local 12",
-          "url": "https://local12.com/sports/bengals/defense-stops-saints-four-times-on-4th-down-leads-bengals-to-19-9-win"
+          "source": "RotoWire",
+          "url": "https://www.rotowire.com/football/headlines/chris-olave-news-another-100-yard-effort-in-loss-650528"
         }
       ]
     },
@@ -74,6 +74,15 @@
       },
       "news": [
         {
+          "id": "39de6811ded3",
+          "teamId": "florida",
+          "headline": "Jayden Woods gets to 10 sacks for Florida",
+          "summary": "Woods had three sacks against Florida State, the most he has ever had in one game, and finished the year with 10. No Florida player had reached 10 in a season since 2018.",
+          "date": "2026-11-29",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/college/florida/football/florida-gators-edge-jayden-woods-enters-rarified-air-with-breakout-sophomore-season"
+        },
+        {
           "teamId": "florida",
           "id": "7090ce4a7675",
           "headline": "Sumrall sets the plan for Florida's bowl game",
@@ -90,15 +99,6 @@
           "date": "2026-11-27",
           "source": "ESPN",
           "url": "https://www.espn.com/college-football/recap?gameId=401856759"
-        },
-        {
-          "id": "84ea5c142ae2",
-          "teamId": "florida",
-          "headline": "Jadan Baugh runs for 1,000 yards again",
-          "summary": "Baugh ran for 77 yards and a touchdown against Florida State and finished the season with 1,057. He is the first Florida running back ever to run for 1,000 yards two years in a row.",
-          "date": "2026-11-27",
-          "source": "WPBF",
-          "url": "https://www.wpbf.com/article/jadan-baugh-helps-florida-beat-florida-state-26-10/74553104"
         }
       ]
     },
@@ -106,7 +106,7 @@
       "record": "7-5",
       "nextGame": {
         "label": "Bowl game — not picked yet",
-        "note": "The regular season is over. LSU won seven games and lost five, so the Tigers are going to a bowl game. Which bowl it is, and who they play, is announced on Sunday, December 6."
+        "note": "The regular season is over. LSU won seven games and lost five, so the Tigers are going to a bowl game. Which bowl it is, and who they play, is announced on Sunday, December 6. There is a bigger question too: on Thursday the other schools in the Southeastern Conference vote on whether LSU can stay in the league. A judge has already said the vote can go ahead."
       },
       "lastGame": {
         "result": "W",
@@ -136,13 +136,13 @@
           "url": "https://lsureveille.com/294755/sports/lsu-football-salvages-win-over-arkansas-to-cap-otherwise-difficult-november-regular-season/"
         },
         {
-          "id": "2ba3fc56b75a",
+          "id": "f4300cfc82c7",
           "teamId": "lsu",
-          "headline": "The SEC will vote next week on removing LSU",
-          "summary": "The conference has sued LSU over players it tried to put on its rosters after those players had signed professional contracts, and its schools will meet December 3 to vote on whether LSU can stay in the SEC. LSU asked a judge Tuesday to throw the lawsuit out.",
-          "date": "2026-11-25",
-          "source": "Fox 8 (WVUE)",
-          "url": "https://www.fox8live.com/2026/11/25/lsu-files-motion-dismiss-sec-lawsuit/"
+          "headline": "Kiffin says other schools are calling LSU players",
+          "summary": "After the Arkansas win, Coach Lane Kiffin said his players are already getting calls about money from other programs, backups included. Players cannot actually move until the transfer window opens in January.",
+          "date": "2026-11-28",
+          "source": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25538666-lane-kiffin-says-lsu-players-are-getting-calls-about-contract-offers-transfer-portal-opens"
         }
       ]
     },
