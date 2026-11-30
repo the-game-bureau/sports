@@ -8,12 +8,30 @@
   "items": [
     {
       "teamId": "saints",
+      "id": "29ba8ade2f18",
+      "headline": "Tyler Shough hurts his throwing shoulder",
+      "summary": "The Saints quarterback hurt his right shoulder diving on a run and came off early in the second half. Spencer Rattler took over for a drive, then Shough went back in and threw a touchdown pass in the last minute.",
+      "date": "2026-11-29",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/tyler-shough-injury-deals-another-205514835.html"
+    },
+    {
+      "teamId": "saints",
       "id": "6c08a8926a0b",
       "headline": "The Saints missed on all four fourth-down tries",
       "summary": "New Orleans went for it on fourth down four times at Cincinnati and did not make a single one. The Saints gained more yards than the Bengals, 313 to 261, and still scored only nine points.",
       "date": "2026-11-29",
       "source": "Local 12",
       "url": "https://local12.com/sports/bengals/defense-stops-saints-four-times-on-4th-down-leads-bengals-to-19-9-win"
+    },
+    {
+      "id": "347cfdb4c671",
+      "teamId": "florida",
+      "headline": "Florida beats Florida State 26-10",
+      "summary": "The Gators won Friday in Tallahassee to finish the regular season with eight wins and four losses. It is three wins in a row, and the third year in a row Florida has beaten Florida State.",
+      "date": "2026-11-27",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/recap?gameId=401856759"
     },
     {
       "id": "8d29cc817759",
@@ -4487,24 +4505,6 @@
       "date": "2026-09-01",
       "source": "Yahoo Sports",
       "url": "https://sports.yahoo.com/articles/yankees-hit-back-back-home-043838466.html"
-    },
-    {
-      "id": "2990e995b324",
-      "teamId": "yankees",
-      "headline": "Ryan McMahon comes off the injured list",
-      "summary": "The Yankees put their third baseman back on the roster Tuesday after he hurt his left thumb two weeks ago. Relief pitcher John Schreiber joined the active roster the same day.",
-      "date": "2026-09-01",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/yankees-activate-ryan-mcmahon-add-212206370.html"
-    },
-    {
-      "id": "3aed49797fb0",
-      "teamId": "saints",
-      "headline": "Saints add two more to the practice squad",
-      "summary": "New Orleans signed wide receiver Cedric Tillman and tight end Stone Smartt on Tuesday. Tillman spent three seasons with Cleveland, and Smartt was with the Jets last season.",
-      "date": "2026-09-01",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/cedric-tillman-stone-smartt-practice-squad-saints-roster-moves-transactions-9-1-2026"
     }
   ]
 }

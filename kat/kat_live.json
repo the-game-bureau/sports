@@ -18,7 +18,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Home game in the Superdome on Sunday at noon, on Channel 8. The Saints play the Green Bay Packers, who have won six games and lost five. New Orleans has won three games and lost eight after losing 19-9 at Cincinnati on Sunday."
+        "note": "Home game in the Superdome on Sunday at noon, on Channel 8. The Saints play the Green Bay Packers, who have won six games and lost five. New Orleans has won three games and lost eight after losing 19-9 at Cincinnati on Sunday. The Saints do not know yet whether Tyler Shough's sore shoulder will let him play."
       },
       "lastGame": {
         "result": "L",
@@ -30,6 +30,15 @@
       },
       "news": [
         {
+          "id": "ee7e0ec85d1d",
+          "teamId": "saints",
+          "headline": "Still no word on Tyler Shough's shoulder",
+          "summary": "Coach Kellen Moore said Monday that the Saints are still checking Tyler Shough's throwing shoulder. Shough hurt it in Sunday's loss at Cincinnati, and the team hopes to know in a day or two whether he can play.",
+          "date": "2026-11-30",
+          "source": "WDSU",
+          "url": "https://www.wdsu.com/article/new-orleans-saints-tyler-shough-injury-update/74568257"
+        },
+        {
           "teamId": "saints",
           "id": "76dd9582a866",
           "headline": "Cincinnati beats the Saints 19-9",
@@ -37,15 +46,6 @@
           "date": "2026-11-29",
           "source": "NewOrleansSaints.com",
           "url": "https://www.neworleanssaints.com/news/cincinnati-bengals-vs-new-orleans-saints-2026-week-12-game-recap"
-        },
-        {
-          "teamId": "saints",
-          "id": "29ba8ade2f18",
-          "headline": "Tyler Shough hurts his throwing shoulder",
-          "summary": "The Saints quarterback hurt his right shoulder diving on a run and came off early in the second half. Spencer Rattler took over for a drive, then Shough went back in and threw a touchdown pass in the last minute.",
-          "date": "2026-11-29",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/tyler-shough-injury-deals-another-205514835.html"
         },
         {
           "id": "b20c1ab95f86",
@@ -92,13 +92,13 @@
           "url": "https://sports.yahoo.com/college-football/articles/florida-football-coach-jon-sumrall-160255109.html"
         },
         {
-          "id": "347cfdb4c671",
+          "id": "02b84f0f47fd",
           "teamId": "florida",
-          "headline": "Florida beats Florida State 26-10",
-          "summary": "The Gators won Friday in Tallahassee to finish the regular season with eight wins and four losses. It is three wins in a row, and the third year in a row Florida has beaten Florida State.",
+          "headline": "Aaron Philo gets hurt against Florida State",
+          "summary": "Florida's quarterback took a hard hit at the end of a long run and left the Florida State game in the third quarter. Tramell Jones Jr. finished the 26-10 win, and the Gators have not said yet whether Philo will be ready for the bowl game.",
           "date": "2026-11-27",
           "source": "ESPN",
-          "url": "https://www.espn.com/college-football/recap?gameId=401856759"
+          "url": "https://www.espn.com/college-football/story/_/id/50616023/injured-florida-quarterback-aaron-philo-exits-3rd-quarter"
         }
       ]
     },
@@ -118,6 +118,15 @@
       },
       "news": [
         {
+          "id": "eab7ea29f6b2",
+          "teamId": "lsu",
+          "headline": "LSU hires a lawyer ahead of Thursday's vote",
+          "summary": "LSU hired a well-known lawyer and says it will ask the Southeastern Conference to pay up if the other schools vote the Tigers out on Thursday. LSU's president wrote that the school is owed its share of the conference.",
+          "date": "2026-11-30",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/lsu-seeks-damages-sec-if-expelled/"
+        },
+        {
           "id": "c7a7c748183d",
           "teamId": "lsu",
           "headline": "LSU beats Arkansas 25-10 and keeps the Golden Boot",
@@ -134,15 +143,6 @@
           "date": "2026-11-28",
           "source": "The Reveille",
           "url": "https://lsureveille.com/294755/sports/lsu-football-salvages-win-over-arkansas-to-cap-otherwise-difficult-november-regular-season/"
-        },
-        {
-          "id": "f4300cfc82c7",
-          "teamId": "lsu",
-          "headline": "Kiffin says other schools are calling LSU players",
-          "summary": "After the Arkansas win, Coach Lane Kiffin said his players are already getting calls about money from other programs, backups included. Players cannot actually move until the transfer window opens in January.",
-          "date": "2026-11-28",
-          "source": "Bleacher Report",
-          "url": "https://bleacherreport.com/articles/25538666-lane-kiffin-says-lsu-players-are-getting-calls-about-contract-offers-transfer-portal-opens"
         }
       ]
     },
