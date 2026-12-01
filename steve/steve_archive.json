@@ -2,10 +2,37 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "by Kevin Kolb",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "teamId": "yankees",
+      "id": "cab53ebcaa93",
+      "headline": "The Yankees sign second baseman Luis Arraez",
+      "summary": "New York agreed on Sunday to a three-year deal worth forty-five million dollars. Arraez has led his league in batting average three times, and he takes the spot Jazz Chisholm left when he signed with Toronto.",
+      "date": "2026-11-29",
+      "source": "MLB Trade Rumors",
+      "url": "https://www.mlbtraderumors.com/2026/11/yankees-to-sign-luis-arraez.html"
+    },
+    {
+      "teamId": "saints",
+      "id": "76dd9582a866",
+      "headline": "Cincinnati beats the Saints 19-9",
+      "summary": "The Saints lost in the rain at Cincinnati on Sunday afternoon. It is three losses in a row, and New Orleans has now won three games and lost eight.",
+      "date": "2026-11-29",
+      "source": "NewOrleansSaints.com",
+      "url": "https://www.neworleanssaints.com/news/cincinnati-bengals-vs-new-orleans-saints-2026-week-12-game-recap"
+    },
+    {
+      "id": "b20c1ab95f86",
+      "teamId": "saints",
+      "headline": "Chris Olave is five yards short of 1,000",
+      "summary": "Olave caught seven passes for 129 yards at Cincinnati, more than any other Saints player. He has 995 yards for the season and needs five more to reach 1,000.",
+      "date": "2026-11-29",
+      "source": "RotoWire",
+      "url": "https://www.rotowire.com/football/headlines/chris-olave-news-another-100-yard-effort-in-loss-650528"
+    },
     {
       "teamId": "saints",
       "id": "29ba8ade2f18",
@@ -23,6 +50,33 @@
       "date": "2026-11-29",
       "source": "Local 12",
       "url": "https://local12.com/sports/bengals/defense-stops-saints-four-times-on-4th-down-leads-bengals-to-19-9-win"
+    },
+    {
+      "id": "55231a1aeed2",
+      "teamId": "yankees",
+      "headline": "The Yankees lose out on pitcher Adrian Morejon",
+      "summary": "Morejon was the relief pitcher the Yankees wanted most, and on Saturday he agreed to a five-year deal with Toronto instead. New York had offered him close to the same money and now has to look elsewhere for bullpen help.",
+      "date": "2026-11-28",
+      "source": "MLB.com",
+      "url": "https://www.mlb.com/news/yankees-free-agent-options-after-morejon-vesia-deals"
+    },
+    {
+      "id": "d8a6168c192f",
+      "teamId": "tulane",
+      "headline": "Jaylin Lucas runs 75 yards for a touchdown",
+      "summary": "Lucas broke loose for a 75-yard touchdown run in the last seconds of the first quarter at South Florida. He had 104 yards running and 64 more catching the ball, the most of any Tulane player.",
+      "date": "2026-11-28",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/boxscore/_/gameId/401862839"
+    },
+    {
+      "id": "02b84f0f47fd",
+      "teamId": "florida",
+      "headline": "Aaron Philo gets hurt against Florida State",
+      "summary": "Florida's quarterback took a hard hit at the end of a long run and left the Florida State game in the third quarter. Tramell Jones Jr. finished the 26-10 win, and the Gators have not said yet whether Philo will be ready for the bowl game.",
+      "date": "2026-11-27",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50616023/injured-florida-quarterback-aaron-philo-exits-3rd-quarter"
     },
     {
       "id": "347cfdb4c671",
@@ -122,6 +176,15 @@
       "date": "2026-11-25",
       "source": "NewOrleansSaints.com",
       "url": "https://www.neworleanssaints.com/news/injury-report-cincinnati-bengals-vs-new-orleans-saints-2026-nfl-week-12-wednesday"
+    },
+    {
+      "id": "2ab742a6c548",
+      "teamId": "texas",
+      "headline": "Texas is now third in the playoff rankings",
+      "summary": "The playoff committee moved Texas up from fifth to third on Tuesday night. Georgia is first, Utah is second, and a win at Texas A&M on Friday would put Texas in the playoff.",
+      "date": "2026-11-24",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50588082/indiana-top-12-cfp-rankings-texas-tennessee-leap-alabama"
     },
     {
       "id": "1c60b646ad2b",
@@ -4442,69 +4505,6 @@
       "date": "2026-09-03",
       "source": "Florida Gators",
       "url": "https://floridagators.com/news/2026/9/3/football-sold-out-florida-atlantic-game-marks-19th-straight-sellout-for-gators"
-    },
-    {
-      "id": "c7e06e280fe5",
-      "teamId": "texas",
-      "headline": "Trevor Goosby will play in Saturday's opener",
-      "summary": "Coach Steve Sarkisian said Thursday that his left tackle is good to go after a bruised knee. Texas will watch how many plays he takes because it will be hot on Saturday afternoon.",
-      "date": "2026-09-03",
-      "source": "On3",
-      "url": "https://www.on3.com/teams/texas-longhorns/news/steve-sarkisian-trevor-goosby-texas-left-tackle-longhorns-week-1-longhorns"
-    },
-    {
-      "id": "84324a250923",
-      "teamId": "saints",
-      "headline": "Saints let go of two hurt players",
-      "summary": "The Saints released running back Devin Neal and pass rusher Michael Heldman, who were both hurt in the preseason. The team paid them for their recovery time, and it can sign them again later.",
-      "date": "2026-09-03",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/saints-surprisingly-waive-two-players-215850908.html"
-    },
-    {
-      "id": "f50179717fcd",
-      "teamId": "yankees",
-      "headline": "Yankees win in extra innings in Anaheim",
-      "summary": "New York scored five runs with two outs in the 10th inning Wednesday night and beat the Angels 6-3. Cam Schlittler pitched eight innings and gave up just one run.",
-      "date": "2026-09-02",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/schlittler-sharp-yankees-score-5-045220601.html"
-    },
-    {
-      "id": "c09e234fb810",
-      "teamId": "saints",
-      "headline": "Saints claim a cornerback off waivers",
-      "summary": "New Orleans picked up cornerback Decamerion Richardson from Las Vegas on Wednesday. Safety Lorenzo Styles Jr. went on injured reserve, and wide receiver Kevin Austin Jr. and tight end Treyton Welch joined the practice squad.",
-      "date": "2026-09-02",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/decamerion-richardson-treyton-welch-kevin-austin-jr-saints-roster-moves-transaction-alert-september-1-2026"
-    },
-    {
-      "id": "6f55addb5959",
-      "teamId": "yankees",
-      "headline": "Aaron Judge could be back next week",
-      "summary": "Manager Aaron Boone said Judge might return on September 8 but would not promise a date. Judge has been out since May 31 with a cracked rib and has started taking batting practice on the field again.",
-      "date": "2026-09-01",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/aaron-judge-could-york-yankees-125144534.html"
-    },
-    {
-      "id": "ead0e94fad5c",
-      "teamId": "saints",
-      "headline": "Kamara and Cameron Jordan miss practice this week",
-      "summary": "Coach Kellen Moore said Tuesday that running back Alvin Kamara and defensive end Cameron Jordan are not expected to practice this week. Moore said he will know more about them at the end of next week.",
-      "date": "2026-09-01",
-      "source": "Sports Illustrated",
-      "url": "https://www.si.com/nfl/saints/onsi/saints-notebook-roster-moves-injury-updates-along-with-some-lagniappe-01m1d0jae34b"
-    },
-    {
-      "id": "f80dc0a31b36",
-      "teamId": "yankees",
-      "headline": "Yankees beat Angels 7-3",
-      "summary": "New York hit two home runs in a row in the first inning Tuesday night in Anaheim. Spencer Jones and Jazz Chisholm Jr. hit them, and Gerrit Cole gave up one run in five innings.",
-      "date": "2026-09-01",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/yankees-hit-back-back-home-043838466.html"
     }
   ]
 }

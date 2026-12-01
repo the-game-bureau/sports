@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in kat.json and are never touched.",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "teams": {
     "saints": {
       "record": "3-8",
@@ -18,7 +18,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Home game in the Superdome on Sunday at noon, on Channel 8. The Saints play the Green Bay Packers, who have won six games and lost five. New Orleans has won three games and lost eight after losing 19-9 at Cincinnati on Sunday. The Saints do not know yet whether Tyler Shough's sore shoulder will let him play."
+        "note": "Home game in the Superdome on Sunday at noon, on Channel 8. The Saints play the Green Bay Packers, who have won six games and lost five. New Orleans has won three games and lost eight after losing 19-9 at Cincinnati on Sunday. Tyler Shough hurt his throwing shoulder in that game. If he cannot play, Spencer Rattler starts in his place."
       },
       "lastGame": {
         "result": "L",
@@ -39,22 +39,22 @@
           "url": "https://www.wdsu.com/article/new-orleans-saints-tyler-shough-injury-update/74568257"
         },
         {
+          "id": "07a87fb2e8db",
           "teamId": "saints",
-          "id": "76dd9582a866",
-          "headline": "Cincinnati beats the Saints 19-9",
-          "summary": "The Saints lost in the rain at Cincinnati on Sunday afternoon. It is three losses in a row, and New Orleans has now won three games and lost eight.",
-          "date": "2026-11-29",
-          "source": "NewOrleansSaints.com",
-          "url": "https://www.neworleanssaints.com/news/cincinnati-bengals-vs-new-orleans-saints-2026-week-12-game-recap"
+          "headline": "Spencer Rattler will start if Shough cannot play",
+          "summary": "Coach Kellen Moore said Monday that Rattler takes over Sunday against Green Bay if Tyler Shough's sore shoulder keeps him out. Rattler has been the backup all season and started eight games for the Saints last year.",
+          "date": "2026-11-30",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/fantasy/football/news/saints-spencer-rattler-will-start-if-shough-cant-play/"
         },
         {
-          "id": "b20c1ab95f86",
+          "id": "8f0b7177c9d6",
           "teamId": "saints",
-          "headline": "Chris Olave is five yards short of 1,000",
-          "summary": "Olave caught seven passes for 129 yards at Cincinnati, more than any other Saints player. He has 995 yards for the season and needs five more to reach 1,000.",
-          "date": "2026-11-29",
-          "source": "RotoWire",
-          "url": "https://www.rotowire.com/football/headlines/chris-olave-news-another-100-yard-effort-in-loss-650528"
+          "headline": "Cameron Jordan is the Saints' pick for a sportsmanship award",
+          "summary": "Every team names one player for the Art Rooney Sportsmanship Award, and the Saints named Cameron Jordan. Players around the league vote on the winner, and nobody is allowed to vote for his own teammate.",
+          "date": "2026-11-30",
+          "source": "NewOrleansSaints.com",
+          "url": "https://www.neworleanssaints.com/news/cameron-jordan-saints-nominee-2026-art-rooney-sportsmanship-award"
         }
       ]
     },
@@ -62,7 +62,7 @@
       "record": "8-4",
       "nextGame": {
         "label": "Bowl game — not picked yet",
-        "note": "Florida finished the season with eight wins and four losses, so the Gators are going to a bowl game. Which bowl it is, and who they play, is announced on Sunday, December 6."
+        "note": "Florida finished the season with eight wins and four losses, so the Gators are going to a bowl game. Which bowl it is, and who they play, is announced on Sunday, December 6. Quarterback Aaron Philo hurt himself against Florida State, and the team has not said yet whether he will be ready."
       },
       "lastGame": {
         "result": "W",
@@ -73,6 +73,15 @@
         "utc": "2026-11-27T20:30Z"
       },
       "news": [
+        {
+          "id": "c2a75d1c1765",
+          "teamId": "florida",
+          "headline": "Two Gators win conference awards for the Florida State game",
+          "summary": "J'Vari Flowers caught two Florida State passes on defense, the first two of his career, and was named the Southeastern Conference co-defensive player of the week. Jayden Woods had three sacks in the same game and was named co-defensive lineman of the week.",
+          "date": "2026-11-30",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/gators-flowers-woods-rewarded-performances-175910499.html"
+        },
         {
           "id": "39de6811ded3",
           "teamId": "florida",
@@ -90,15 +99,6 @@
           "date": "2026-11-28",
           "source": "The Gainesville Sun",
           "url": "https://sports.yahoo.com/college-football/articles/florida-football-coach-jon-sumrall-160255109.html"
-        },
-        {
-          "id": "02b84f0f47fd",
-          "teamId": "florida",
-          "headline": "Aaron Philo gets hurt against Florida State",
-          "summary": "Florida's quarterback took a hard hit at the end of a long run and left the Florida State game in the third quarter. Tramell Jones Jr. finished the 26-10 win, and the Gators have not said yet whether Philo will be ready for the bowl game.",
-          "date": "2026-11-27",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50616023/injured-florida-quarterback-aaron-philo-exits-3rd-quarter"
         }
       ]
     },
@@ -106,7 +106,7 @@
       "record": "7-5",
       "nextGame": {
         "label": "Bowl game — not picked yet",
-        "note": "The regular season is over. LSU won seven games and lost five, so the Tigers are going to a bowl game. Which bowl it is, and who they play, is announced on Sunday, December 6. There is a bigger question too: on Thursday the other schools in the Southeastern Conference vote on whether LSU can stay in the league. A judge has already said the vote can go ahead."
+        "note": "The regular season is over. LSU won seven games and lost five, so the Tigers are going to a bowl game. Which bowl it is, and who they play, is announced on Sunday, December 6. There is a bigger question too: on Thursday at three o'clock our time, the other schools in the Southeastern Conference vote on whether LSU can stay in the league. It takes eleven of the sixteen schools to put LSU out. A judge has already said the vote can go ahead, and LSU has hired a lawyer to fight it."
       },
       "lastGame": {
         "result": "W",
@@ -150,7 +150,7 @@
       "record": "6-6",
       "nextGame": {
         "label": "Bowl game — not picked yet",
-        "note": "The regular season is over. Tulane won six games and lost six after losing at South Florida 34-24. Six wins is enough to play in a bowl game, but there are more teams than there are spots, so the Green Wave has to wait and see. The bowl matchups are announced on Sunday, December 6."
+        "note": "The regular season is over. Tulane won six games and lost six after losing at South Florida 34-24. Six wins is enough to play in a bowl game, but there are more teams than there are spots, so the Green Wave has to wait and see. The bowl matchups are announced on Sunday, December 6. Will Hall is coming back as the coach next season."
       },
       "lastGame": {
         "result": "L",
@@ -161,6 +161,15 @@
         "utc": "2026-11-28T20:30Z"
       },
       "news": [
+        {
+          "id": "a271091e0746",
+          "teamId": "tulane",
+          "headline": "Tulane is keeping Will Hall as its coach",
+          "summary": "Hall will be back for a second season after finishing his first one with six wins and six losses. The school has not announced it, but two reports say the decision is made.",
+          "date": "2026-11-30",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/tulane-reportedly-retains-coach-hall-211755683.html"
+        },
         {
           "teamId": "tulane",
           "id": "2ed47e0b91e6",
@@ -178,15 +187,6 @@
           "date": "2026-11-28",
           "source": "ESPN",
           "url": "https://www.espn.com/college-football/game/_/gameId/401862839"
-        },
-        {
-          "id": "d8a6168c192f",
-          "teamId": "tulane",
-          "headline": "Jaylin Lucas runs 75 yards for a touchdown",
-          "summary": "Lucas broke loose for a 75-yard touchdown run in the last seconds of the first quarter at South Florida. He had 104 yards running and 64 more catching the ball, the most of any Tulane player.",
-          "date": "2026-11-28",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401862839"
         }
       ]
     }

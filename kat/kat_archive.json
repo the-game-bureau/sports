@@ -2,10 +2,28 @@
   "meta": {
     "title": "Older Stories",
     "byline": "by Kevin Kolb",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "note": "Stories that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "teamId": "saints",
+      "id": "76dd9582a866",
+      "headline": "Cincinnati beats the Saints 19-9",
+      "summary": "The Saints lost in the rain at Cincinnati on Sunday afternoon. It is three losses in a row, and New Orleans has now won three games and lost eight.",
+      "date": "2026-11-29",
+      "source": "NewOrleansSaints.com",
+      "url": "https://www.neworleanssaints.com/news/cincinnati-bengals-vs-new-orleans-saints-2026-week-12-game-recap"
+    },
+    {
+      "id": "b20c1ab95f86",
+      "teamId": "saints",
+      "headline": "Chris Olave is five yards short of 1,000",
+      "summary": "Olave caught seven passes for 129 yards at Cincinnati, more than any other Saints player. He has 995 yards for the season and needs five more to reach 1,000.",
+      "date": "2026-11-29",
+      "source": "RotoWire",
+      "url": "https://www.rotowire.com/football/headlines/chris-olave-news-another-100-yard-effort-in-loss-650528"
+    },
     {
       "teamId": "saints",
       "id": "29ba8ade2f18",
@@ -25,6 +43,15 @@
       "url": "https://local12.com/sports/bengals/defense-stops-saints-four-times-on-4th-down-leads-bengals-to-19-9-win"
     },
     {
+      "id": "d8a6168c192f",
+      "teamId": "tulane",
+      "headline": "Jaylin Lucas runs 75 yards for a touchdown",
+      "summary": "Lucas broke loose for a 75-yard touchdown run in the last seconds of the first quarter at South Florida. He had 104 yards running and 64 more catching the ball, the most of any Tulane player.",
+      "date": "2026-11-28",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/boxscore/_/gameId/401862839"
+    },
+    {
       "id": "f4300cfc82c7",
       "teamId": "lsu",
       "headline": "Kiffin says other schools are calling LSU players",
@@ -32,6 +59,15 @@
       "date": "2026-11-28",
       "source": "Bleacher Report",
       "url": "https://bleacherreport.com/articles/25538666-lane-kiffin-says-lsu-players-are-getting-calls-about-contract-offers-transfer-portal-opens"
+    },
+    {
+      "id": "02b84f0f47fd",
+      "teamId": "florida",
+      "headline": "Aaron Philo gets hurt against Florida State",
+      "summary": "Florida's quarterback took a hard hit at the end of a long run and left the Florida State game in the third quarter. Tramell Jones Jr. finished the 26-10 win, and the Gators have not said yet whether Philo will be ready for the bowl game.",
+      "date": "2026-11-27",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50616023/injured-florida-quarterback-aaron-philo-exits-3rd-quarter"
     },
     {
       "id": "347cfdb4c671",
