@@ -18,7 +18,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Home game in the Superdome on Sunday at noon, on Channel 8. The Saints play the Green Bay Packers, who have won six games and lost five. New Orleans has won three games and lost eight after losing 19-9 at Cincinnati on Sunday. Tyler Shough hurt his throwing shoulder in that game. If he cannot play, Spencer Rattler starts in his place."
+        "note": "Home game in the Superdome on Sunday at noon, on Channel 8. The Saints play the Green Bay Packers, who have won six games and lost five. New Orleans has won three games and lost eight after losing 19-9 at Cincinnati on Sunday. Tyler Shough separated his throwing shoulder in that game and is out for a while, so Spencer Rattler is expected to start at quarterback."
       },
       "lastGame": {
         "result": "L",
@@ -30,13 +30,13 @@
       },
       "news": [
         {
-          "id": "ee7e0ec85d1d",
+          "id": "d154621994a1",
           "teamId": "saints",
-          "headline": "Still no word on Tyler Shough's shoulder",
-          "summary": "Coach Kellen Moore said Monday that the Saints are still checking Tyler Shough's throwing shoulder. Shough hurt it in Sunday's loss at Cincinnati, and the team hopes to know in a day or two whether he can play.",
-          "date": "2026-11-30",
-          "source": "WDSU",
-          "url": "https://www.wdsu.com/article/new-orleans-saints-tyler-shough-injury-update/74568257"
+          "headline": "Tyler Shough is out with a separated shoulder",
+          "summary": "Tyler Shough hurt his throwing shoulder in Sunday's loss at Cincinnati. Doctors say that injury takes about six weeks to heal, so his season may be over, and Spencer Rattler is expected to start Sunday against Green Bay.",
+          "date": "2026-12-01",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/nfl-network-saints-qb-tyler-shough-out-multiple-weeks-with-right-shoulder-injury"
         },
         {
           "id": "07a87fb2e8db",
@@ -74,6 +74,24 @@
       },
       "news": [
         {
+          "id": "38beb9827c55",
+          "teamId": "florida",
+          "headline": "Florida signs its new players starting Wednesday",
+          "summary": "Twenty-seven high school players have promised to come to Florida, and they can sign their papers starting Wednesday. Recruiting services rank it one of the six best groups in the country, and one of its two best players is Easton Royal of Brother Martin in New Orleans.",
+          "date": "2026-12-01",
+          "source": "The Gainesville Sun",
+          "url": "https://sports.yahoo.com/college-football/articles/florida-football-closing-top-10-213756709.html"
+        },
+        {
+          "id": "5f23e1df7d51",
+          "teamId": "florida",
+          "headline": "Four Florida players say they are leaving",
+          "summary": "Three first-year players, Davian Groce, Javarii Luckas and JaReylan McCoy, and defensive back Dijon Johnson all said Tuesday that they will look for another school in January. Florida has to replace them while it gets ready for its bowl game.",
+          "date": "2026-12-01",
+          "source": "Saturday Down South",
+          "url": "https://www.saturdaydownsouth.com/news/college-football/trio-of-florida-freshmen-announce-plans-to-enter-transfer-portal/"
+        },
+        {
           "id": "c2a75d1c1765",
           "teamId": "florida",
           "headline": "Two Gators win conference awards for the Florida State game",
@@ -81,24 +99,6 @@
           "date": "2026-11-30",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/college-football/articles/gators-flowers-woods-rewarded-performances-175910499.html"
-        },
-        {
-          "id": "39de6811ded3",
-          "teamId": "florida",
-          "headline": "Jayden Woods gets to 10 sacks for Florida",
-          "summary": "Woods had three sacks against Florida State, the most he has ever had in one game, and finished the year with 10. No Florida player had reached 10 in a season since 2018.",
-          "date": "2026-11-29",
-          "source": "Sports Illustrated",
-          "url": "https://www.si.com/college/florida/football/florida-gators-edge-jayden-woods-enters-rarified-air-with-breakout-sophomore-season"
-        },
-        {
-          "teamId": "florida",
-          "id": "7090ce4a7675",
-          "headline": "Sumrall sets the plan for Florida's bowl game",
-          "summary": "The Gators get fifteen practices before their bowl game, and Coach Jon Sumrall said he will use them to bring the freshmen along. He will also sit down with every player next week to talk about next season.",
-          "date": "2026-11-28",
-          "source": "The Gainesville Sun",
-          "url": "https://sports.yahoo.com/college-football/articles/florida-football-coach-jon-sumrall-160255109.html"
         }
       ]
     },
@@ -106,7 +106,7 @@
       "record": "7-5",
       "nextGame": {
         "label": "Bowl game — not picked yet",
-        "note": "The regular season is over. LSU won seven games and lost five, so the Tigers are going to a bowl game. Which bowl it is, and who they play, is announced on Sunday, December 6. There is a bigger question too: on Thursday at three o'clock our time, the other schools in the Southeastern Conference vote on whether LSU can stay in the league. It takes eleven of the sixteen schools to put LSU out. A judge has already said the vote can go ahead, and LSU has hired a lawyer to fight it."
+        "note": "The regular season is over. LSU won seven games and lost five, so the Tigers are going to a bowl game. Which bowl it is, and who they play, is announced on Sunday, December 6. There is a bigger question too: on Thursday at three o'clock our time, the other schools in the Southeastern Conference vote on whether LSU can stay in the league. It takes eleven of the sixteen schools to put LSU out. A judge has already said the vote can go ahead, LSU has hired lawyers to fight it, and LSU's president has told the other fifteen schools he will deal with them directly instead of going through the commissioner."
       },
       "lastGame": {
         "result": "W",
@@ -117,6 +117,15 @@
         "utc": "2026-11-28T17:45Z"
       },
       "news": [
+        {
+          "id": "85f599023990",
+          "teamId": "lsu",
+          "headline": "LSU's president goes around the SEC commissioner",
+          "summary": "Wade Rousse wrote to the other fifteen school presidents that he has lost confidence in commissioner Greg Sankey and will work with Tennessee's chancellor instead. Those presidents vote Thursday on whether to put LSU out of the league.",
+          "date": "2026-12-01",
+          "source": "Knox News",
+          "url": "https://sports.yahoo.com/college-sports/articles/lsu-president-says-hell-donde-190450504.html"
+        },
         {
           "id": "eab7ea29f6b2",
           "teamId": "lsu",
@@ -134,15 +143,6 @@
           "date": "2026-11-28",
           "source": "ESPN",
           "url": "https://www.espn.com/college-football/recap?gameId=401856758"
-        },
-        {
-          "id": "c85d15c436c6",
-          "teamId": "lsu",
-          "headline": "Dilin Jones runs for 184 yards and reaches 1,000",
-          "summary": "Jones carried the ball 23 times for 184 yards at Arkansas and scored two touchdowns. He is the first LSU running back since 2021 to run for 1,000 yards in a season.",
-          "date": "2026-11-28",
-          "source": "The Reveille",
-          "url": "https://lsureveille.com/294755/sports/lsu-football-salvages-win-over-arkansas-to-cap-otherwise-difficult-november-regular-season/"
         }
       ]
     },
@@ -198,7 +198,7 @@
         "date": "2026-12-04",
         "venue": "Butch Stoker Stadium",
         "city": "Alexandria, LA",
-        "note": "Semifinal of the state playoffs, Friday night in Alexandria. Kickoff is at seven o'clock. It is a long drive — Alexandria is in the middle of the state, about three and a half hours from New Orleans. Brother Martin has won nine games and lost three after upsetting St. Augustine 28-27. Alexandria has won eleven games and lost one, and has not lost a home game in twenty-four tries. Brother Martin's Easton Royal, who ran for the winning touchdown against St. Augustine, has committed to play for Florida. The winner plays for the state title at the Superdome on Saturday, December 12, at noon.",
+        "note": "Semifinal of the state playoffs, Friday night in Alexandria. Kickoff is at seven o'clock. It is a long drive — Alexandria is in the middle of the state, about three and a half hours from New Orleans. Brother Martin has won nine games and lost three after upsetting St. Augustine 28-27. Alexandria has won eleven games and lost one, and has not lost a home game in twenty-four tries. Its running back, Noble Williams, ran for 282 yards and four touchdowns in the last round. Brother Martin's Easton Royal, who ran for the winning touchdown against St. Augustine, has committed to play for Florida. The winner plays for the state title at the Superdome on Saturday, December 12, at noon.",
         "time": "7:00 PM"
       },
       "lastGame": {

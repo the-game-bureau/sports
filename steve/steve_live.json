@@ -62,6 +62,24 @@
       },
       "news": [
         {
+          "id": "38beb9827c55",
+          "teamId": "florida",
+          "headline": "Florida signs its new players starting Wednesday",
+          "summary": "Twenty-seven high school players have promised to come to Florida, and they can sign their papers starting Wednesday. Recruiting services rank it one of the six best groups in the country, and one of its two best players is Easton Royal of Brother Martin in New Orleans.",
+          "date": "2026-12-01",
+          "source": "The Gainesville Sun",
+          "url": "https://sports.yahoo.com/college-football/articles/florida-football-closing-top-10-213756709.html"
+        },
+        {
+          "id": "5f23e1df7d51",
+          "teamId": "florida",
+          "headline": "Four Florida players say they are leaving",
+          "summary": "Three first-year players, Davian Groce, Javarii Luckas and JaReylan McCoy, and defensive back Dijon Johnson all said Tuesday that they will look for another school in January. Florida has to replace them while it gets ready for its bowl game.",
+          "date": "2026-12-01",
+          "source": "Saturday Down South",
+          "url": "https://www.saturdaydownsouth.com/news/college-football/trio-of-florida-freshmen-announce-plans-to-enter-transfer-portal/"
+        },
+        {
           "id": "c2a75d1c1765",
           "teamId": "florida",
           "headline": "Two Gators win conference awards for the Florida State game",
@@ -69,24 +87,6 @@
           "date": "2026-11-30",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/college-football/articles/gators-flowers-woods-rewarded-performances-175910499.html"
-        },
-        {
-          "id": "39de6811ded3",
-          "teamId": "florida",
-          "headline": "Jayden Woods gets to 10 sacks for Florida",
-          "summary": "Woods had three sacks against Florida State, the most he has ever had in one game, and finished the year with 10. No Florida player had reached 10 in a season since 2018.",
-          "date": "2026-11-29",
-          "source": "Sports Illustrated",
-          "url": "https://www.si.com/college/florida/football/florida-gators-edge-jayden-woods-enters-rarified-air-with-breakout-sophomore-season"
-        },
-        {
-          "teamId": "florida",
-          "id": "7090ce4a7675",
-          "headline": "Sumrall sets the plan for Florida's bowl game",
-          "summary": "The Gators get fifteen practices before their bowl game, and Coach Jon Sumrall said he will use them to bring the freshmen along. He will also sit down with every player next week to talk about next season.",
-          "date": "2026-11-28",
-          "source": "The Gainesville Sun",
-          "url": "https://sports.yahoo.com/college-football/articles/florida-football-coach-jon-sumrall-160255109.html"
         }
       ]
     },
@@ -162,7 +162,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Home game in the Superdome on Sunday at noon, on Channel 8. The Saints play the Green Bay Packers, who have won six games and lost five. New Orleans has won three games and lost eight after losing 19-9 at Cincinnati on Sunday. Tyler Shough hurt his throwing shoulder in that game. If he cannot play, Spencer Rattler starts in his place."
+        "note": "Home game in the Superdome on Sunday at noon, on Channel 8. The Saints play the Green Bay Packers, who have won six games and lost five. New Orleans has won three games and lost eight after losing 19-9 at Cincinnati on Sunday. Tyler Shough separated his throwing shoulder in that game and is out for a while, so Spencer Rattler is expected to start at quarterback."
       },
       "lastGame": {
         "result": "L",
@@ -174,13 +174,13 @@
       },
       "news": [
         {
-          "id": "ee7e0ec85d1d",
+          "id": "d154621994a1",
           "teamId": "saints",
-          "headline": "Still no word on Tyler Shough's shoulder",
-          "summary": "Coach Kellen Moore said Monday that the Saints are still checking Tyler Shough's throwing shoulder. Shough hurt it in Sunday's loss at Cincinnati, and the team hopes to know in a day or two whether he can play.",
-          "date": "2026-11-30",
-          "source": "WDSU",
-          "url": "https://www.wdsu.com/article/new-orleans-saints-tyler-shough-injury-update/74568257"
+          "headline": "Tyler Shough is out with a separated shoulder",
+          "summary": "Tyler Shough hurt his throwing shoulder in Sunday's loss at Cincinnati. Doctors say that injury takes about six weeks to heal, so his season may be over, and Spencer Rattler is expected to start Sunday against Green Bay.",
+          "date": "2026-12-01",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/nfl-network-saints-qb-tyler-shough-out-multiple-weeks-with-right-shoulder-injury"
         },
         {
           "id": "07a87fb2e8db",
@@ -215,9 +215,9 @@
           "name": "ESPN+ Thursday. PSAC app for every other game.",
           "logo": "images/espnplus.webp",
           "url": "https://psacsportsdigitalnetwork.com/iupathletics/",
-          "note": "Thursday's match is on ESPN+, which comes with YouTube TV at no extra charge, so it plays in the ESPN app. Every other IUP volleyball game is free on the PSAC Sports Digital Network app. On game day, tap here to open it and look for the match."
+          "note": "All three days in Kansas City are on ESPN+, which comes with YouTube TV at no extra charge, so they play in the ESPN app. Every other IUP volleyball game is free on the PSAC Sports Digital Network app. On game day, tap here to open it and look for the match."
         },
-        "note": "Thursday afternoon in Kansas City, Missouri, against Wayne State College of Nebraska. Half past one our time. IUP is one of the last eight teams left in the country after beating Gannon to win its region. Wayne State is the number two seed, has won thirty-two games and lost three, and has not lost a single set in this tournament. Thursday's match is on ESPN+, which comes with YouTube TV at no extra charge, so it plays in the ESPN app instead of the channel list. Every other IUP volleyball game is free on the PSAC Sports Digital Network app. On game day, tap the link just below to open the app and look for the match. You can also search PSAC on a phone, an Apple TV or a Fire TV. If IUP wins Thursday, it plays again Friday evening, and the championship match is Saturday at two o'clock our time. IUP has won twenty-six games and lost six."
+        "note": "Thursday afternoon in Kansas City, Missouri, against Wayne State College of Nebraska. First serve is half past one our time, at Municipal Auditorium. IUP is one of the last eight teams left in the country after beating Gannon to win its region. Wayne State is the number two seed, has won thirty-two games and lost three, and has not lost a single set in this tournament. Thursday's match is on ESPN+, which comes with YouTube TV at no extra charge, so it plays in the ESPN app instead of the channel list. Every other IUP volleyball game is free on the PSAC Sports Digital Network app. On game day, tap the link just below to open the app and look for the match. You can also search PSAC on a phone, an Apple TV or a Fire TV. If IUP wins Thursday, it plays again Friday evening, and the championship match is Saturday at two o'clock our time. Those are on ESPN+ too. IUP has won twenty-six games and lost six."
       },
       "lastGame": {
         "result": "W",
@@ -228,13 +228,13 @@
       },
       "news": [
         {
-          "id": "1a52cd196dfb",
+          "id": "a72ec1ff5cd0",
           "teamId": "iup",
-          "headline": "IUP's coach is named the best in the region",
-          "summary": "Avery Moore was picked as the top coach in the Atlantic Region by the college volleyball coaches. Three of her players, Delaney Concannon, Jessica Neiman and Charlotte Potvin, were named to the all-region first team.",
-          "date": "2026-11-25",
+          "headline": "Three Crimson Hawks make an All-America list",
+          "summary": "Delaney Concannon, Jessica Neiman and Charlotte Potvin were picked as honorable mention All-America by the volleyball coaches. Concannon led IUP with 293 kills this season and is one of three players in school history with 1,000 kills and 1,000 digs.",
+          "date": "2026-12-01",
           "source": "IUP Athletics",
-          "url": "https://iupathletics.com/news/2026/11/25/womens-volleyball-moore-named-avca-atlantic-region-coach-of-the-year-three-crimson-hawks-earn-first-team-honors.aspx"
+          "url": "https://iupathletics.com/news/2026/12/1/womens-volleyball-three-crimson-hawks-earn-avca-all-america-honorable-mention-honors.aspx"
         },
         {
           "id": "4c09b443c3ee",

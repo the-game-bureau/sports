@@ -7,6 +7,24 @@
   },
   "items": [
     {
+      "id": "ee7e0ec85d1d",
+      "teamId": "saints",
+      "headline": "Still no word on Tyler Shough's shoulder",
+      "summary": "Coach Kellen Moore said Monday that the Saints are still checking Tyler Shough's throwing shoulder. Shough hurt it in Sunday's loss at Cincinnati, and the team hopes to know in a day or two whether he can play.",
+      "date": "2026-11-30",
+      "source": "WDSU",
+      "url": "https://www.wdsu.com/article/new-orleans-saints-tyler-shough-injury-update/74568257"
+    },
+    {
+      "id": "39de6811ded3",
+      "teamId": "florida",
+      "headline": "Jayden Woods gets to 10 sacks for Florida",
+      "summary": "Woods had three sacks against Florida State, the most he has ever had in one game, and finished the year with 10. No Florida player had reached 10 in a season since 2018.",
+      "date": "2026-11-29",
+      "source": "Sports Illustrated",
+      "url": "https://www.si.com/college/florida/football/florida-gators-edge-jayden-woods-enters-rarified-air-with-breakout-sophomore-season"
+    },
+    {
       "teamId": "saints",
       "id": "76dd9582a866",
       "headline": "Cincinnati beats the Saints 19-9",
@@ -41,6 +59,24 @@
       "date": "2026-11-29",
       "source": "Local 12",
       "url": "https://local12.com/sports/bengals/defense-stops-saints-four-times-on-4th-down-leads-bengals-to-19-9-win"
+    },
+    {
+      "teamId": "florida",
+      "id": "7090ce4a7675",
+      "headline": "Sumrall sets the plan for Florida's bowl game",
+      "summary": "The Gators get fifteen practices before their bowl game, and Coach Jon Sumrall said he will use them to bring the freshmen along. He will also sit down with every player next week to talk about next season.",
+      "date": "2026-11-28",
+      "source": "The Gainesville Sun",
+      "url": "https://sports.yahoo.com/college-football/articles/florida-football-coach-jon-sumrall-160255109.html"
+    },
+    {
+      "id": "c85d15c436c6",
+      "teamId": "lsu",
+      "headline": "Dilin Jones runs for 184 yards and reaches 1,000",
+      "summary": "Jones carried the ball 23 times for 184 yards at Arkansas and scored two touchdowns. He is the first LSU running back since 2021 to run for 1,000 yards in a season.",
+      "date": "2026-11-28",
+      "source": "The Reveille",
+      "url": "https://lsureveille.com/294755/sports/lsu-football-salvages-win-over-arkansas-to-cap-otherwise-difficult-november-regular-season/"
     },
     {
       "id": "d8a6168c192f",

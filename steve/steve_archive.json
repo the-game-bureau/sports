@@ -7,6 +7,24 @@
   },
   "items": [
     {
+      "id": "ee7e0ec85d1d",
+      "teamId": "saints",
+      "headline": "Still no word on Tyler Shough's shoulder",
+      "summary": "Coach Kellen Moore said Monday that the Saints are still checking Tyler Shough's throwing shoulder. Shough hurt it in Sunday's loss at Cincinnati, and the team hopes to know in a day or two whether he can play.",
+      "date": "2026-11-30",
+      "source": "WDSU",
+      "url": "https://www.wdsu.com/article/new-orleans-saints-tyler-shough-injury-update/74568257"
+    },
+    {
+      "id": "39de6811ded3",
+      "teamId": "florida",
+      "headline": "Jayden Woods gets to 10 sacks for Florida",
+      "summary": "Woods had three sacks against Florida State, the most he has ever had in one game, and finished the year with 10. No Florida player had reached 10 in a season since 2018.",
+      "date": "2026-11-29",
+      "source": "Sports Illustrated",
+      "url": "https://www.si.com/college/florida/football/florida-gators-edge-jayden-woods-enters-rarified-air-with-breakout-sophomore-season"
+    },
+    {
       "teamId": "yankees",
       "id": "cab53ebcaa93",
       "headline": "The Yankees sign second baseman Luis Arraez",
@@ -50,6 +68,15 @@
       "date": "2026-11-29",
       "source": "Local 12",
       "url": "https://local12.com/sports/bengals/defense-stops-saints-four-times-on-4th-down-leads-bengals-to-19-9-win"
+    },
+    {
+      "teamId": "florida",
+      "id": "7090ce4a7675",
+      "headline": "Sumrall sets the plan for Florida's bowl game",
+      "summary": "The Gators get fifteen practices before their bowl game, and Coach Jon Sumrall said he will use them to bring the freshmen along. He will also sit down with every player next week to talk about next season.",
+      "date": "2026-11-28",
+      "source": "The Gainesville Sun",
+      "url": "https://sports.yahoo.com/college-football/articles/florida-football-coach-jon-sumrall-160255109.html"
     },
     {
       "id": "55231a1aeed2",
@@ -131,6 +158,15 @@
       "date": "2026-11-26",
       "source": "NewOrleansSaints.com",
       "url": "https://www.neworleanssaints.com/news/injury-report-cincinnati-bengals-vs-new-orleans-saints-2026-nfl-week-12-thursday"
+    },
+    {
+      "id": "1a52cd196dfb",
+      "teamId": "iup",
+      "headline": "IUP's coach is named the best in the region",
+      "summary": "Avery Moore was picked as the top coach in the Atlantic Region by the college volleyball coaches. Three of her players, Delaney Concannon, Jessica Neiman and Charlotte Potvin, were named to the all-region first team.",
+      "date": "2026-11-25",
+      "source": "IUP Athletics",
+      "url": "https://iupathletics.com/news/2026/11/25/womens-volleyball-moore-named-avca-atlantic-region-coach-of-the-year-three-crimson-hawks-earn-first-team-honors.aspx"
     },
     {
       "id": "7d638f97e06e",
@@ -4469,42 +4505,6 @@
       "date": "2026-09-04",
       "source": "IUP Athletics",
       "url": "https://iupathletics.com/sports/womens-volleyball/stats/2026/west-liberty/boxscore/15070"
-    },
-    {
-      "id": "84821406ee27",
-      "teamId": "yankees",
-      "headline": "Padres beat the Yankees on a 10th inning home run",
-      "summary": "Luis Campusano hit a two-run home run in the 10th inning Friday night in San Diego and the Padres won 3-2. New York is now four games behind first-place Tampa Bay.",
-      "date": "2026-09-04",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/yankees-fall-padres-3-2-044211013.html"
-    },
-    {
-      "id": "3dad32aa89a6",
-      "teamId": "texas",
-      "headline": "Arch Manning signs a trading card deal with Topps",
-      "summary": "Arch Manning agreed to let Topps make his trading cards and sign autographs for them. His first Topps cards will be in the new Bowman football set.",
-      "date": "2026-09-03",
-      "source": "On3",
-      "url": "https://www.on3.com/nil/news/arch-manning-inks-exclusive-trading-card-autograph-nil-deal-topps"
-    },
-    {
-      "id": "e56f3aa2f52d",
-      "teamId": "texas",
-      "headline": "Four Texas home games move up a week",
-      "summary": "Texas said four future home games will now be played a week earlier, starting with New Mexico State on August 28, 2027. College football will begin a week sooner from next season on.",
-      "date": "2026-09-03",
-      "source": "Texas Athletics",
-      "url": "https://texaslonghorns.com/news/2026/9/3/texas-football-games-date-changes"
-    },
-    {
-      "id": "603a734f60d9",
-      "teamId": "florida",
-      "headline": "Florida's opener Saturday is sold out",
-      "summary": "Florida says every seat is taken for the Florida Atlantic game. It is the 19th home game in a row that has sold out.",
-      "date": "2026-09-03",
-      "source": "Florida Gators",
-      "url": "https://floridagators.com/news/2026/9/3/football-sold-out-florida-atlantic-game-marks-19th-straight-sellout-for-gators"
     }
   ]
 }
