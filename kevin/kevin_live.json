@@ -18,7 +18,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Home game in the Superdome on Sunday at noon, on Channel 8. The Saints play the Green Bay Packers, who have won six games and lost five. New Orleans has won three games and lost eight after losing 19-9 at Cincinnati on Sunday. Tyler Shough separated his throwing shoulder in that game and is out for a while, so Spencer Rattler is expected to start at quarterback."
+        "note": "Home game in the Superdome on Sunday at noon, on Channel 8. The Saints play the Green Bay Packers, who have won six games and lost five. New Orleans has won three games and lost eight after losing 19-9 at Cincinnati on Sunday. Tyler Shough hurt his throwing shoulder in that game and will miss this one, so Spencer Rattler plays quarterback. Coach Kellen Moore said Wednesday that he hopes Shough is back in a few weeks."
       },
       "lastGame": {
         "result": "L",
@@ -30,13 +30,13 @@
       },
       "news": [
         {
-          "id": "d154621994a1",
+          "id": "e363e3ad4755",
           "teamId": "saints",
-          "headline": "Tyler Shough is out with a separated shoulder",
-          "summary": "Tyler Shough hurt his throwing shoulder in Sunday's loss at Cincinnati. Doctors say that injury takes about six weeks to heal, so his season may be over, and Spencer Rattler is expected to start Sunday against Green Bay.",
-          "date": "2026-12-01",
-          "source": "NFL.com",
-          "url": "https://www.nfl.com/news/nfl-network-saints-qb-tyler-shough-out-multiple-weeks-with-right-shoulder-injury"
+          "headline": "Tyler Shough is out but hopes to be back in a few weeks",
+          "summary": "Shough sprained a joint in his throwing shoulder in Sunday's loss at Cincinnati. Coach Kellen Moore said Wednesday that the Saints hope he can play again in a few weeks and are not shutting him down for the season.",
+          "date": "2026-12-02",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/breaking-news/article/saints-qb-tyler-shough-not-getting-added-to-ir-as-new-orleans-hopes-he-can-return-in-a-few-weeks-213952447.html"
         },
         {
           "id": "07a87fb2e8db",
@@ -74,13 +74,13 @@
       },
       "news": [
         {
-          "id": "38beb9827c55",
+          "id": "e8d58fc519be",
           "teamId": "florida",
-          "headline": "Florida signs its new players starting Wednesday",
-          "summary": "Twenty-seven high school players have promised to come to Florida, and they can sign their papers starting Wednesday. Recruiting services rank it one of the six best groups in the country, and one of its two best players is Easton Royal of Brother Martin in New Orleans.",
-          "date": "2026-12-01",
-          "source": "The Gainesville Sun",
-          "url": "https://sports.yahoo.com/college-football/articles/florida-football-closing-top-10-213756709.html"
+          "headline": "Florida signs 27 new players",
+          "summary": "Coach Jon Sumrall's first full group of high school players signed on Wednesday. ESPN ranks it the fifth best group in the country, and one of the 27 is Easton Royal, a wide receiver from Brother Martin in New Orleans.",
+          "date": "2026-12-02",
+          "source": "WCJB",
+          "url": "https://www.wcjb.com/2026/12/02/sumrall-signs-27-student-athletes-gators-national-signing-day/"
         },
         {
           "id": "5f23e1df7d51",
@@ -106,7 +106,7 @@
       "record": "7-5",
       "nextGame": {
         "label": "Bowl game — not picked yet",
-        "note": "The regular season is over. LSU won seven games and lost five, so the Tigers are going to a bowl game. Which bowl it is, and who they play, is announced on Sunday, December 6. There is a bigger question too: on Thursday at three o'clock our time, the other schools in the Southeastern Conference vote on whether LSU can stay in the league. It takes eleven of the sixteen schools to put LSU out. A judge has already said the vote can go ahead, LSU has hired lawyers to fight it, and LSU's president has told the other fifteen schools he will deal with them directly instead of going through the commissioner."
+        "note": "The regular season is over. LSU won seven games and lost five, so the Tigers are going to a bowl game. Which bowl it is, and who they play, is announced on Sunday, December 6. There is a bigger question too: the other schools in the Southeastern Conference are going to vote on whether LSU can stay in the league, and on Wednesday the SEC moved that vote to Monday, December 7. It takes eleven of the sixteen schools to vote LSU out. LSU says it wants to stay, and its board has told the school president he can hire lawyers if he needs to."
       },
       "lastGame": {
         "result": "W",
@@ -118,6 +118,24 @@
       },
       "news": [
         {
+          "id": "1e9e33ab46f3",
+          "teamId": "lsu",
+          "headline": "The SEC puts off its vote on LSU until Monday",
+          "summary": "The other schools in the Southeastern Conference were going to vote this week on whether to throw LSU out. On Wednesday the league said the vote moves to Monday, December 7, while its commissioner keeps talking with LSU's president.",
+          "date": "2026-12-02",
+          "source": "Saturday Down South",
+          "url": "https://www.saturdaydownsouth.com/news/college-football/sec-presidents-reschedule-lsu-vote-to-next-week-per-release/"
+        },
+        {
+          "id": "2f59ffe9dce6",
+          "teamId": "lsu",
+          "headline": "LSU's board tells its president to protect the school",
+          "summary": "The LSU board met Wednesday and voted, with nobody against, to let system president Wade Rousse hire lawyers and do whatever else he thinks the school needs. The board also said LSU wants to stay in the SEC.",
+          "date": "2026-12-02",
+          "source": "Fox 8 (WVUE)",
+          "url": "https://www.fox8live.com/2026/12/02/lsus-board-supervisors-empowers-rousse-defend-university-sec-fight/"
+        },
+        {
           "id": "9585feb55a68",
           "teamId": "lsu",
           "headline": "Louisiana's governor says the two sides will work it out",
@@ -125,24 +143,6 @@
           "date": "2026-12-01",
           "source": "ESPN",
           "url": "https://www.espn.com/mens-college-basketball/story/_/id/50660421/louisiana-gov-jeff-landry-sees-resolution-sec-vs-lsu"
-        },
-        {
-          "id": "a3e9467a85a6",
-          "teamId": "lsu",
-          "headline": "LSU's board meets Wednesday about suing the league",
-          "summary": "LSU's governing board called a meeting for ten o'clock Wednesday morning to talk behind closed doors about taking the Southeastern Conference to court. A judge has already cleared the way for Thursday's vote and said LSU is free to sue if it is thrown out.",
-          "date": "2026-12-01",
-          "source": "WDSU",
-          "url": "https://www.wdsu.com/article/lsu-board-supervisors-sec-litigation-meeting/74579451"
-        },
-        {
-          "id": "85f599023990",
-          "teamId": "lsu",
-          "headline": "LSU's president goes around the SEC commissioner",
-          "summary": "Wade Rousse wrote to the other fifteen school presidents that he has lost confidence in commissioner Greg Sankey and will work with Tennessee's chancellor instead. Those presidents vote Thursday on whether to put LSU out of the league.",
-          "date": "2026-12-01",
-          "source": "Knox News",
-          "url": "https://sports.yahoo.com/college-sports/articles/lsu-president-says-hell-donde-190450504.html"
         }
       ]
     },
@@ -196,10 +196,10 @@
         "homeAway": "away",
         "opponent": "Alexandria",
         "date": "2026-12-04",
+        "time": "7:00 PM",
         "venue": "Butch Stoker Stadium",
         "city": "Alexandria, LA",
-        "note": "Semifinal of the state playoffs, Friday night in Alexandria. Kickoff is at seven o'clock. It is a long drive — Alexandria is in the middle of the state, about three and a half hours from New Orleans. Brother Martin has won nine games and lost three after upsetting St. Augustine 28-27. Alexandria has won eleven games and lost one, and has not lost a home game in twenty-four tries. Its running back, Noble Williams, ran for 282 yards and four touchdowns in the last round. Brother Martin's Easton Royal, who ran for the winning touchdown against St. Augustine, has committed to play for Florida. The winner plays for the state title at the Superdome on Saturday, December 12, at noon.",
-        "time": "7:00 PM"
+        "note": "Semifinal of the state playoffs, Friday night in Alexandria. Kickoff is at seven o'clock. It is a long drive — Alexandria is in the middle of the state, about three and a half hours from New Orleans. Brother Martin has won nine games and lost three after upsetting St. Augustine 28-27. Alexandria has won eleven games and lost one, and has not lost a home game in twenty-four tries. Its running back, Noble Williams, ran for 282 yards and four touchdowns in the last round. Brother Martin's Easton Royal, who ran for the winning touchdown against St. Augustine, signed with Florida on Wednesday. The winner plays for the state title at the Superdome on Saturday, December 12, at noon."
       },
       "lastGame": {
         "result": "W",
@@ -209,6 +209,15 @@
         "date": "2026-11-27"
       },
       "news": [
+        {
+          "id": "72e23284b9dd",
+          "teamId": "brother-martin",
+          "headline": "Easton Royal of Brother Martin signs with Florida",
+          "summary": "The Crusaders receiver signed his papers with the Florida Gators on Wednesday. He is rated the best receiver in the country, and he also holds the Louisiana record in the 100-meter dash at 10.17 seconds.",
+          "date": "2026-12-02",
+          "source": "Gators Wire",
+          "url": "https://sports.yahoo.com/college-football/articles/record-setting-5-star-wr-204555129.html"
+        },
         {
           "id": "8948f43d440c",
           "teamId": "brother-martin",
@@ -226,15 +235,6 @@
           "date": "2026-11-28",
           "source": "BVM Sports",
           "url": "https://bvmsports.com/2026/11/28/check-out-the-lhsaa-statewide-football-semifinal-pairings/"
-        },
-        {
-          "id": "34a8727018d5",
-          "teamId": "brother-martin",
-          "headline": "Brother Martin upsets St. Augustine 28-27",
-          "summary": "The Crusaders beat the top-seeded Purple Knights on Friday night at Tad Gormley Stadium. St. Augustine scored late and went for two points to win instead of kicking the tie, and Brother Martin knocked the pass down.",
-          "date": "2026-11-27",
-          "source": "Crescent City Sports",
-          "url": "https://crescentcitysports.com/royal-leads-brother-martin-to-upset-win-over-top-ranked-st-augustine/"
         }
       ]
     }

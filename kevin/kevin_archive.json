@@ -7,6 +7,51 @@
   },
   "items": [
     {
+      "id": "d154621994a1",
+      "teamId": "saints",
+      "headline": "Tyler Shough is out with a separated shoulder",
+      "summary": "Tyler Shough hurt his throwing shoulder in Sunday's loss at Cincinnati. Doctors say that injury takes about six weeks to heal, so his season may be over, and Spencer Rattler is expected to start Sunday against Green Bay.",
+      "date": "2026-12-01",
+      "source": "NFL.com",
+      "url": "https://www.nfl.com/news/nfl-network-saints-qb-tyler-shough-out-multiple-weeks-with-right-shoulder-injury"
+    },
+    {
+      "id": "38beb9827c55",
+      "teamId": "florida",
+      "headline": "Florida signs its new players starting Wednesday",
+      "summary": "Twenty-seven high school players have promised to come to Florida, and they can sign their papers starting Wednesday. Recruiting services rank it one of the six best groups in the country, and one of its two best players is Easton Royal of Brother Martin in New Orleans.",
+      "date": "2026-12-01",
+      "source": "The Gainesville Sun",
+      "url": "https://sports.yahoo.com/college-football/articles/florida-football-closing-top-10-213756709.html"
+    },
+    {
+      "id": "a3e9467a85a6",
+      "teamId": "lsu",
+      "headline": "LSU's board meets Wednesday about suing the league",
+      "summary": "LSU's governing board called a meeting for ten o'clock Wednesday morning to talk behind closed doors about taking the Southeastern Conference to court. A judge has already cleared the way for Thursday's vote and said LSU is free to sue if it is thrown out.",
+      "date": "2026-12-01",
+      "source": "WDSU",
+      "url": "https://www.wdsu.com/article/lsu-board-supervisors-sec-litigation-meeting/74579451"
+    },
+    {
+      "id": "85f599023990",
+      "teamId": "lsu",
+      "headline": "LSU's president goes around the SEC commissioner",
+      "summary": "Wade Rousse wrote to the other fifteen school presidents that he has lost confidence in commissioner Greg Sankey and will work with Tennessee's chancellor instead. Those presidents vote Thursday on whether to put LSU out of the league.",
+      "date": "2026-12-01",
+      "source": "Knox News",
+      "url": "https://sports.yahoo.com/college-sports/articles/lsu-president-says-hell-donde-190450504.html"
+    },
+    {
+      "id": "34a8727018d5",
+      "teamId": "brother-martin",
+      "headline": "Brother Martin upsets St. Augustine 28-27",
+      "summary": "The Crusaders beat the top-seeded Purple Knights on Friday night at Tad Gormley Stadium. St. Augustine scored late and went for two points to win instead of kicking the tie, and Brother Martin knocked the pass down.",
+      "date": "2026-11-27",
+      "source": "Crescent City Sports",
+      "url": "https://crescentcitysports.com/royal-leads-brother-martin-to-upset-win-over-top-ranked-st-augustine/"
+    },
+    {
       "id": "eab7ea29f6b2",
       "teamId": "lsu",
       "headline": "LSU hires a lawyer ahead of Thursday's vote",

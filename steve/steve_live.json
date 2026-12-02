@@ -62,13 +62,13 @@
       },
       "news": [
         {
-          "id": "38beb9827c55",
+          "id": "e8d58fc519be",
           "teamId": "florida",
-          "headline": "Florida signs its new players starting Wednesday",
-          "summary": "Twenty-seven high school players have promised to come to Florida, and they can sign their papers starting Wednesday. Recruiting services rank it one of the six best groups in the country, and one of its two best players is Easton Royal of Brother Martin in New Orleans.",
-          "date": "2026-12-01",
-          "source": "The Gainesville Sun",
-          "url": "https://sports.yahoo.com/college-football/articles/florida-football-closing-top-10-213756709.html"
+          "headline": "Florida signs 27 new players",
+          "summary": "Coach Jon Sumrall's first full group of high school players signed on Wednesday. ESPN ranks it the fifth best group in the country, and one of the 27 is Easton Royal, a wide receiver from Brother Martin in New Orleans.",
+          "date": "2026-12-02",
+          "source": "WCJB",
+          "url": "https://www.wcjb.com/2026/12/02/sumrall-signs-27-student-athletes-gators-national-signing-day/"
         },
         {
           "id": "5f23e1df7d51",
@@ -118,6 +118,15 @@
       },
       "news": [
         {
+          "id": "063f8dcf3363",
+          "teamId": "texas",
+          "headline": "Will Muschamp is up for the top assistant coach award",
+          "summary": "Muschamp, who runs the Texas defense, is one of 15 men still in the running for the Broyles Award, which goes to the best assistant coach in the country. His defense has held the last two opponents to six points or fewer, something Texas had not done since 1983.",
+          "date": "2026-12-02",
+          "source": "Burnt Orange Nation",
+          "url": "https://sports.yahoo.com/college-football/articles/longhorns-daily-news-texas-dc-111100476.html"
+        },
+        {
           "id": "2021d0e2fd6c",
           "teamId": "texas",
           "headline": "Texas moves up to fifth and has won six in a row",
@@ -134,15 +143,6 @@
           "date": "2026-11-27",
           "source": "ESPN",
           "url": "https://www.espn.com/college-football/recap?gameId=401856756"
-        },
-        {
-          "id": "d34d98f65d90",
-          "teamId": "texas",
-          "headline": "Rasheem Biles is up for a national defense award",
-          "summary": "The Texas linebacker is one of four players left in the running for the Lott IMPACT Trophy, which honors the best defensive player in the country for what he does on the field and off it. He is the first Texas player picked as a finalist since 2020, and the winner is announced December 9.",
-          "date": "2026-11-25",
-          "source": "Texas Athletics",
-          "url": "https://texaslonghorns.com/news/2026/11/25/no-5-6-5-footballs-biles-named-lott-impact-trophy-finalist"
         }
       ]
     },
@@ -162,7 +162,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Home game in the Superdome on Sunday at noon, on Channel 8. The Saints play the Green Bay Packers, who have won six games and lost five. New Orleans has won three games and lost eight after losing 19-9 at Cincinnati on Sunday. Tyler Shough separated his throwing shoulder in that game and is out for a while, so Spencer Rattler is expected to start at quarterback."
+        "note": "Home game in the Superdome on Sunday at noon, on Channel 8. The Saints play the Green Bay Packers, who have won six games and lost five. New Orleans has won three games and lost eight after losing 19-9 at Cincinnati on Sunday. Tyler Shough hurt his throwing shoulder in that game and will miss this one, so Spencer Rattler plays quarterback. Coach Kellen Moore said Wednesday that he hopes Shough is back in a few weeks."
       },
       "lastGame": {
         "result": "L",
@@ -174,13 +174,13 @@
       },
       "news": [
         {
-          "id": "d154621994a1",
+          "id": "e363e3ad4755",
           "teamId": "saints",
-          "headline": "Tyler Shough is out with a separated shoulder",
-          "summary": "Tyler Shough hurt his throwing shoulder in Sunday's loss at Cincinnati. Doctors say that injury takes about six weeks to heal, so his season may be over, and Spencer Rattler is expected to start Sunday against Green Bay.",
-          "date": "2026-12-01",
-          "source": "NFL.com",
-          "url": "https://www.nfl.com/news/nfl-network-saints-qb-tyler-shough-out-multiple-weeks-with-right-shoulder-injury"
+          "headline": "Tyler Shough is out but hopes to be back in a few weeks",
+          "summary": "Shough sprained a joint in his throwing shoulder in Sunday's loss at Cincinnati. Coach Kellen Moore said Wednesday that the Saints hope he can play again in a few weeks and are not shutting him down for the season.",
+          "date": "2026-12-02",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/breaking-news/article/saints-qb-tyler-shough-not-getting-added-to-ir-as-new-orleans-hopes-he-can-return-in-a-few-weeks-213952447.html"
         },
         {
           "id": "07a87fb2e8db",
@@ -228,13 +228,13 @@
       },
       "news": [
         {
-          "id": "a72ec1ff5cd0",
+          "id": "1630e01ac57e",
           "teamId": "iup",
-          "headline": "Three Crimson Hawks make an All-America list",
-          "summary": "Delaney Concannon, Jessica Neiman and Charlotte Potvin were picked as honorable mention All-America by the volleyball coaches. Concannon led IUP with 293 kills this season and is one of three players in school history with 1,000 kills and 1,000 digs.",
-          "date": "2026-12-01",
+          "headline": "IUP plays Thursday for a spot in the final four",
+          "summary": "This is the first time an IUP volleyball team has reached the last eight in the country. The Crimson Hawks play Wayne State of Nebraska, which has won thirty-two games and lost three.",
+          "date": "2026-12-02",
           "source": "IUP Athletics",
-          "url": "https://iupathletics.com/news/2026/12/1/womens-volleyball-three-crimson-hawks-earn-avca-all-america-honorable-mention-honors.aspx"
+          "url": "https://iupathletics.com/news/2026/12/2/womens-volleyball-iup-volleyball-set-for-historic-elite-eight-matchup-against-wayne-state.aspx"
         },
         {
           "id": "4c09b443c3ee",
@@ -286,6 +286,15 @@
           "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"
         },
         {
+          "id": "bba3c34d299b",
+          "teamId": "yankees",
+          "headline": "Aaron Judge is healthy again",
+          "summary": "General manager Brian Cashman said Tuesday that the broken rib and the sore calf that cost Judge most of last season are both healed. Judge did not play in the playoffs in October.",
+          "date": "2026-12-01",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mlb/articles/york-yankees-announce-aaron-judge-054022569.html"
+        },
+        {
           "id": "696f968254ce",
           "teamId": "yankees",
           "headline": "The Yankees sign a young pitcher from Japan",
@@ -293,15 +302,6 @@
           "date": "2026-11-30",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/mlb/articles/yankees-announce-signing-history-making-003116881.html"
-        },
-        {
-          "id": "247697898339",
-          "teamId": "yankees",
-          "headline": "The Yankees trade Jose Caballero to Seattle",
-          "summary": "Caballero goes back to the team he started with in the big leagues. New York got a relief pitcher, Michael Rucker, and a young pitcher, and made the trade because Luis Arraez will play second base now.",
-          "date": "2026-11-30",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mlb/articles/yankees-trading-jos-caballero-mariners-042100496.html"
         }
       ]
     },

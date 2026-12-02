@@ -7,6 +7,51 @@
   },
   "items": [
     {
+      "id": "38beb9827c55",
+      "teamId": "florida",
+      "headline": "Florida signs its new players starting Wednesday",
+      "summary": "Twenty-seven high school players have promised to come to Florida, and they can sign their papers starting Wednesday. Recruiting services rank it one of the six best groups in the country, and one of its two best players is Easton Royal of Brother Martin in New Orleans.",
+      "date": "2026-12-01",
+      "source": "The Gainesville Sun",
+      "url": "https://sports.yahoo.com/college-football/articles/florida-football-closing-top-10-213756709.html"
+    },
+    {
+      "id": "d154621994a1",
+      "teamId": "saints",
+      "headline": "Tyler Shough is out with a separated shoulder",
+      "summary": "Tyler Shough hurt his throwing shoulder in Sunday's loss at Cincinnati. Doctors say that injury takes about six weeks to heal, so his season may be over, and Spencer Rattler is expected to start Sunday against Green Bay.",
+      "date": "2026-12-01",
+      "source": "NFL.com",
+      "url": "https://www.nfl.com/news/nfl-network-saints-qb-tyler-shough-out-multiple-weeks-with-right-shoulder-injury"
+    },
+    {
+      "id": "a72ec1ff5cd0",
+      "teamId": "iup",
+      "headline": "Three Crimson Hawks make an All-America list",
+      "summary": "Delaney Concannon, Jessica Neiman and Charlotte Potvin were picked as honorable mention All-America by the volleyball coaches. Concannon led IUP with 293 kills this season and is one of three players in school history with 1,000 kills and 1,000 digs.",
+      "date": "2026-12-01",
+      "source": "IUP Athletics",
+      "url": "https://iupathletics.com/news/2026/12/1/womens-volleyball-three-crimson-hawks-earn-avca-all-america-honorable-mention-honors.aspx"
+    },
+    {
+      "id": "247697898339",
+      "teamId": "yankees",
+      "headline": "The Yankees trade Jose Caballero to Seattle",
+      "summary": "Caballero goes back to the team he started with in the big leagues. New York got a relief pitcher, Michael Rucker, and a young pitcher, and made the trade because Luis Arraez will play second base now.",
+      "date": "2026-11-30",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/mlb/articles/yankees-trading-jos-caballero-mariners-042100496.html"
+    },
+    {
+      "id": "d34d98f65d90",
+      "teamId": "texas",
+      "headline": "Rasheem Biles is up for a national defense award",
+      "summary": "The Texas linebacker is one of four players left in the running for the Lott IMPACT Trophy, which honors the best defensive player in the country for what he does on the field and off it. He is the first Texas player picked as a finalist since 2020, and the winner is announced December 9.",
+      "date": "2026-11-25",
+      "source": "Texas Athletics",
+      "url": "https://texaslonghorns.com/news/2026/11/25/no-5-6-5-footballs-biles-named-lott-impact-trophy-finalist"
+    },
+    {
       "id": "5f8f68f0109d",
       "teamId": "yankees",
       "headline": "Baseball's labor deal runs out Tuesday night",
@@ -4460,51 +4505,6 @@
       "date": "2026-09-05",
       "source": "CBS Sports",
       "url": "https://www.cbssports.com/college-football/news/florida-routs-florida-atlantic-66-21-in-jon-sumralls-debut/"
-    },
-    {
-      "id": "47a27d0fad1b",
-      "teamId": "texas",
-      "headline": "Texas hosts top-ranked Ohio State on Saturday",
-      "summary": "Arch Manning threw for 305 yards and four touchdowns in the opener, and now Texas gets a rematch with Ohio State in Austin. The Buckeyes beat Texas 14-7 in last year's opening game.",
-      "date": "2026-09-05",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/college-football/news/arch-manning-will-bring-momentum-into-texas-rematch-with-ohio-state"
-    },
-    {
-      "id": "a32a66b906d4",
-      "teamId": "yankees",
-      "headline": "Yankees put Trent Grisham on the injured list",
-      "summary": "The center fielder strained his right hamstring Friday night in San Diego and will miss at least 10 days. New York called up Jasson Dominguez from the minors to take his spot.",
-      "date": "2026-09-05",
-      "source": "FOX Sports",
-      "url": "https://www.foxsports.com/articles/mlb/yankees-place-outfielder-trent-grisham-on-injured-list-aaron-judge-takes-batting-practice-again"
-    },
-    {
-      "id": "55b4db283df6",
-      "teamId": "tulane",
-      "headline": "Duke beats Tulane 17-3 in the opener",
-      "summary": "Tulane's offense never got going Saturday at Duke and the Green Wave managed only a field goal. Duke running back Nate Sheppard carried the ball 35 times for 227 yards and two touchdowns.",
-      "date": "2026-09-05",
-      "source": "Crescent City Sports",
-      "url": "https://crescentcitysports.com/tulane-inept-in-17-3-loss-at-duke/"
-    },
-    {
-      "id": "3681d23594fd",
-      "teamId": "iup",
-      "headline": "IUP beats Ashland in four sets at home",
-      "summary": "The Crimson Hawks lost the first set 26-24 on Friday and then won the next three. Delaney Concannon had a season-best 20 kills, Jessica Neiman had 18, and IUP is now 4-3.",
-      "date": "2026-09-04",
-      "source": "IUP Athletics",
-      "url": "https://iupathletics.com/sports/womens-volleyball/stats/2026/ashland-university/boxscore/15071"
-    },
-    {
-      "id": "8e2703b11343",
-      "teamId": "saints",
-      "headline": "Tyler Shough is the Saints starting quarterback",
-      "summary": "The Saints put out their lineup chart Friday for the opener at Detroit. Tyler Shough is the starter, Spencer Rattler is behind him, and Travis Etienne Jr. and Alvin Kamara are both listed first at running back.",
-      "date": "2026-09-04",
-      "source": "Louisiana Sports",
-      "url": "https://www.louisianasports.net/2026/09/04/saints-quietly-release-updated-depth-chart/saints-football/"
     }
   ]
 }
