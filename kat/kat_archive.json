@@ -2,10 +2,28 @@
   "meta": {
     "title": "Older Stories",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-01",
+    "updated": "2026-12-02",
     "note": "Stories that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "eab7ea29f6b2",
+      "teamId": "lsu",
+      "headline": "LSU hires a lawyer ahead of Thursday's vote",
+      "summary": "LSU hired a well-known lawyer and says it will ask the Southeastern Conference to pay up if the other schools vote the Tigers out on Thursday. LSU's president wrote that the school is owed its share of the conference.",
+      "date": "2026-11-30",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/college-football/news/lsu-seeks-damages-sec-if-expelled/"
+    },
+    {
+      "id": "c7a7c748183d",
+      "teamId": "lsu",
+      "headline": "LSU beats Arkansas 25-10 and keeps the Golden Boot",
+      "summary": "LSU won Saturday in Fayetteville to finish the regular season with seven wins and five losses. The Golden Boot, the trophy the two schools play for every year, stays in Baton Rouge.",
+      "date": "2026-11-28",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/recap?gameId=401856758"
+    },
     {
       "id": "ee7e0ec85d1d",
       "teamId": "saints",

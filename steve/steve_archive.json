@@ -2,10 +2,19 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-01",
+    "updated": "2026-12-02",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "5f8f68f0109d",
+      "teamId": "yankees",
+      "headline": "Baseball's labor deal runs out Tuesday night",
+      "summary": "The agreement between the owners and the players expires Tuesday, December 1, and the owners are expected to shut the players out. If that happens, no team can sign or trade a player until a new deal is made.",
+      "date": "2026-11-30",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/mlb/article/mlb-labor-faq-with-a-lockout-on-the-horizon-heres-what-baseball-fans-need-to-know-175303012.html"
+    },
     {
       "id": "ee7e0ec85d1d",
       "teamId": "saints",
@@ -4496,15 +4505,6 @@
       "date": "2026-09-04",
       "source": "Louisiana Sports",
       "url": "https://www.louisianasports.net/2026/09/04/saints-quietly-release-updated-depth-chart/saints-football/"
-    },
-    {
-      "id": "c22addbee0a1",
-      "teamId": "iup",
-      "headline": "IUP sweeps West Liberty to open its home tournament",
-      "summary": "The Crimson Hawks won 25-23, 25-21 and 25-15 on Friday at the Kovalchick Complex. It was their first home match of the year and made their record 3-3.",
-      "date": "2026-09-04",
-      "source": "IUP Athletics",
-      "url": "https://iupathletics.com/sports/womens-volleyball/stats/2026/west-liberty/boxscore/15070"
     }
   ]
 }

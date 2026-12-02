@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in steve.json and are never touched.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "teams": {
     "tulane": {
       "record": "6-6",
@@ -217,7 +217,7 @@
           "url": "https://psacsportsdigitalnetwork.com/iupathletics/",
           "note": "All three days in Kansas City are on ESPN+, which comes with YouTube TV at no extra charge, so they play in the ESPN app. Every other IUP volleyball game is free on the PSAC Sports Digital Network app. On game day, tap here to open it and look for the match."
         },
-        "note": "Thursday afternoon in Kansas City, Missouri, against Wayne State College of Nebraska. First serve is half past one our time, at Municipal Auditorium. IUP is one of the last eight teams left in the country after beating Gannon to win its region. Wayne State is the number two seed, has won thirty-two games and lost three, and has not lost a single set in this tournament. Thursday's match is on ESPN+, which comes with YouTube TV at no extra charge, so it plays in the ESPN app instead of the channel list. Every other IUP volleyball game is free on the PSAC Sports Digital Network app. On game day, tap the link just below to open the app and look for the match. You can also search PSAC on a phone, an Apple TV or a Fire TV. If IUP wins Thursday, it plays again Friday evening, and the championship match is Saturday at two o'clock our time. Those are on ESPN+ too. IUP has won twenty-six games and lost six."
+        "note": "Thursday afternoon in Kansas City, Missouri, against Wayne State College of Nebraska. First serve is half past one our time, at Municipal Auditorium. IUP is one of the last eight teams left in the country after beating Gannon to win its region. Wayne State is the number two seed, has won thirty-two games and lost three, and has not lost a single set in this tournament. Thursday's match is on ESPN+, which comes with YouTube TV at no extra charge, so it plays in the ESPN app instead of the channel list. Every other IUP volleyball game is free on the PSAC Sports Digital Network app. On game day, tap the link just below to open the app and look for the match. You can also search PSAC on a phone, an Apple TV or a Fire TV. If IUP wins Thursday, it plays again Friday, and the championship match is Saturday at two o'clock our time. Those are on ESPN+ too. IUP has won twenty-six games and lost six."
       },
       "lastGame": {
         "result": "W",
@@ -266,7 +266,7 @@
         "time": "12:35 PM",
         "venue": "Yankee Stadium",
         "city": "Bronx, NY",
-        "note": "Baseball is finished until the spring. The Yankees open the new season at home against Toronto on Thursday, March 25, at twenty-five to one in the afternoon. No channel has been announced yet. One more thing: the deal between the owners and the players runs out Tuesday night, and the owners are expected to lock the players out. If that happens, no team can sign or trade anybody until the two sides agree on a new deal."
+        "note": "Baseball is finished until the spring. The Yankees open the new season at home against Toronto on Thursday, March 25, at twenty-five to one in the afternoon. No channel has been announced yet. One more thing: the owners and the players did not agree on a new deal, so the owners locked the players out just after midnight Wednesday morning. Until the two sides settle it, no team can sign or trade anybody."
       },
       "lastGame": {
         "result": "L",
@@ -277,13 +277,13 @@
       },
       "news": [
         {
-          "id": "5f8f68f0109d",
+          "id": "4dd02727d3f4",
           "teamId": "yankees",
-          "headline": "Baseball's labor deal runs out Tuesday night",
-          "summary": "The agreement between the owners and the players expires Tuesday, December 1, and the owners are expected to shut the players out. If that happens, no team can sign or trade a player until a new deal is made.",
-          "date": "2026-11-30",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mlb/article/mlb-labor-faq-with-a-lockout-on-the-horizon-heres-what-baseball-fans-need-to-know-175303012.html"
+          "headline": "Baseball shuts down as the owners lock out the players",
+          "summary": "The owners and the players could not agree on a new deal, so the owners shut the sport down just after midnight Wednesday. No team can sign or trade a player, and teams and players are not allowed to talk to each other, until the two sides make a deal.",
+          "date": "2026-12-02",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"
         },
         {
           "id": "696f968254ce",

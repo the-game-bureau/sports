@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in kat.json and are never touched.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "teams": {
     "saints": {
       "record": "3-8",
@@ -118,6 +118,24 @@
       },
       "news": [
         {
+          "id": "9585feb55a68",
+          "teamId": "lsu",
+          "headline": "Louisiana's governor says the two sides will work it out",
+          "summary": "Governor Jeff Landry said Tuesday he is sure LSU and the Southeastern Conference will settle this, and that he is staying out of it. He called the idea of throwing LSU out of the league ridiculous and said it would cost the other schools a lot of money.",
+          "date": "2026-12-01",
+          "source": "ESPN",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50660421/louisiana-gov-jeff-landry-sees-resolution-sec-vs-lsu"
+        },
+        {
+          "id": "a3e9467a85a6",
+          "teamId": "lsu",
+          "headline": "LSU's board meets Wednesday about suing the league",
+          "summary": "LSU's governing board called a meeting for ten o'clock Wednesday morning to talk behind closed doors about taking the Southeastern Conference to court. A judge has already cleared the way for Thursday's vote and said LSU is free to sue if it is thrown out.",
+          "date": "2026-12-01",
+          "source": "WDSU",
+          "url": "https://www.wdsu.com/article/lsu-board-supervisors-sec-litigation-meeting/74579451"
+        },
+        {
           "id": "85f599023990",
           "teamId": "lsu",
           "headline": "LSU's president goes around the SEC commissioner",
@@ -125,24 +143,6 @@
           "date": "2026-12-01",
           "source": "Knox News",
           "url": "https://sports.yahoo.com/college-sports/articles/lsu-president-says-hell-donde-190450504.html"
-        },
-        {
-          "id": "eab7ea29f6b2",
-          "teamId": "lsu",
-          "headline": "LSU hires a lawyer ahead of Thursday's vote",
-          "summary": "LSU hired a well-known lawyer and says it will ask the Southeastern Conference to pay up if the other schools vote the Tigers out on Thursday. LSU's president wrote that the school is owed its share of the conference.",
-          "date": "2026-11-30",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/lsu-seeks-damages-sec-if-expelled/"
-        },
-        {
-          "id": "c7a7c748183d",
-          "teamId": "lsu",
-          "headline": "LSU beats Arkansas 25-10 and keeps the Golden Boot",
-          "summary": "LSU won Saturday in Fayetteville to finish the regular season with seven wins and five losses. The Golden Boot, the trophy the two schools play for every year, stays in Baton Rouge.",
-          "date": "2026-11-28",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/recap?gameId=401856758"
         }
       ]
     },
