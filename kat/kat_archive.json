@@ -7,6 +7,24 @@
   },
   "items": [
     {
+      "id": "1e9e33ab46f3",
+      "teamId": "lsu",
+      "headline": "The SEC puts off its vote on LSU until Monday",
+      "summary": "The other schools in the Southeastern Conference were going to vote this week on whether to throw LSU out. On Wednesday the league said the vote moves to Monday, December 7, while its commissioner keeps talking with LSU's president.",
+      "date": "2026-12-02",
+      "source": "Saturday Down South",
+      "url": "https://www.saturdaydownsouth.com/news/college-football/sec-presidents-reschedule-lsu-vote-to-next-week-per-release/"
+    },
+    {
+      "id": "c2a75d1c1765",
+      "teamId": "florida",
+      "headline": "Two Gators win conference awards for the Florida State game",
+      "summary": "J'Vari Flowers caught two Florida State passes on defense, the first two of his career, and was named the Southeastern Conference co-defensive player of the week. Jayden Woods had three sacks in the same game and was named co-defensive lineman of the week.",
+      "date": "2026-11-30",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/gators-flowers-woods-rewarded-performances-175910499.html"
+    },
+    {
       "id": "9585feb55a68",
       "teamId": "lsu",
       "headline": "Louisiana's governor says the two sides will work it out",

@@ -50,7 +50,7 @@
       "record": "8-4",
       "nextGame": {
         "label": "Bowl game — not picked yet",
-        "note": "Florida finished the season with eight wins and four losses, so the Gators are going to a bowl game. Which bowl it is, and who they play, is announced on Sunday, December 6. Quarterback Aaron Philo hurt himself against Florida State, and the team has not said yet whether he will be ready."
+        "note": "Florida finished the season with eight wins and four losses, so the Gators are going to a bowl game. Which bowl it is, and who they play, is announced on Sunday, December 6. Quarterback Aaron Philo, who got hurt against Florida State, has been cleared to practice, and coach Jon Sumrall says he expects Philo to start."
       },
       "lastGame": {
         "result": "W",
@@ -61,6 +61,15 @@
         "utc": "2026-11-27T20:30Z"
       },
       "news": [
+        {
+          "id": "4aca296b09c1",
+          "teamId": "florida",
+          "headline": "Aaron Philo is cleared and will start the bowl game",
+          "summary": "Florida's quarterback left the Florida State win with a head injury. Coach Jon Sumrall said Thursday that Philo has been cleared to practice and that he expects him to start the bowl game.",
+          "date": "2026-12-03",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/florida-gators-receive-important-injury-160032902.html"
+        },
         {
           "id": "e8d58fc519be",
           "teamId": "florida",
@@ -78,15 +87,6 @@
           "date": "2026-12-01",
           "source": "Saturday Down South",
           "url": "https://www.saturdaydownsouth.com/news/college-football/trio-of-florida-freshmen-announce-plans-to-enter-transfer-portal/"
-        },
-        {
-          "id": "c2a75d1c1765",
-          "teamId": "florida",
-          "headline": "Two Gators win conference awards for the Florida State game",
-          "summary": "J'Vari Flowers caught two Florida State passes on defense, the first two of his career, and was named the Southeastern Conference co-defensive player of the week. Jayden Woods had three sacks in the same game and was named co-defensive lineman of the week.",
-          "date": "2026-11-30",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/gators-flowers-woods-rewarded-performances-175910499.html"
         }
       ]
     },
@@ -118,6 +118,15 @@
       },
       "news": [
         {
+          "id": "f152743285d9",
+          "teamId": "texas",
+          "headline": "Four Texas players are questionable for Saturday",
+          "summary": "The conference's injury list came out Wednesday. Colin Simmons, an end who has already missed four games with a hurt ankle, is a maybe for the Georgia game, along with Zina Umeozulu, Brandon Baker and Andre Cojoe.",
+          "date": "2026-12-03",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/colin-simmons-among-4-texas-014615261.html"
+        },
+        {
           "id": "0f11c43bf3f7",
           "teamId": "texas",
           "headline": "Texas signs 23 new players",
@@ -134,15 +143,6 @@
           "date": "2026-12-02",
           "source": "Burnt Orange Nation",
           "url": "https://sports.yahoo.com/college-football/articles/longhorns-daily-news-texas-dc-111100476.html"
-        },
-        {
-          "id": "2021d0e2fd6c",
-          "teamId": "texas",
-          "headline": "Texas moves up to fifth and has won six in a row",
-          "summary": "The Longhorns climbed one spot in the coaches poll after beating Texas A&M. They play Georgia on Saturday in Atlanta, the top-ranked team in the country at eleven wins and one loss.",
-          "date": "2026-11-30",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/longhorns-climb-poll-prep-no-233043320.html"
         }
       ]
     },
@@ -203,56 +203,51 @@
       ]
     },
     "iup": {
-      "record": "26-6",
+      "record": "26-7",
       "nextGame": {
-        "homeAway": "away",
-        "opponent": "Wayne State College (Nebraska)",
-        "date": "2026-12-03",
-        "time": "1:30 PM",
-        "venue": "Municipal Auditorium",
-        "city": "Kansas City, MO",
+        "label": "Season over",
+        "note": "IUP's season ended Thursday afternoon in Kansas City. Wayne State College of Nebraska won in three sets, 25-21, 25-20 and 25-23, in front of 714 people at Municipal Auditorium. It was the first time an IUP volleyball team ever played in the last eight in the country, and the Crimson Hawks finish with twenty-six wins and seven losses. Volleyball starts again next fall.",
         "tv": {
-          "name": "ESPN+ today. PSAC app for every other game.",
-          "logo": "images/espnplus.webp",
+          "name": "PSAC Sports Digital Network app",
+          "logo": "",
           "url": "https://psacsportsdigitalnetwork.com/iupathletics/",
-          "note": "All three days in Kansas City are on ESPN+, which comes with YouTube TV at no extra charge, so they play in the ESPN app. Every other IUP volleyball game is free on the PSAC Sports Digital Network app. On game day, tap here to open it and look for the match."
-        },
-        "note": "Game day. IUP plays Wayne State College of Nebraska this afternoon in Kansas City, Missouri. First serve is half past one our time, at Municipal Auditorium. IUP is one of the last eight teams left in the country after beating Gannon to win its region. Wayne State is the number two seed, has won thirty-two games and lost three, and has not lost a single set in this tournament. Today's match is on ESPN+, which comes with YouTube TV at no extra charge, so it plays in the ESPN app instead of the channel list. Every other IUP volleyball game is free on the PSAC Sports Digital Network app. On game day, tap the link just below to open the app and look for the match. You can also search PSAC on a phone, an Apple TV or a Fire TV. If IUP wins today, it plays again Friday, and the championship match is Saturday at two o'clock our time. Those are on ESPN+ too. IUP has won twenty-six games and lost six."
+          "note": "Every IUP volleyball game is free on this app. On game day, tap here to open it and look for the match. You can also search PSAC on a phone, an Apple TV or a Fire TV."
+        }
       },
       "lastGame": {
-        "result": "W",
-        "teamScore": 3,
-        "opponentScore": 2,
-        "opponent": "Gannon",
-        "date": "2026-11-22"
+        "result": "L",
+        "teamScore": 0,
+        "opponentScore": 3,
+        "opponent": "Wayne State College (Nebraska)",
+        "date": "2026-12-03"
       },
       "news": [
         {
-          "id": "1630e01ac57e",
+          "id": "0dce36a37ef7",
           "teamId": "iup",
-          "headline": "IUP plays Thursday for a spot in the final four",
-          "summary": "This is the first time an IUP volleyball team has reached the last eight in the country. The Crimson Hawks play Wayne State of Nebraska, which has won thirty-two games and lost three.",
-          "date": "2026-12-02",
-          "source": "IUP Athletics",
-          "url": "https://iupathletics.com/news/2026/12/2/womens-volleyball-iup-volleyball-set-for-historic-elite-eight-matchup-against-wayne-state.aspx"
+          "headline": "Peyton Belcher had 2 kills in the Elite Eight",
+          "summary": "Peyton came off the bench Thursday afternoon in Kansas City and had 2 kills on 6 swings with no errors, plus a dig. She played one of the three sets.",
+          "date": "2026-12-03",
+          "source": "Wayne State Athletics box score",
+          "url": "https://wscwildcats.com/boxscore.aspx?id=6576"
         },
         {
-          "id": "4c09b443c3ee",
+          "id": "5ec841658dc5",
           "teamId": "iup",
-          "headline": "Peyton Belcher had 8 kills in the regional final",
-          "summary": "Peyton came off the bench Sunday against Gannon and hit 8 kills on 19 swings with one error. IUP was losing two sets to none when she went in, and won the match in five.",
-          "date": "2026-11-22",
-          "source": "Gannon Athletics",
-          "url": "https://gannonsports.com/news/2026/11/22/womens-volleyball-volleyball-falls-in-five-set-heartbreaker-to-iup-in-ncaa-atlantic-regional-championship.aspx"
+          "headline": "Wayne State ends IUP's season in the Elite Eight",
+          "summary": "IUP lost in three sets Thursday afternoon in Kansas City, 25-21, 25-20 and 25-23. Jessica Neiman had 13 kills, and the Crimson Hawks finish the year with twenty-six wins and seven losses.",
+          "date": "2026-12-03",
+          "source": "Wayne State Athletics box score",
+          "url": "https://wscwildcats.com/boxscore.aspx?id=6576"
         },
         {
-          "id": "b00ada9e6a6f",
+          "id": "d501a958adaf",
           "teamId": "iup",
-          "headline": "Peyton Belcher had 6 kills against Gannon",
-          "summary": "Peyton was back on the court Saturday night for the first time since October 23. She played three of the four sets and had 6 kills on 23 swings with 3 errors, plus a block at the net.",
-          "date": "2026-11-07",
+          "headline": "Three Crimson Hawks are named All-Americans",
+          "summary": "Delaney Concannon, Jessica Neiman and Charlotte Potvin all earned honorable mention All-America honors from the national coaches group on Tuesday. Concannon also became the third player in school history with 1,000 kills and 1,000 digs.",
+          "date": "2026-12-01",
           "source": "IUP Athletics",
-          "url": "https://iupathletics.com/sports/womens-volleyball/stats/2026/gannon/boxscore/15045"
+          "url": "https://iupathletics.com/news/2026/12/1/womens-volleyball-three-crimson-hawks-earn-avca-all-america-honorable-mention-honors.aspx"
         }
       ]
     },

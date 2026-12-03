@@ -7,6 +7,51 @@
   },
   "items": [
     {
+      "id": "1630e01ac57e",
+      "teamId": "iup",
+      "headline": "IUP plays Thursday for a spot in the final four",
+      "summary": "This is the first time an IUP volleyball team has reached the last eight in the country. The Crimson Hawks play Wayne State of Nebraska, which has won thirty-two games and lost three.",
+      "date": "2026-12-02",
+      "source": "IUP Athletics",
+      "url": "https://iupathletics.com/news/2026/12/2/womens-volleyball-iup-volleyball-set-for-historic-elite-eight-matchup-against-wayne-state.aspx"
+    },
+    {
+      "id": "c2a75d1c1765",
+      "teamId": "florida",
+      "headline": "Two Gators win conference awards for the Florida State game",
+      "summary": "J'Vari Flowers caught two Florida State passes on defense, the first two of his career, and was named the Southeastern Conference co-defensive player of the week. Jayden Woods had three sacks in the same game and was named co-defensive lineman of the week.",
+      "date": "2026-11-30",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/gators-flowers-woods-rewarded-performances-175910499.html"
+    },
+    {
+      "id": "2021d0e2fd6c",
+      "teamId": "texas",
+      "headline": "Texas moves up to fifth and has won six in a row",
+      "summary": "The Longhorns climbed one spot in the coaches poll after beating Texas A&M. They play Georgia on Saturday in Atlanta, the top-ranked team in the country at eleven wins and one loss.",
+      "date": "2026-11-30",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/longhorns-climb-poll-prep-no-233043320.html"
+    },
+    {
+      "id": "4c09b443c3ee",
+      "teamId": "iup",
+      "headline": "Peyton Belcher had 8 kills in the regional final",
+      "summary": "Peyton came off the bench Sunday against Gannon and hit 8 kills on 19 swings with one error. IUP was losing two sets to none when she went in, and won the match in five.",
+      "date": "2026-11-22",
+      "source": "Gannon Athletics",
+      "url": "https://gannonsports.com/news/2026/11/22/womens-volleyball-volleyball-falls-in-five-set-heartbreaker-to-iup-in-ncaa-atlantic-regional-championship.aspx"
+    },
+    {
+      "id": "b00ada9e6a6f",
+      "teamId": "iup",
+      "headline": "Peyton Belcher had 6 kills against Gannon",
+      "summary": "Peyton was back on the court Saturday night for the first time since October 23. She played three of the four sets and had 6 kills on 23 swings with 3 errors, plus a block at the net.",
+      "date": "2026-11-07",
+      "source": "IUP Athletics",
+      "url": "https://iupathletics.com/sports/womens-volleyball/stats/2026/gannon/boxscore/15045"
+    },
+    {
       "id": "8f0b7177c9d6",
       "teamId": "saints",
       "headline": "Cameron Jordan is the Saints' pick for a sportsmanship award",
@@ -4460,51 +4505,6 @@
       "date": "2026-09-06",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/mike-detillier-wwl-passing-saints-statement"
-    },
-    {
-      "id": "0225a6a72058",
-      "teamId": "yankees",
-      "headline": "Aaron Judge hits on the field again",
-      "summary": "Judge took batting practice on the field in San Diego, his first since he went on the injured list in June with a hurt rib. Manager Aaron Boone said Judge could be back during the home stand that starts Tuesday.",
-      "date": "2026-09-06",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/yankees-news-aaron-judge-continues-090000432.html"
-    },
-    {
-      "id": "f63274882f91",
-      "teamId": "yankees",
-      "headline": "Padres beat the Yankees 4-3 in San Diego",
-      "summary": "San Diego hit three home runs in a row off Gerrit Cole to start the game Sunday. New York scored three runs in the eighth inning but could not catch up.",
-      "date": "2026-09-06",
-      "source": "ESPN",
-      "url": "https://www.espn.com/mlb/game/_/gameId/401816840"
-    },
-    {
-      "id": "a833201eae9d",
-      "teamId": "iup",
-      "headline": "IUP sweeps Lake Erie for its fourth win in a row",
-      "summary": "The Crimson Hawks won 25-23, 25-16 and 25-14 on Saturday at home. Charlotte Potvin had 11 kills, Delaney Concannon had 15 digs, and IUP is now 5-3.",
-      "date": "2026-09-05",
-      "source": "IUP Athletics",
-      "url": "https://iupathletics.com/sports/womens-volleyball/stats/2026/lake-erie-college/boxscore/15072"
-    },
-    {
-      "id": "0dc89a2cc880",
-      "teamId": "iup",
-      "headline": "IUP beats Daemen to finish a perfect weekend",
-      "summary": "The Crimson Hawks lost the first set Saturday at home and then won the next three, 25-20, 25-19 and 25-18. They went 4-0 in their own tournament, and Delaney Concannon had 19 kills and 20 digs.",
-      "date": "2026-09-05",
-      "source": "IUP Athletics",
-      "url": "https://iupathletics.com/news/2026/9/5/womens-volleyball-volleyball-completes-perfect-weekend-at-crimson-hawk-classic.aspx"
-    },
-    {
-      "id": "51b381ce3be7",
-      "teamId": "saints",
-      "headline": "Kamara and Cam Jordan may miss the opener",
-      "summary": "Alvin Kamara hurt his knee in an August 18 practice and has not practiced since. Coach Kellen Moore has not ruled out Kamara or defensive end Cam Jordan for Sunday's game at Detroit.",
-      "date": "2026-09-05",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/news/saints-could-without-multiple-key-011618868.html"
     }
   ]
 }
