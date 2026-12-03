@@ -2,10 +2,46 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-02",
+    "updated": "2026-12-03",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "8f0b7177c9d6",
+      "teamId": "saints",
+      "headline": "Cameron Jordan is the Saints' pick for a sportsmanship award",
+      "summary": "Every team names one player for the Art Rooney Sportsmanship Award, and the Saints named Cameron Jordan. Players around the league vote on the winner, and nobody is allowed to vote for his own teammate.",
+      "date": "2026-11-30",
+      "source": "NewOrleansSaints.com",
+      "url": "https://www.neworleanssaints.com/news/cameron-jordan-saints-nominee-2026-art-rooney-sportsmanship-award"
+    },
+    {
+      "id": "696f968254ce",
+      "teamId": "yankees",
+      "headline": "The Yankees sign a young pitcher from Japan",
+      "summary": "Kosei Hiroike is twenty-two years old and throws as hard as ninety-seven miles an hour. He comes straight from college in Japan, and he is the first Japanese player the Yankees have signed who never played professionally at home.",
+      "date": "2026-11-30",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/mlb/articles/yankees-announce-signing-history-making-003116881.html"
+    },
+    {
+      "id": "96cec3db6177",
+      "teamId": "tulane",
+      "headline": "South Florida beats Tulane 34-24",
+      "summary": "Tulane led 24-17 early in the third quarter on Saturday in Tampa, then did not score again. South Florida went ahead on a field goal and finished it off when Zavier Hamilton caught a Tulane pass and ran it back 62 yards for a touchdown.",
+      "date": "2026-11-28",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401862839"
+    },
+    {
+      "id": "fe334f3400a2",
+      "teamId": "texas",
+      "headline": "Texas wins at Texas A&M and plays for the SEC title",
+      "summary": "Texas beat Texas A&M 16-6 on Friday night in College Station. The win sends the Longhorns to the Southeastern Conference championship game against Georgia next Saturday.",
+      "date": "2026-11-27",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/recap?gameId=401856756"
+    },
     {
       "id": "38beb9827c55",
       "teamId": "florida",
@@ -4469,42 +4505,6 @@
       "date": "2026-09-05",
       "source": "Yahoo Sports",
       "url": "https://sports.yahoo.com/news/saints-could-without-multiple-key-011618868.html"
-    },
-    {
-      "id": "028a81011339",
-      "teamId": "texas",
-      "headline": "Arch Manning throws four touchdown passes",
-      "summary": "Texas opened the season Saturday with a 59-7 win over Texas State in Austin. Manning threw for 305 yards and four touchdowns before he came out of the game in the third quarter.",
-      "date": "2026-09-05",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/arch-manning-throws-4-tds-as-no-5-texas-routs-texas-state-59-7/"
-    },
-    {
-      "id": "10c7174f3177",
-      "teamId": "tulane",
-      "headline": "Storms push back Tulane's opener at Duke",
-      "summary": "Bad weather in Durham held up Saturday's game and the stadium was cleared for a while. Kickoff moved from 2:30 to 4:00 our time.",
-      "date": "2026-09-05",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/duke-football-season-opener-vs-190633486.html"
-    },
-    {
-      "id": "5e1aeda4df4c",
-      "teamId": "yankees",
-      "headline": "Yankees beat the Padres 5-1 in San Diego",
-      "summary": "New York scored four runs in the second inning Saturday and never trailed. Carlos Rodon gave up one run in five innings, and the Yankees are now 81-61.",
-      "date": "2026-09-05",
-      "source": "CBS New York",
-      "url": "https://www.cbsnews.com/newyork/news/spencer-jones-yankees-beat-padres/"
-    },
-    {
-      "id": "d5e2a9662a87",
-      "teamId": "florida",
-      "headline": "Florida wins big in Jon Sumrall's first game",
-      "summary": "The Gators beat Florida Atlantic 66-21 on Saturday night in a sold-out stadium. Jadan Baugh ran for 160 yards and three touchdowns, and Aaron Philo threw for 275 yards.",
-      "date": "2026-09-05",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/florida-routs-florida-atlantic-66-21-in-jon-sumralls-debut/"
     }
   ]
 }

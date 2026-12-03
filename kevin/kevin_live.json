@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links and leagues live in kevin.json and are never touched.",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "teams": {
     "saints": {
       "record": "3-8",
@@ -18,7 +18,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Home game in the Superdome on Sunday at noon, on Channel 8. The Saints play the Green Bay Packers, who have won six games and lost five. New Orleans has won three games and lost eight after losing 19-9 at Cincinnati on Sunday. Tyler Shough hurt his throwing shoulder in that game and will miss this one, so Spencer Rattler plays quarterback. Coach Kellen Moore said Wednesday that he hopes Shough is back in a few weeks."
+        "note": "Home game in the Superdome on Sunday at noon, on Channel 8. The Saints play the Green Bay Packers, who have won six games and lost five. New Orleans has won three games and lost eight after losing 19-9 at Cincinnati on Sunday. Tyler Shough hurt his throwing shoulder in that game, and the Saints said Wednesday that Spencer Rattler plays quarterback in his place. Coach Kellen Moore said he hopes Shough is back in a few weeks. Drew Brees is one of the announcers on the broadcast."
       },
       "lastGame": {
         "result": "L",
@@ -29,6 +29,15 @@
         "utc": "2026-11-29T18:00Z"
       },
       "news": [
+        {
+          "id": "669e3b19d521",
+          "teamId": "saints",
+          "headline": "A newspaper ad asks the Saints to fire Mickey Loomis",
+          "summary": "A group called Who Dat Accountability paid for an ad in Wednesday's Times-Picayune that read, “Mrs. Benson, Save Our Team, Fire Mickey Loomis.” Loomis has been the Saints' general manager for more than twenty years, and the team has won three games and lost eight.",
+          "date": "2026-12-02",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/ad-times-picayune-calls-saints-195503075.html"
+        },
         {
           "id": "e363e3ad4755",
           "teamId": "saints",
@@ -46,15 +55,6 @@
           "date": "2026-11-30",
           "source": "CBS Sports",
           "url": "https://www.cbssports.com/fantasy/football/news/saints-spencer-rattler-will-start-if-shough-cant-play/"
-        },
-        {
-          "id": "8f0b7177c9d6",
-          "teamId": "saints",
-          "headline": "Cameron Jordan is the Saints' pick for a sportsmanship award",
-          "summary": "Every team names one player for the Art Rooney Sportsmanship Award, and the Saints named Cameron Jordan. Players around the league vote on the winner, and nobody is allowed to vote for his own teammate.",
-          "date": "2026-11-30",
-          "source": "NewOrleansSaints.com",
-          "url": "https://www.neworleanssaints.com/news/cameron-jordan-saints-nominee-2026-art-rooney-sportsmanship-award"
         }
       ]
     },
@@ -106,7 +106,7 @@
       "record": "7-5",
       "nextGame": {
         "label": "Bowl game — not picked yet",
-        "note": "The regular season is over. LSU won seven games and lost five, so the Tigers are going to a bowl game. Which bowl it is, and who they play, is announced on Sunday, December 6. There is a bigger question too: the other schools in the Southeastern Conference are going to vote on whether LSU can stay in the league, and on Wednesday the SEC moved that vote to Monday, December 7. It takes eleven of the sixteen schools to vote LSU out. LSU says it wants to stay, and its board has told the school president he can hire lawyers if he needs to."
+        "note": "The regular season is over. LSU won seven games and lost five, so the Tigers are going to a bowl game. Which bowl it is, and who they play, is announced on Sunday, December 6. LSU also signed 23 new high school players on Wednesday. There is a bigger question too: the other schools in the Southeastern Conference are going to vote on whether LSU can stay in the league, and that vote is now set for Monday, December 7. It takes eleven of the sixteen schools to vote LSU out. LSU says it wants to stay, and its board has told the school president he can hire lawyers if he needs to."
       },
       "lastGame": {
         "result": "W",
@@ -136,13 +136,13 @@
           "url": "https://www.fox8live.com/2026/12/02/lsus-board-supervisors-empowers-rousse-defend-university-sec-fight/"
         },
         {
-          "id": "9585feb55a68",
+          "id": "edbfd9ef09f6",
           "teamId": "lsu",
-          "headline": "Louisiana's governor says the two sides will work it out",
-          "summary": "Governor Jeff Landry said Tuesday he is sure LSU and the Southeastern Conference will settle this, and that he is staying out of it. He called the idea of throwing LSU out of the league ridiculous and said it would cost the other schools a lot of money.",
-          "date": "2026-12-01",
-          "source": "ESPN",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50660421/louisiana-gov-jeff-landry-sees-resolution-sec-vs-lsu"
+          "headline": "LSU signs 23 new players",
+          "summary": "Twenty-three high school players signed with LSU on Wednesday. It is the first full group Lane Kiffin has brought in since he took over as coach, several of them are from Louisiana, and one is quarterback Peyton Houston.",
+          "date": "2026-12-02",
+          "source": "LSU Sports",
+          "url": "https://lsusports.net/news/2026/12/02/lsu-football-signing-class-of-2027"
         }
       ]
     },
@@ -150,7 +150,7 @@
       "record": "6-6",
       "nextGame": {
         "label": "Bowl game — not picked yet",
-        "note": "The regular season is over. Tulane won six games and lost six after losing at South Florida 34-24. Six wins is enough to play in a bowl game, but there are more teams than there are spots, so the Green Wave has to wait and see. The bowl matchups are announced on Sunday, December 6. Will Hall is coming back as the coach next season."
+        "note": "The regular season is over. Tulane won six games and lost six after losing at South Florida 34-24. Six wins is enough to play in a bowl game, but there are more teams than there are spots, so the Green Wave has to wait and see. The bowl matchups are announced on Sunday, December 6. Will Hall is coming back as the coach next season, and he signed 21 new players on Wednesday."
       },
       "lastGame": {
         "result": "L",
@@ -161,6 +161,15 @@
         "utc": "2026-11-28T20:30Z"
       },
       "news": [
+        {
+          "id": "8883acfd004e",
+          "teamId": "tulane",
+          "headline": "Tulane signs 21 new players",
+          "summary": "Wednesday was the first day high school players can sign with a college, and 21 of them signed with Tulane. Five are offensive linemen and four are running backs.",
+          "date": "2026-12-02",
+          "source": "Tulane Athletics",
+          "url": "https://tulanegreenwave.com/news/2026/12/2/football-live-december-signee-list"
+        },
         {
           "id": "a271091e0746",
           "teamId": "tulane",
@@ -178,15 +187,6 @@
           "date": "2026-11-29",
           "source": "Tulane Green Wave On SI",
           "url": "https://www.si.com/college/tulane/news/tulane-s-hall-speaks-to-loss-to-usf-bowl-possibilities-01m8jm6mrx9v"
-        },
-        {
-          "id": "96cec3db6177",
-          "teamId": "tulane",
-          "headline": "South Florida beats Tulane 34-24",
-          "summary": "Tulane led 24-17 early in the third quarter on Saturday in Tampa, then did not score again. South Florida went ahead on a field goal and finished it off when Zavier Hamilton caught a Tulane pass and ran it back 62 yards for a touchdown.",
-          "date": "2026-11-28",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/game/_/gameId/401862839"
         }
       ]
     },
@@ -199,7 +199,7 @@
         "time": "7:00 PM",
         "venue": "Butch Stoker Stadium",
         "city": "Alexandria, LA",
-        "note": "Semifinal of the state playoffs, Friday night in Alexandria. Kickoff is at seven o'clock. It is a long drive — Alexandria is in the middle of the state, about three and a half hours from New Orleans. Brother Martin has won nine games and lost three after upsetting St. Augustine 28-27. Alexandria has won eleven games and lost one, and has not lost a home game in twenty-four tries. Its running back, Noble Williams, ran for 282 yards and four touchdowns in the last round. Brother Martin's Easton Royal, who ran for the winning touchdown against St. Augustine, signed with Florida on Wednesday. The winner plays for the state title at the Superdome on Saturday, December 12, at noon."
+        "note": "Semifinal of the state playoffs, Friday night in Alexandria. Kickoff is at seven o'clock. It is a long drive — Alexandria is in the middle of the state, about three and a half hours from New Orleans. Brother Martin has won nine games and lost three after upsetting St. Augustine 28-27, and it has won all seven of its road games this year. Alexandria has won eleven games and lost one, and has not lost a home game in twenty-four tries. Its running back, Noble Williams, ran for 282 yards and four touchdowns in the last round. Brother Martin's Easton Royal, who ran for the winning touchdown against St. Augustine, signed with Florida on Wednesday. The winner plays for the state title at the Superdome on Saturday, December 12, at noon."
       },
       "lastGame": {
         "result": "W",

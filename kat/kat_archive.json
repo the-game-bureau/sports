@@ -2,10 +2,37 @@
   "meta": {
     "title": "Older Stories",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-02",
+    "updated": "2026-12-03",
     "note": "Stories that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "9585feb55a68",
+      "teamId": "lsu",
+      "headline": "Louisiana's governor says the two sides will work it out",
+      "summary": "Governor Jeff Landry said Tuesday he is sure LSU and the Southeastern Conference will settle this, and that he is staying out of it. He called the idea of throwing LSU out of the league ridiculous and said it would cost the other schools a lot of money.",
+      "date": "2026-12-01",
+      "source": "ESPN",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50660421/louisiana-gov-jeff-landry-sees-resolution-sec-vs-lsu"
+    },
+    {
+      "id": "8f0b7177c9d6",
+      "teamId": "saints",
+      "headline": "Cameron Jordan is the Saints' pick for a sportsmanship award",
+      "summary": "Every team names one player for the Art Rooney Sportsmanship Award, and the Saints named Cameron Jordan. Players around the league vote on the winner, and nobody is allowed to vote for his own teammate.",
+      "date": "2026-11-30",
+      "source": "NewOrleansSaints.com",
+      "url": "https://www.neworleanssaints.com/news/cameron-jordan-saints-nominee-2026-art-rooney-sportsmanship-award"
+    },
+    {
+      "id": "96cec3db6177",
+      "teamId": "tulane",
+      "headline": "South Florida beats Tulane 34-24",
+      "summary": "Tulane led 24-17 early in the third quarter on Saturday in Tampa, then did not score again. South Florida went ahead on a field goal and finished it off when Zavier Hamilton caught a Tulane pass and ran it back 62 yards for a touchdown.",
+      "date": "2026-11-28",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401862839"
+    },
     {
       "id": "d154621994a1",
       "teamId": "saints",
