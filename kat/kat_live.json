@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in kat.json and are never touched.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "teams": {
     "saints": {
       "record": "3-8",
@@ -18,7 +18,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Home game in the Superdome on Sunday at noon, on Channel 8. The Saints play the Green Bay Packers, who have won six games and lost five. New Orleans has won three games and lost eight after losing 19-9 at Cincinnati on Sunday. Tyler Shough hurt his throwing shoulder in that game, and the Saints said Wednesday that Spencer Rattler plays quarterback in his place. Coach Kellen Moore said he hopes Shough is back in a few weeks. Drew Brees is one of the announcers on the broadcast."
+        "note": "Home game in the Superdome on Sunday at noon, on Channel 8. The Saints play the Green Bay Packers, who have won six games and lost five. New Orleans has won three games and lost eight after losing 19-9 at Cincinnati on Sunday. Spencer Rattler plays quarterback because Tyler Shough separated his throwing shoulder in that game. Coach Kellen Moore said Shough may not play again this season, but the team has not shut him down yet. Saints owner Gayle Benson said Thursday that Moore keeps his job for the rest of the season. Drew Brees is one of the announcers on the broadcast."
       },
       "lastGame": {
         "result": "L",
@@ -29,6 +29,15 @@
         "utc": "2026-11-29T18:00Z"
       },
       "news": [
+        {
+          "id": "9962c7c3b998",
+          "teamId": "saints",
+          "headline": "Gayle Benson keeps Kellen Moore and Mickey Loomis for now",
+          "summary": "The Saints owner said Thursday that coach Kellen Moore and general manager Mickey Loomis both stay through the end of this season. She said she will decide about next year once the season is over.",
+          "date": "2026-12-03",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/saints-owner-gayle-benson-kellen-moore-mickey-loomis-safe-2026-season"
+        },
         {
           "id": "669e3b19d521",
           "teamId": "saints",
@@ -46,15 +55,6 @@
           "date": "2026-12-02",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/nfl/breaking-news/article/saints-qb-tyler-shough-not-getting-added-to-ir-as-new-orleans-hopes-he-can-return-in-a-few-weeks-213952447.html"
-        },
-        {
-          "id": "07a87fb2e8db",
-          "teamId": "saints",
-          "headline": "Spencer Rattler will start if Shough cannot play",
-          "summary": "Coach Kellen Moore said Monday that Rattler takes over Sunday against Green Bay if Tyler Shough's sore shoulder keeps him out. Rattler has been the backup all season and started eight games for the Saints last year.",
-          "date": "2026-11-30",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/fantasy/football/news/saints-spencer-rattler-will-start-if-shough-cant-play/"
         }
       ]
     },
@@ -106,7 +106,7 @@
       "record": "7-5",
       "nextGame": {
         "label": "Bowl game — not picked yet",
-        "note": "The regular season is over. LSU won seven games and lost five, so the Tigers are going to a bowl game. Which bowl it is, and who they play, is announced on Sunday, December 6. The question about LSU's place in the Southeastern Conference is settled: on Thursday the league and the school reached an agreement, and LSU stays in the league in good standing. That is what the other schools had been set to vote on Monday. LSU also signed 23 new high school players on Wednesday."
+        "note": "The regular season is over. LSU won seven games and lost five, so the Tigers are going to a bowl game. Which bowl it is, and who they play, is announced on Sunday, December 6. The question about LSU's place in the Southeastern Conference is settled. On Thursday the league and the school reached an agreement, LSU stays in the league in good standing, the meeting the other schools had set for Monday is called off, and the league dropped its lawsuit against LSU. LSU also signed 23 new high school players on Wednesday."
       },
       "lastGame": {
         "result": "W",
@@ -150,7 +150,7 @@
       "record": "6-6",
       "nextGame": {
         "label": "Bowl game — not picked yet",
-        "note": "The regular season is over. Tulane won six games and lost six after losing at South Florida 34-24. Six wins is enough to play in a bowl game, but there are more teams than there are spots, so the Green Wave has to wait and see. The bowl matchups are announced on Sunday, December 6. Will Hall is coming back as the coach next season, and he signed 21 new players on Wednesday."
+        "note": "The regular season is over. Tulane won six games and lost six after losing at South Florida 34-24. Six wins is enough to play in a bowl game, but there are more teams than there are spots, so the Green Wave has to wait and see. The bowl matchups are announced on Sunday, December 6. Will Hall is coming back as the coach next season, and he signed 21 new players on Wednesday. Quarterback Kadin Semonza, who started four games this year, is leaving the team."
       },
       "lastGame": {
         "result": "L",
@@ -161,6 +161,15 @@
         "utc": "2026-11-28T20:30Z"
       },
       "news": [
+        {
+          "id": "5cfe0b5ae2c0",
+          "teamId": "tulane",
+          "headline": "Tulane quarterback Kadin Semonza is leaving",
+          "summary": "Kadin Semonza, who started four games for Tulane this season, is leaving to find another school. He threw for 804 yards and four touchdowns before he lost the starting job.",
+          "date": "2026-12-03",
+          "source": "RotoWire",
+          "url": "https://www.rotowire.com/cfootball/headlines/kadin-semonza-news-leaving-green-wave-242629"
+        },
         {
           "id": "8883acfd004e",
           "teamId": "tulane",
@@ -178,15 +187,6 @@
           "date": "2026-11-30",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/college-football/articles/tulane-reportedly-retains-coach-hall-211755683.html"
-        },
-        {
-          "teamId": "tulane",
-          "id": "2ed47e0b91e6",
-          "headline": "Will Hall says Tulane has to win its bowl game",
-          "summary": "The Tulane coach said after the South Florida loss that he is looking forward to the bowl practices and that the Green Wave has to win the game. He said it has been a while since Tulane won one.",
-          "date": "2026-11-29",
-          "source": "Tulane Green Wave On SI",
-          "url": "https://www.si.com/college/tulane/news/tulane-s-hall-speaks-to-loss-to-usf-bowl-possibilities-01m8jm6mrx9v"
         }
       ]
     }

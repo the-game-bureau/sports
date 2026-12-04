@@ -2,10 +2,28 @@
   "meta": {
     "title": "Older Stories",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-03",
+    "updated": "2026-12-04",
     "note": "Stories that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "teamId": "tulane",
+      "id": "2ed47e0b91e6",
+      "headline": "Will Hall says Tulane has to win its bowl game",
+      "summary": "The Tulane coach said after the South Florida loss that he is looking forward to the bowl practices and that the Green Wave has to win the game. He said it has been a while since Tulane won one.",
+      "date": "2026-11-29",
+      "source": "Tulane Green Wave On SI",
+      "url": "https://www.si.com/college/tulane/news/tulane-s-hall-speaks-to-loss-to-usf-bowl-possibilities-01m8jm6mrx9v"
+    },
+    {
+      "id": "07a87fb2e8db",
+      "teamId": "saints",
+      "headline": "Spencer Rattler will start if Shough cannot play",
+      "summary": "Coach Kellen Moore said Monday that Rattler takes over Sunday against Green Bay if Tyler Shough's sore shoulder keeps him out. Rattler has been the backup all season and started eight games for the Saints last year.",
+      "date": "2026-11-30",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/fantasy/football/news/saints-spencer-rattler-will-start-if-shough-cant-play/"
+    },
     {
       "id": "1e9e33ab46f3",
       "teamId": "lsu",
