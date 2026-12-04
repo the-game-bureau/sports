@@ -7,6 +7,24 @@
   },
   "items": [
     {
+      "id": "e363e3ad4755",
+      "teamId": "saints",
+      "headline": "Tyler Shough is out but hopes to be back in a few weeks",
+      "summary": "Shough sprained a joint in his throwing shoulder in Sunday's loss at Cincinnati. Coach Kellen Moore said Wednesday that the Saints hope he can play again in a few weeks and are not shutting him down for the season.",
+      "date": "2026-12-02",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/saints-qb-tyler-shough-not-getting-added-to-ir-as-new-orleans-hopes-he-can-return-in-a-few-weeks-213952447.html"
+    },
+    {
+      "id": "edbfd9ef09f6",
+      "teamId": "lsu",
+      "headline": "LSU signs 23 new players",
+      "summary": "Twenty-three high school players signed with LSU on Wednesday. It is the first full group Lane Kiffin has brought in since he took over as coach, several of them are from Louisiana, and one is quarterback Peyton Houston.",
+      "date": "2026-12-02",
+      "source": "LSU Sports",
+      "url": "https://lsusports.net/news/2026/12/02/lsu-football-signing-class-of-2027"
+    },
+    {
       "teamId": "tulane",
       "id": "2ed47e0b91e6",
       "headline": "Will Hall says Tulane has to win its bowl game",

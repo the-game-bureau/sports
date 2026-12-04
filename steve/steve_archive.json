@@ -7,6 +7,15 @@
   },
   "items": [
     {
+      "id": "e363e3ad4755",
+      "teamId": "saints",
+      "headline": "Tyler Shough is out but hopes to be back in a few weeks",
+      "summary": "Shough sprained a joint in his throwing shoulder in Sunday's loss at Cincinnati. Coach Kellen Moore said Wednesday that the Saints hope he can play again in a few weeks and are not shutting him down for the season.",
+      "date": "2026-12-02",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/saints-qb-tyler-shough-not-getting-added-to-ir-as-new-orleans-hopes-he-can-return-in-a-few-weeks-213952447.html"
+    },
+    {
       "id": "d501a958adaf",
       "teamId": "iup",
       "headline": "Three Crimson Hawks are named All-Americans",
@@ -4496,15 +4505,6 @@
       "date": "2026-09-07",
       "source": "Yahoo Sports",
       "url": "https://sports.yahoo.com/articles/jon-sumrall-seeks-growth-florida-212216317.html"
-    },
-    {
-      "id": "5efd0b5df518",
-      "teamId": "florida",
-      "headline": "Florida receiver Eric Singleton may miss Saturday",
-      "summary": "Coach Jon Sumrall said Singleton hurt his ankle in the win over Florida Atlantic and is highly questionable for the Campbell game. Sumrall said the team will not know for sure until later in the week.",
-      "date": "2026-09-07",
-      "source": "Florida Gators On SI",
-      "url": "https://www.si.com/college/florida/football/sumrall-updates-injury-status-gators-wr-eric-singleton-jr-01m1ygqg3ney"
     }
   ]
 }

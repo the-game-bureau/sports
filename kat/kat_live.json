@@ -18,7 +18,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Home game in the Superdome on Sunday at noon, on Channel 8. The Saints play the Green Bay Packers, who have won six games and lost five. New Orleans has won three games and lost eight after losing 19-9 at Cincinnati on Sunday. Spencer Rattler plays quarterback because Tyler Shough separated his throwing shoulder in that game. Coach Kellen Moore said Shough may not play again this season, but the team has not shut him down yet. Saints owner Gayle Benson said Thursday that Moore keeps his job for the rest of the season. Drew Brees is one of the announcers on the broadcast."
+        "note": "Home game in the Superdome on Sunday at noon, on Channel 8. The Saints play the Green Bay Packers, who have won six games and lost five. New Orleans has won three games and lost eight after losing 19-9 at Cincinnati on Sunday. Spencer Rattler plays quarterback. The Saints said Friday that Tyler Shough will not play because of the shoulder he hurt at Cincinnati, and two cornerbacks, Martin Emerson Jr. and Quincy Riley, are a maybe. Saints owner Gayle Benson said Thursday that coach Kellen Moore keeps his job for the rest of the season. Drew Brees is one of the announcers on the broadcast."
       },
       "lastGame": {
         "result": "L",
@@ -29,6 +29,15 @@
         "utc": "2026-11-29T18:00Z"
       },
       "news": [
+        {
+          "id": "e498dc274a9a",
+          "teamId": "saints",
+          "headline": "Tyler Shough will not play against Green Bay",
+          "summary": "The Saints put out their last injury report of the week on Friday and listed Shough out with a hurt shoulder. Spencer Rattler plays quarterback on Sunday, and two cornerbacks, Martin Emerson Jr. and Quincy Riley, are listed as a maybe.",
+          "date": "2026-12-04",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/injury-report-green-bay-packers-vs-new-orleans-saints-2026-nfl-week-13-friday"
+        },
         {
           "id": "9962c7c3b998",
           "teamId": "saints",
@@ -46,15 +55,6 @@
           "date": "2026-12-02",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/nfl/articles/ad-times-picayune-calls-saints-195503075.html"
-        },
-        {
-          "id": "e363e3ad4755",
-          "teamId": "saints",
-          "headline": "Tyler Shough is out but hopes to be back in a few weeks",
-          "summary": "Shough sprained a joint in his throwing shoulder in Sunday's loss at Cincinnati. Coach Kellen Moore said Wednesday that the Saints hope he can play again in a few weeks and are not shutting him down for the season.",
-          "date": "2026-12-02",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/breaking-news/article/saints-qb-tyler-shough-not-getting-added-to-ir-as-new-orleans-hopes-he-can-return-in-a-few-weeks-213952447.html"
         }
       ]
     },
@@ -118,6 +118,15 @@
       },
       "news": [
         {
+          "id": "c27a42d0bbf9",
+          "teamId": "lsu",
+          "headline": "LSU signs an offensive lineman on the last day",
+          "summary": "Terrance Smith, a tackle from Pennsylvania who stands six feet seven, signed with LSU on Friday, the last day high school players could sign early. Tennessee made a late run at him, and he said LSU was home.",
+          "date": "2026-12-04",
+          "source": "Saturday Down South",
+          "url": "https://www.saturdaydownsouth.com/news/college-football/lsu-holds-off-tennessee-to-sign-elite-ot-on-final-day-of-early-signing-period/"
+        },
+        {
           "id": "fb552a60819c",
           "teamId": "lsu",
           "headline": "LSU is staying in the SEC",
@@ -134,15 +143,6 @@
           "date": "2026-12-02",
           "source": "Fox 8 (WVUE)",
           "url": "https://www.fox8live.com/2026/12/02/lsus-board-supervisors-empowers-rousse-defend-university-sec-fight/"
-        },
-        {
-          "id": "edbfd9ef09f6",
-          "teamId": "lsu",
-          "headline": "LSU signs 23 new players",
-          "summary": "Twenty-three high school players signed with LSU on Wednesday. It is the first full group Lane Kiffin has brought in since he took over as coach, several of them are from Louisiana, and one is quarterback Peyton Houston.",
-          "date": "2026-12-02",
-          "source": "LSU Sports",
-          "url": "https://lsusports.net/news/2026/12/02/lsu-football-signing-class-of-2027"
         }
       ]
     },

@@ -162,7 +162,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Home game in the Superdome on Sunday at noon, on Channel 8. The Saints play the Green Bay Packers, who have won six games and lost five. New Orleans has won three games and lost eight after losing 19-9 at Cincinnati on Sunday. Spencer Rattler plays quarterback because Tyler Shough separated his throwing shoulder in that game. Coach Kellen Moore said Shough may not play again this season, but the team has not shut him down yet. Saints owner Gayle Benson said Thursday that Moore keeps his job for the rest of the season. Drew Brees is one of the announcers on the broadcast."
+        "note": "Home game in the Superdome on Sunday at noon, on Channel 8. The Saints play the Green Bay Packers, who have won six games and lost five. New Orleans has won three games and lost eight after losing 19-9 at Cincinnati on Sunday. Spencer Rattler plays quarterback. The Saints said Friday that Tyler Shough will not play because of the shoulder he hurt at Cincinnati, and two cornerbacks, Martin Emerson Jr. and Quincy Riley, are a maybe. Saints owner Gayle Benson said Thursday that coach Kellen Moore keeps his job for the rest of the season. Drew Brees is one of the announcers on the broadcast."
       },
       "lastGame": {
         "result": "L",
@@ -173,6 +173,15 @@
         "utc": "2026-11-29T18:00Z"
       },
       "news": [
+        {
+          "id": "e498dc274a9a",
+          "teamId": "saints",
+          "headline": "Tyler Shough will not play against Green Bay",
+          "summary": "The Saints put out their last injury report of the week on Friday and listed Shough out with a hurt shoulder. Spencer Rattler plays quarterback on Sunday, and two cornerbacks, Martin Emerson Jr. and Quincy Riley, are listed as a maybe.",
+          "date": "2026-12-04",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/injury-report-green-bay-packers-vs-new-orleans-saints-2026-nfl-week-13-friday"
+        },
         {
           "id": "9962c7c3b998",
           "teamId": "saints",
@@ -190,15 +199,6 @@
           "date": "2026-12-02",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/nfl/articles/ad-times-picayune-calls-saints-195503075.html"
-        },
-        {
-          "id": "e363e3ad4755",
-          "teamId": "saints",
-          "headline": "Tyler Shough is out but hopes to be back in a few weeks",
-          "summary": "Shough sprained a joint in his throwing shoulder in Sunday's loss at Cincinnati. Coach Kellen Moore said Wednesday that the Saints hope he can play again in a few weeks and are not shutting him down for the season.",
-          "date": "2026-12-02",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/breaking-news/article/saints-qb-tyler-shough-not-getting-added-to-ir-as-new-orleans-hopes-he-can-return-in-a-few-weeks-213952447.html"
         }
       ]
     },
@@ -211,7 +211,7 @@
           "name": "PSAC Sports Digital Network app",
           "logo": "",
           "url": "https://psacsportsdigitalnetwork.com/iupathletics/",
-          "note": "Every IUP volleyball game is free on this app. On game day, tap here to open it and look for the match. You can also search PSAC on a phone, an Apple TV or a Fire TV."
+          "note": "Every IUP volleyball game is free on this app. When the Crimson Hawks play again next fall, tap here on game day to open it and look for the match. You can also search PSAC on a phone, an Apple TV or a Fire TV."
         }
       },
       "lastGame": {
