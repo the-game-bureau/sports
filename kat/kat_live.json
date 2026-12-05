@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in kat.json and are never touched.",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "teams": {
     "saints": {
       "record": "3-8",
@@ -74,6 +74,15 @@
       },
       "news": [
         {
+          "id": "c3461df22962",
+          "teamId": "florida",
+          "headline": "Florida tackle Caden Jones is leaving",
+          "summary": "Jones started Florida's last four games at right tackle. His agent said Friday that the big lineman will look for another school in January.",
+          "date": "2026-12-04",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/florida-gators-6-foot-8-220750599.html"
+        },
+        {
           "id": "4aca296b09c1",
           "teamId": "florida",
           "headline": "Aaron Philo is cleared and will start the bowl game",
@@ -90,15 +99,6 @@
           "date": "2026-12-02",
           "source": "WCJB",
           "url": "https://www.wcjb.com/2026/12/02/sumrall-signs-27-student-athletes-gators-national-signing-day/"
-        },
-        {
-          "id": "5f23e1df7d51",
-          "teamId": "florida",
-          "headline": "Four Florida players say they are leaving",
-          "summary": "Three first-year players, Davian Groce, Javarii Luckas and JaReylan McCoy, and defensive back Dijon Johnson all said Tuesday that they will look for another school in January. Florida has to replace them while it gets ready for its bowl game.",
-          "date": "2026-12-01",
-          "source": "Saturday Down South",
-          "url": "https://www.saturdaydownsouth.com/news/college-football/trio-of-florida-freshmen-announce-plans-to-enter-transfer-portal/"
         }
       ]
     },

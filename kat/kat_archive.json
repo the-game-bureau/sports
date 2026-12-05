@@ -2,10 +2,19 @@
   "meta": {
     "title": "Older Stories",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-04",
+    "updated": "2026-12-05",
     "note": "Stories that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "5f23e1df7d51",
+      "teamId": "florida",
+      "headline": "Four Florida players say they are leaving",
+      "summary": "Three first-year players, Davian Groce, Javarii Luckas and JaReylan McCoy, and defensive back Dijon Johnson all said Tuesday that they will look for another school in January. Florida has to replace them while it gets ready for its bowl game.",
+      "date": "2026-12-01",
+      "source": "Saturday Down South",
+      "url": "https://www.saturdaydownsouth.com/news/college-football/trio-of-florida-freshmen-announce-plans-to-enter-transfer-portal/"
+    },
     {
       "id": "e363e3ad4755",
       "teamId": "saints",

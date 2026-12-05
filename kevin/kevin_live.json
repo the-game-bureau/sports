@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links and leagues live in kevin.json and are never touched.",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "teams": {
     "saints": {
       "record": "3-8",
@@ -74,6 +74,15 @@
       },
       "news": [
         {
+          "id": "c3461df22962",
+          "teamId": "florida",
+          "headline": "Florida tackle Caden Jones is leaving",
+          "summary": "Jones started Florida's last four games at right tackle. His agent said Friday that the big lineman will look for another school in January.",
+          "date": "2026-12-04",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/florida-gators-6-foot-8-220750599.html"
+        },
+        {
           "id": "4aca296b09c1",
           "teamId": "florida",
           "headline": "Aaron Philo is cleared and will start the bowl game",
@@ -90,15 +99,6 @@
           "date": "2026-12-02",
           "source": "WCJB",
           "url": "https://www.wcjb.com/2026/12/02/sumrall-signs-27-student-athletes-gators-national-signing-day/"
-        },
-        {
-          "id": "5f23e1df7d51",
-          "teamId": "florida",
-          "headline": "Four Florida players say they are leaving",
-          "summary": "Three first-year players, Davian Groce, Javarii Luckas and JaReylan McCoy, and defensive back Dijon Johnson all said Tuesday that they will look for another school in January. Florida has to replace them while it gets ready for its bowl game.",
-          "date": "2026-12-01",
-          "source": "Saturday Down South",
-          "url": "https://www.saturdaydownsouth.com/news/college-football/trio-of-florida-freshmen-announce-plans-to-enter-transfer-portal/"
         }
       ]
     },
@@ -191,24 +191,28 @@
       ]
     },
     "brother-martin": {
-      "record": "9-3",
+      "record": "9-4",
       "nextGame": {
-        "homeAway": "away",
-        "opponent": "Alexandria",
-        "date": "2026-12-04",
-        "time": "7:00 PM",
-        "venue": "Butch Stoker Stadium",
-        "city": "Alexandria, LA",
-        "note": "Semifinal of the state playoffs, Friday night in Alexandria. Kickoff is at seven o'clock. It is a long drive — Alexandria is in the middle of the state, about three and a half hours from New Orleans. Brother Martin has won nine games and lost three after upsetting St. Augustine 28-27, and it has won all seven of its road games this year. Alexandria has won eleven games and lost one, and has not lost a home game in twenty-five tries. Its running back, Noble Williams, ran for 282 yards and four touchdowns in the last round. Brother Martin's Easton Royal, who ran for the winning touchdown against St. Augustine, signed with Florida on Wednesday. The winner plays for the state title at the Superdome on Saturday, December 12, at noon."
+        "label": "Season over",
+        "note": "Brother Martin's season ended Friday night in Alexandria. The Crusaders were ahead by 17 points, but Alexandria scored the next 20 and won 20-17 in overtime. Brother Martin finishes with nine wins and four losses, and won seven of its eight road games. Alexandria now plays Catholic of Baton Rouge for the state title at the Superdome on Saturday, December 12, at noon. Football starts again next fall."
       },
       "lastGame": {
-        "result": "W",
-        "teamScore": 28,
-        "opponentScore": 27,
-        "opponent": "St. Augustine",
-        "date": "2026-11-27"
+        "result": "L",
+        "teamScore": 17,
+        "opponentScore": 20,
+        "opponent": "Alexandria",
+        "date": "2026-12-04"
       },
       "news": [
+        {
+          "id": "1882a7d63ce1",
+          "teamId": "brother-martin",
+          "headline": "Alexandria beats Brother Martin 20-17 in overtime",
+          "summary": "Brother Martin led by 17 points in Friday night's semifinal, and then Alexandria scored the next 20 and won it in overtime. The Crusaders' season is over at nine wins and four losses.",
+          "date": "2026-12-04",
+          "source": "KALB",
+          "url": "https://www.kalb.com/2026/12/05/ash-rallies-17-down-semifinals-against-brother-martin/"
+        },
         {
           "id": "72e23284b9dd",
           "teamId": "brother-martin",
