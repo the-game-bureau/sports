@@ -162,7 +162,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Home game in the Superdome on Sunday at noon, on Channel 8. The Saints play the Green Bay Packers, who have won six games and lost five. New Orleans has won three games and lost eight after losing 19-9 at Cincinnati on Sunday. Spencer Rattler plays quarterback. The Saints said Friday that Tyler Shough will not play because of the shoulder he hurt at Cincinnati, and two cornerbacks, Martin Emerson Jr. and Quincy Riley, are a maybe. Saints owner Gayle Benson said Thursday that coach Kellen Moore keeps his job for the rest of the season. Drew Brees is one of the announcers on the broadcast."
+        "note": "Home game in the Superdome on Sunday at noon, on Channel 8. The Saints play the Green Bay Packers, who have won six games and lost five. New Orleans has won three games and lost eight after losing 19-9 at Cincinnati on Sunday. Spencer Rattler plays quarterback. The Saints said Friday that Tyler Shough will not play because of the shoulder he hurt at Cincinnati, and two cornerbacks, Martin Emerson Jr. and Quincy Riley, are a maybe. On Saturday the Saints called up two more cornerbacks, TJ Hall Jr. and Jayden Price, in case they are needed. Saints owner Gayle Benson said Thursday that coach Kellen Moore keeps his job for the rest of the season. Drew Brees is one of the announcers on the broadcast."
       },
       "lastGame": {
         "result": "L",
@@ -174,6 +174,15 @@
       },
       "news": [
         {
+          "id": "6a7b5d3a85f6",
+          "teamId": "saints",
+          "headline": "Saints call up two cornerbacks for Sunday",
+          "summary": "New Orleans moved cornerbacks TJ Hall Jr. and Jayden Price up from the practice squad for Sunday's game. The Saints did that because two of their cornerbacks, Martin Emerson Jr. and Quincy Riley, are both a maybe.",
+          "date": "2026-12-05",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/saints-roster-moves-week-13-elevations-game-status-packers-2026"
+        },
+        {
           "id": "e498dc274a9a",
           "teamId": "saints",
           "headline": "Tyler Shough will not play against Green Bay",
@@ -183,22 +192,13 @@
           "url": "https://www.neworleanssaints.com/news/injury-report-green-bay-packers-vs-new-orleans-saints-2026-nfl-week-13-friday"
         },
         {
-          "id": "9962c7c3b998",
+          "id": "58147844f3ea",
           "teamId": "saints",
-          "headline": "Gayle Benson keeps Kellen Moore and Mickey Loomis for now",
-          "summary": "The Saints owner said Thursday that coach Kellen Moore and general manager Mickey Loomis both stay through the end of this season. She said she will decide about next year once the season is over.",
-          "date": "2026-12-03",
-          "source": "NFL.com",
-          "url": "https://www.nfl.com/news/saints-owner-gayle-benson-kellen-moore-mickey-loomis-safe-2026-season"
-        },
-        {
-          "id": "669e3b19d521",
-          "teamId": "saints",
-          "headline": "A newspaper ad asks the Saints to fire Mickey Loomis",
-          "summary": "A group called Who Dat Accountability paid for an ad in Wednesday's Times-Picayune that read, “Mrs. Benson, Save Our Team, Fire Mickey Loomis.” Loomis has been the Saints' general manager for more than twenty years, and the team has won three games and lost eight.",
-          "date": "2026-12-02",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/ad-times-picayune-calls-saints-195503075.html"
+          "headline": "Cam Jordan wins the league community award",
+          "summary": "The players' union named Cam Jordan its community most valuable player for this week. He handed out 500 turkeys with side dishes to families before Thanksgiving, and the union is giving $10,000 to his charity.",
+          "date": "2026-12-04",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/cam-jordan-nflpa-community-mvp-week-13-2026-nfl-season"
         }
       ]
     },

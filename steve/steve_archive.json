@@ -7,6 +7,24 @@
   },
   "items": [
     {
+      "id": "9962c7c3b998",
+      "teamId": "saints",
+      "headline": "Gayle Benson keeps Kellen Moore and Mickey Loomis for now",
+      "summary": "The Saints owner said Thursday that coach Kellen Moore and general manager Mickey Loomis both stay through the end of this season. She said she will decide about next year once the season is over.",
+      "date": "2026-12-03",
+      "source": "NFL.com",
+      "url": "https://www.nfl.com/news/saints-owner-gayle-benson-kellen-moore-mickey-loomis-safe-2026-season"
+    },
+    {
+      "id": "669e3b19d521",
+      "teamId": "saints",
+      "headline": "A newspaper ad asks the Saints to fire Mickey Loomis",
+      "summary": "A group called Who Dat Accountability paid for an ad in Wednesday's Times-Picayune that read, “Mrs. Benson, Save Our Team, Fire Mickey Loomis.” Loomis has been the Saints' general manager for more than twenty years, and the team has won three games and lost eight.",
+      "date": "2026-12-02",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/ad-times-picayune-calls-saints-195503075.html"
+    },
+    {
       "id": "5f23e1df7d51",
       "teamId": "florida",
       "headline": "Four Florida players say they are leaving",
@@ -4487,24 +4505,6 @@
       "date": "2026-09-08",
       "source": "ESPN",
       "url": "https://www.espn.com/mlb/game/_/gameId/401816855"
-    },
-    {
-      "id": "a6fb9905ed25",
-      "teamId": "yankees",
-      "headline": "Aaron Judge plays tonight for the first time since May",
-      "summary": "The Yankees put Judge in the lineup Tuesday against Colorado, batting third and playing right field. He missed 84 games with a cracked rib and last played on May 31.",
-      "date": "2026-09-08",
-      "source": "The Big Lead",
-      "url": "https://www.thebiglead.com/yankees-announce-first-lineup-aaron-judge-3-months/"
-    },
-    {
-      "id": "762a9ed31c0f",
-      "teamId": "texas",
-      "headline": "Texas running back Derrek Cooper is in a boot",
-      "summary": "Coach Steve Sarkisian said Cooper hurt his ankle in Saturday's win over Texas State and is wearing a walking boot. Cooper will miss the Ohio State game, and Sarkisian did not say how long he will be out.",
-      "date": "2026-09-07",
-      "source": "Austin American-Statesman",
-      "url": "https://sports.yahoo.com/articles/texas-rb-derrek-cooper-ohio-190138752.html"
     }
   ]
 }

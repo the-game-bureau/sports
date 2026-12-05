@@ -7,6 +7,24 @@
   },
   "items": [
     {
+      "id": "9962c7c3b998",
+      "teamId": "saints",
+      "headline": "Gayle Benson keeps Kellen Moore and Mickey Loomis for now",
+      "summary": "The Saints owner said Thursday that coach Kellen Moore and general manager Mickey Loomis both stay through the end of this season. She said she will decide about next year once the season is over.",
+      "date": "2026-12-03",
+      "source": "NFL.com",
+      "url": "https://www.nfl.com/news/saints-owner-gayle-benson-kellen-moore-mickey-loomis-safe-2026-season"
+    },
+    {
+      "id": "669e3b19d521",
+      "teamId": "saints",
+      "headline": "A newspaper ad asks the Saints to fire Mickey Loomis",
+      "summary": "A group called Who Dat Accountability paid for an ad in Wednesday's Times-Picayune that read, “Mrs. Benson, Save Our Team, Fire Mickey Loomis.” Loomis has been the Saints' general manager for more than twenty years, and the team has won three games and lost eight.",
+      "date": "2026-12-02",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/ad-times-picayune-calls-saints-195503075.html"
+    },
+    {
       "id": "5f23e1df7d51",
       "teamId": "florida",
       "headline": "Four Florida players say they are leaving",
@@ -4487,24 +4505,6 @@
       "date": "2026-08-17",
       "source": "WRUF",
       "url": "https://www.wruf.com/headlines/2026/08/17/florida-football-falls-outside-2026-preseason-ap-top-25-rankings/"
-    },
-    {
-      "id": "78f49bbca788",
-      "teamId": "florida",
-      "headline": "Sumrall gives injury update after scrimmage",
-      "summary": "Receiver Vernell Brown III and defensive back Dijon Johnson, who both sat out the scrimmage as a precaution, were back at full practice Monday. Defensive back Jordy Lowery was the only player actually hurt, with a minor soft-tissue injury.",
-      "date": "2026-08-17",
-      "source": "On3",
-      "url": "https://www.on3.com/teams/florida-gators/news/jon-sumrall-provides-injury-report-after-florida-gators-scrimmage/"
-    },
-    {
-      "id": "2b50cd6eef89",
-      "teamId": "lsu",
-      "headline": "LSU ranked No. 11 in preseason AP poll",
-      "summary": "The Tigers open the season Sept. 5 at home against Clemson, who did not make the poll. It is LSU's first season under new coach Lane Kiffin.",
-      "date": "2026-08-17",
-      "source": "WAFB",
-      "url": "https://www.wafb.com/2026/08/17/where-lsu-football-ranks-ap-preseason-top-25-poll/"
     }
   ]
 }
