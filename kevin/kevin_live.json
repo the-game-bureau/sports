@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links and leagues live in kevin.json and are never touched.",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "teams": {
     "saints": {
       "record": "3-8",
@@ -18,7 +18,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Home game in the Superdome on Sunday at noon, on Channel 8. The Saints play the Green Bay Packers, who have won six games and lost five. New Orleans has won three games and lost eight after losing 19-9 at Cincinnati on Sunday. Spencer Rattler plays quarterback. The Saints said Friday that Tyler Shough will not play because of the shoulder he hurt at Cincinnati, and two cornerbacks, Martin Emerson Jr. and Quincy Riley, are a maybe. On Saturday the Saints called up two more cornerbacks, TJ Hall Jr. and Jayden Price, in case they are needed. Saints owner Gayle Benson said Thursday that coach Kellen Moore keeps his job for the rest of the season. Drew Brees is one of the announcers on the broadcast."
+        "note": "The Saints play at home in the Superdome today, Sunday, at noon, on Channel 8. They play the Green Bay Packers, who have won six games and lost five. New Orleans has won three games and lost eight after losing 19-9 at Cincinnati last Sunday. Spencer Rattler plays quarterback. Tyler Shough is not playing because of the shoulder he hurt at Cincinnati, and two cornerbacks, Martin Emerson Jr. and Quincy Riley, are a maybe. On Saturday the Saints called up two more cornerbacks, TJ Hall Jr. and Jayden Price, in case they are needed. Saints owner Gayle Benson said Thursday that coach Kellen Moore keeps his job for the rest of the season. Drew Brees is one of the announcers on the broadcast."
       },
       "lastGame": {
         "result": "L",
@@ -62,7 +62,7 @@
       "record": "8-4",
       "nextGame": {
         "label": "Bowl game — not picked yet",
-        "note": "Florida finished the season with eight wins and four losses, so the Gators are going to a bowl game. Which bowl it is, and who they play, is announced on Sunday, December 6. Quarterback Aaron Philo, who got hurt against Florida State, has been cleared to practice, and coach Jon Sumrall says he expects Philo to start."
+        "note": "Florida finished the season with eight wins and four losses, so the Gators are going to a bowl game. Which bowl it is, and who they play, is announced today. The playoff teams are named first, at eleven o'clock our time on ESPN, and the rest of the bowl matchups follow. Quarterback Aaron Philo, who got hurt against Florida State, has been cleared to practice, and coach Jon Sumrall says he expects Philo to start."
       },
       "lastGame": {
         "result": "W",
@@ -106,7 +106,7 @@
       "record": "7-5",
       "nextGame": {
         "label": "Bowl game — not picked yet",
-        "note": "The regular season is over. LSU won seven games and lost five, so the Tigers are going to a bowl game. Which bowl it is, and who they play, is announced on Sunday, December 6. The question about LSU's place in the Southeastern Conference is settled. On Thursday the league and the school reached an agreement, LSU stays in the league in good standing, the meeting the other schools had set for Monday is called off, and the league dropped its lawsuit against LSU. LSU also signed 23 new high school players on Wednesday."
+        "note": "The regular season is over. LSU won seven games and lost five, so the Tigers are going to a bowl game. Which bowl it is, and who they play, is announced today. The playoff teams are named first, at eleven o'clock our time on ESPN, and the rest of the bowl matchups follow. The question about LSU's place in the Southeastern Conference is settled. The league and the school reached an agreement, LSU stays in the league in good standing, and the league dropped its lawsuit against LSU. LSU also signed 23 new high school players on Wednesday."
       },
       "lastGame": {
         "result": "W",
@@ -150,7 +150,7 @@
       "record": "6-6",
       "nextGame": {
         "label": "Bowl game — not picked yet",
-        "note": "The regular season is over. Tulane won six games and lost six after losing at South Florida 34-24. Six wins is enough to play in a bowl game, but there are more teams than there are spots, so the Green Wave has to wait and see. The bowl matchups are announced on Sunday, December 6. Will Hall is coming back as the coach next season, and he signed 21 new players on Wednesday. Quarterback Kadin Semonza, who started four games this year, is leaving the team."
+        "note": "The regular season is over. Tulane won six games and lost six after losing at South Florida 34-24. Six wins is enough to play in a bowl game, but there are more teams than there are spots, so the Green Wave has to wait and see. The matchups are announced today, after the playoff teams are named at eleven o'clock our time on ESPN. Will Hall is coming back as the coach next season, and he signed 21 new players on Wednesday. Quarterback Kadin Semonza, who started four games this year, is leaving the team."
       },
       "lastGame": {
         "result": "L",

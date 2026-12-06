@@ -1,12 +1,12 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in steve.json and are never touched.",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "teams": {
     "tulane": {
       "record": "6-6",
       "nextGame": {
         "label": "Bowl game — not picked yet",
-        "note": "The regular season is over. Tulane won six games and lost six after losing at South Florida 34-24. Six wins is enough to play in a bowl game, but there are more teams than there are spots, so the Green Wave has to wait and see. The bowl matchups are announced on Sunday, December 6. Will Hall is coming back as the coach next season, and he signed 21 new players on Wednesday. Quarterback Kadin Semonza, who started four games this year, is leaving the team."
+        "note": "The regular season is over. Tulane won six games and lost six after losing at South Florida 34-24. Six wins is enough to play in a bowl game, but there are more teams than there are spots, so the Green Wave has to wait and see. The matchups are announced today, after the playoff teams are named at eleven o'clock our time on ESPN. Will Hall is coming back as the coach next season, and he signed 21 new players on Wednesday. Quarterback Kadin Semonza, who started four games this year, is leaving the team."
       },
       "lastGame": {
         "result": "L",
@@ -50,7 +50,7 @@
       "record": "8-4",
       "nextGame": {
         "label": "Bowl game — not picked yet",
-        "note": "Florida finished the season with eight wins and four losses, so the Gators are going to a bowl game. Which bowl it is, and who they play, is announced on Sunday, December 6. Quarterback Aaron Philo, who got hurt against Florida State, has been cleared to practice, and coach Jon Sumrall says he expects Philo to start."
+        "note": "Florida finished the season with eight wins and four losses, so the Gators are going to a bowl game. Which bowl it is, and who they play, is announced today. The playoff teams are named first, at eleven o'clock our time on ESPN, and the rest of the bowl matchups follow. Quarterback Aaron Philo, who got hurt against Florida State, has been cleared to practice, and coach Jon Sumrall says he expects Philo to start."
       },
       "lastGame": {
         "result": "W",
@@ -91,32 +91,38 @@
       ]
     },
     "texas": {
-      "record": "10-2",
+      "record": "10-3",
       "nextGame": {
-        "homeAway": "neutral",
-        "opponent": "Georgia Bulldogs",
-        "date": "2026-12-05",
-        "utc": "2026-12-05T21:00Z",
-        "time": "3:00 PM",
-        "venue": "Mercedes-Benz Stadium",
-        "city": "Atlanta, GA",
-        "tv": {
-          "name": "ABC (WGNO 26)",
-          "logo": "",
-          "url": "",
-          "note": "On YouTube TV"
-        },
-        "note": "The Southeastern Conference championship game, Saturday afternoon in Atlanta. Three o'clock our time, on Channel 26. Texas earned its place by beating Texas A&M 16-6 on Friday night. Georgia is the top team in the country at eleven wins and one loss, and it has beaten Texas the last three times they played. This is also the last Southeastern Conference championship game that will ever be played. The game is being done away with after this year because the national playoff is growing to twenty-four teams."
+        "label": "Playoff and bowls — picked today",
+        "note": "Texas lost the Southeastern Conference championship game to Georgia 34-17 on Saturday afternoon in Atlanta. The Longhorns have won ten games and lost three. They find out today where they play next: the teams in the national playoff are named at eleven o'clock our time on ESPN, and the bowl matchups follow. Georgia is the top team in the country and has now won that league title three years in a row. It was the last Southeastern Conference championship game that will ever be played."
       },
       "lastGame": {
-        "result": "W",
-        "teamScore": 16,
-        "opponentScore": 6,
-        "opponent": "Texas A&M Aggies",
-        "date": "2026-11-27",
-        "utc": "2026-11-28T00:30Z"
+        "result": "L",
+        "teamScore": 17,
+        "opponentScore": 34,
+        "opponent": "Georgia Bulldogs",
+        "date": "2026-12-05",
+        "utc": "2026-12-05T21:00Z"
       },
       "news": [
+        {
+          "id": "3d35e2c9212d",
+          "teamId": "texas",
+          "headline": "Georgia beats Texas 34-17 for the SEC title",
+          "summary": "Texas fell behind 24-3 in Atlanta, then got within seven points in the fourth quarter on Arch Manning's touchdown pass to Ryan Wingo before Georgia pulled away. Georgia has won the league three years in a row, and this was the last Southeastern Conference championship game that will ever be played.",
+          "date": "2026-12-05",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50697469/georgia-holds-texas-wins-third-straight-sec-title"
+        },
+        {
+          "id": "6af8bc34ab50",
+          "teamId": "texas",
+          "headline": "Sarkisian tells Texas to put the loss behind it",
+          "summary": "Coach Steve Sarkisian said he wanted his players done being angry about the Georgia game by Saturday night so they could get ready for the national playoff. Arch Manning threw for 194 yards with one touchdown and one interception and said the team had to be better.",
+          "date": "2026-12-05",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50698546/steve-sarkisian-urges-texas-flush-sec-title-loss-georgia"
+        },
         {
           "id": "41865f56afdb",
           "teamId": "texas",
@@ -125,24 +131,6 @@
           "date": "2026-12-04",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/college-football/articles/wardell-mack-enters-portal-texas-032003868.html"
-        },
-        {
-          "id": "f152743285d9",
-          "teamId": "texas",
-          "headline": "Four Texas players are questionable for Saturday",
-          "summary": "The conference's injury list came out Wednesday. Colin Simmons, an end who has already missed four games with a hurt ankle, is a maybe for the Georgia game, along with Zina Umeozulu, Brandon Baker and Andre Cojoe.",
-          "date": "2026-12-03",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/colin-simmons-among-4-texas-014615261.html"
-        },
-        {
-          "id": "0f11c43bf3f7",
-          "teamId": "texas",
-          "headline": "Texas signs 23 new players",
-          "summary": "Twenty-three high school players signed with Texas on Wednesday, the first day they are allowed to. The recruiting service 247Sports ranks the group the seventh best in the country.",
-          "date": "2026-12-02",
-          "source": "Longhorns Wire",
-          "url": "https://sports.yahoo.com/college-football/articles/texas-football-2027-recruiting-hub-211917172.html"
         }
       ]
     },
@@ -162,7 +150,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Home game in the Superdome on Sunday at noon, on Channel 8. The Saints play the Green Bay Packers, who have won six games and lost five. New Orleans has won three games and lost eight after losing 19-9 at Cincinnati on Sunday. Spencer Rattler plays quarterback. The Saints said Friday that Tyler Shough will not play because of the shoulder he hurt at Cincinnati, and two cornerbacks, Martin Emerson Jr. and Quincy Riley, are a maybe. On Saturday the Saints called up two more cornerbacks, TJ Hall Jr. and Jayden Price, in case they are needed. Saints owner Gayle Benson said Thursday that coach Kellen Moore keeps his job for the rest of the season. Drew Brees is one of the announcers on the broadcast."
+        "note": "The Saints play at home in the Superdome today, Sunday, at noon, on Channel 8. They play the Green Bay Packers, who have won six games and lost five. New Orleans has won three games and lost eight after losing 19-9 at Cincinnati last Sunday. Spencer Rattler plays quarterback. Tyler Shough is not playing because of the shoulder he hurt at Cincinnati, and two cornerbacks, Martin Emerson Jr. and Quincy Riley, are a maybe. On Saturday the Saints called up two more cornerbacks, TJ Hall Jr. and Jayden Price, in case they are needed. Saints owner Gayle Benson said Thursday that coach Kellen Moore keeps his job for the rest of the season. Drew Brees is one of the announcers on the broadcast."
       },
       "lastGame": {
         "result": "L",
