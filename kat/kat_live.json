@@ -3,7 +3,7 @@
   "updated": "2026-12-06",
   "teams": {
     "saints": {
-      "record": "3-8",
+      "record": "3-9",
       "nextGame": {
         "homeAway": "home",
         "opponent": "Green Bay Packers",
@@ -18,17 +18,35 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play at home in the Superdome today, Sunday, at noon, on Channel 8. They play the Green Bay Packers, who have won six games and lost five. New Orleans has won three games and lost eight after losing 19-9 at Cincinnati last Sunday. Spencer Rattler plays quarterback. Tyler Shough is not playing because of the shoulder he hurt at Cincinnati, and two cornerbacks, Martin Emerson Jr. and Quincy Riley, are a maybe. On Saturday the Saints called up two more cornerbacks, TJ Hall Jr. and Jayden Price, in case they are needed. Saints owner Gayle Benson said Thursday that coach Kellen Moore keeps his job for the rest of the season. Drew Brees is one of the announcers on the broadcast."
+        "note": "Today's home game is over. Green Bay won 33-20 in the Superdome. The Saints ran the ball well, and Travis Etienne gained 118 yards and Audric Estime 106, but Spencer Rattler threw for only 114 yards and was sacked four times. Green Bay's Jordan Love threw for 344 yards and three touchdowns. New Orleans has now won three games and lost nine. Next Sunday, December 13, the Saints play at Carolina at noon on Channel 4."
       },
       "lastGame": {
         "result": "L",
-        "teamScore": 9,
-        "opponentScore": 19,
-        "opponent": "Cincinnati Bengals",
-        "date": "2026-11-29",
-        "utc": "2026-11-29T18:00Z"
+        "teamScore": 20,
+        "opponentScore": 33,
+        "opponent": "Green Bay Packers",
+        "date": "2026-12-06",
+        "utc": "2026-12-06T18:00Z"
       },
       "news": [
+        {
+          "id": "cd1df5c139c4",
+          "teamId": "saints",
+          "headline": "Green Bay beats the Saints 33-20 in the Superdome",
+          "summary": "The Saints ran for 246 yards, their best of the season, but Spencer Rattler threw for only 114 yards and was sacked four times. Green Bay's Jordan Love threw for 344 yards and three touchdowns, and New Orleans is now three wins and nine losses.",
+          "date": "2026-12-06",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/recap?gameId=401873099"
+        },
+        {
+          "id": "319a885a3ab5",
+          "teamId": "saints",
+          "headline": "Tyler Shough is fined $50,000 for taking a knee",
+          "summary": "The league fined the Saints quarterback for kneeling down instead of walking off the field after he hurt his shoulder at Cincinnati, which the league called an attempt to delay the game. Doctors later found a separated shoulder that will keep him out for weeks, and his agent is appealing the fine.",
+          "date": "2026-12-06",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game"
+        },
         {
           "id": "6a7b5d3a85f6",
           "teamId": "saints",
@@ -37,32 +55,26 @@
           "date": "2026-12-05",
           "source": "New Orleans Saints",
           "url": "https://www.neworleanssaints.com/news/saints-roster-moves-week-13-elevations-game-status-packers-2026"
-        },
-        {
-          "id": "e498dc274a9a",
-          "teamId": "saints",
-          "headline": "Tyler Shough will not play against Green Bay",
-          "summary": "The Saints put out their last injury report of the week on Friday and listed Shough out with a hurt shoulder. Spencer Rattler plays quarterback on Sunday, and two cornerbacks, Martin Emerson Jr. and Quincy Riley, are listed as a maybe.",
-          "date": "2026-12-04",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/injury-report-green-bay-packers-vs-new-orleans-saints-2026-nfl-week-13-friday"
-        },
-        {
-          "id": "58147844f3ea",
-          "teamId": "saints",
-          "headline": "Cam Jordan wins the league community award",
-          "summary": "The players' union named Cam Jordan its community most valuable player for this week. He handed out 500 turkeys with side dishes to families before Thanksgiving, and the union is giving $10,000 to his charity.",
-          "date": "2026-12-04",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/cam-jordan-nflpa-community-mvp-week-13-2026-nfl-season"
         }
       ]
     },
     "florida": {
       "record": "8-4",
       "nextGame": {
-        "label": "Bowl game — not picked yet",
-        "note": "Florida finished the season with eight wins and four losses, so the Gators are going to a bowl game. Which bowl it is, and who they play, is announced today. The playoff teams are named first, at eleven o'clock our time on ESPN, and the rest of the bowl matchups follow. Quarterback Aaron Philo, who got hurt against Florida State, has been cleared to practice, and coach Jon Sumrall says he expects Philo to start."
+        "homeAway": "neutral",
+        "opponent": "Nebraska Cornhuskers",
+        "date": "2026-12-31",
+        "utc": "2026-12-31T17:00Z",
+        "time": "11:00 AM",
+        "venue": "Raymond James Stadium",
+        "city": "Tampa, FL",
+        "tv": {
+          "name": "ESPN",
+          "logo": "images/espn.webp",
+          "url": "",
+          "note": "On YouTube TV"
+        },
+        "note": "Florida has its bowl game. The Gators play Nebraska in the ReliaQuest Bowl in Tampa, Florida, on Thursday, December 31, at eleven o'clock in the morning on ESPN. Florida won eight games and lost four and has won its last three. Nebraska won seven and lost five. Quarterback Aaron Philo has been cleared to practice, and coach Jon Sumrall says he expects Philo to start."
       },
       "lastGame": {
         "result": "W",
@@ -73,6 +85,15 @@
         "utc": "2026-11-27T20:30Z"
       },
       "news": [
+        {
+          "id": "6d72c0e55e8e",
+          "teamId": "florida",
+          "headline": "Florida plays Nebraska in the ReliaQuest Bowl",
+          "summary": "The Gators will play Nebraska in Tampa, Florida, on December 31 at eleven o'clock in the morning. Nebraska has won both of the two games these two schools have ever played.",
+          "date": "2026-12-06",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/florida-football-face-nebraska-reliaquest-193621687.html"
+        },
         {
           "id": "c3461df22962",
           "teamId": "florida",
@@ -90,23 +111,26 @@
           "date": "2026-12-03",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/college-football/articles/florida-gators-receive-important-injury-160032902.html"
-        },
-        {
-          "id": "e8d58fc519be",
-          "teamId": "florida",
-          "headline": "Florida signs 27 new players",
-          "summary": "Coach Jon Sumrall's first full group of high school players signed on Wednesday. ESPN ranks it the fifth best group in the country, and one of the 27 is Easton Royal, a wide receiver from Brother Martin in New Orleans.",
-          "date": "2026-12-02",
-          "source": "WCJB",
-          "url": "https://www.wcjb.com/2026/12/02/sumrall-signs-27-student-athletes-gators-national-signing-day/"
         }
       ]
     },
     "lsu": {
       "record": "7-5",
       "nextGame": {
-        "label": "Bowl game — not picked yet",
-        "note": "The regular season is over. LSU won seven games and lost five, so the Tigers are going to a bowl game. Which bowl it is, and who they play, is announced today. The playoff teams are named first, at eleven o'clock our time on ESPN, and the rest of the bowl matchups follow. The question about LSU's place in the Southeastern Conference is settled. The league and the school reached an agreement, LSU stays in the league in good standing, and the league dropped its lawsuit against LSU. LSU also signed 23 new high school players on Wednesday."
+        "homeAway": "neutral",
+        "opponent": "Iowa State Cyclones",
+        "date": "2027-01-02",
+        "utc": "2027-01-03T00:30Z",
+        "time": "6:30 PM",
+        "venue": "Simmons Bank Liberty Stadium",
+        "city": "Memphis, TN",
+        "tv": {
+          "name": "ABC (WGNO 26)",
+          "logo": "",
+          "url": "",
+          "note": "On YouTube TV"
+        },
+        "note": "LSU has its bowl game. The Tigers play Iowa State in the Liberty Bowl in Memphis, Tennessee, on Saturday, January 2, at half past six in the evening on Channel 26. LSU won seven games and lost five, and Iowa State won six and lost six. It is Lane Kiffin's first bowl game as LSU's coach and the first time LSU has played in this bowl since 1985."
       },
       "lastGame": {
         "result": "W",
@@ -117,6 +141,15 @@
         "utc": "2026-11-28T17:45Z"
       },
       "news": [
+        {
+          "id": "140653abd0a7",
+          "teamId": "lsu",
+          "headline": "LSU plays Iowa State in the Liberty Bowl",
+          "summary": "The Tigers will play Iowa State in Memphis, Tennessee, on Saturday, January 2, in the evening. It is LSU's first trip to this bowl game since 1985.",
+          "date": "2026-12-06",
+          "source": "WDSU",
+          "url": "https://www.wdsu.com/article/lackluster-season-will-end-with-lsu-facing-iowa-state-in-the-liberty-bowl-in-memphis/74624210"
+        },
         {
           "id": "c27a42d0bbf9",
           "teamId": "lsu",
@@ -134,23 +167,26 @@
           "date": "2026-12-03",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/college-football/breaking-news/article/lsu-to-remain-in-sec-as-a-member-in-good-standing-after-meeting-with-conference-210753094.html"
-        },
-        {
-          "id": "2f59ffe9dce6",
-          "teamId": "lsu",
-          "headline": "LSU's board tells its president to protect the school",
-          "summary": "The LSU board met Wednesday and voted, with nobody against, to let system president Wade Rousse hire lawyers and do whatever else he thinks the school needs. The board also said LSU wants to stay in the SEC.",
-          "date": "2026-12-02",
-          "source": "Fox 8 (WVUE)",
-          "url": "https://www.fox8live.com/2026/12/02/lsus-board-supervisors-empowers-rousse-defend-university-sec-fight/"
         }
       ]
     },
     "tulane": {
       "record": "6-6",
       "nextGame": {
-        "label": "Bowl game — not picked yet",
-        "note": "The regular season is over. Tulane won six games and lost six after losing at South Florida 34-24. Six wins is enough to play in a bowl game, but there are more teams than there are spots, so the Green Wave has to wait and see. The matchups are announced today, after the playoff teams are named at eleven o'clock our time on ESPN. Will Hall is coming back as the coach next season, and he signed 21 new players on Wednesday. Quarterback Kadin Semonza, who started four games this year, is leaving the team."
+        "homeAway": "neutral",
+        "opponent": "Wyoming Cowboys",
+        "date": "2026-12-24",
+        "utc": "2026-12-24T19:30Z",
+        "time": "1:30 PM",
+        "venue": "University Stadium",
+        "city": "Albuquerque, NM",
+        "tv": {
+          "name": "ESPN",
+          "logo": "images/espn.webp",
+          "url": "",
+          "note": "On YouTube TV"
+        },
+        "note": "Tulane has its bowl game. The Green Wave plays Wyoming in the New Mexico Bowl on Christmas Eve, Thursday, December 24, at half past one in the afternoon on ESPN. The game is in Albuquerque, New Mexico. Tulane won six games and lost six this season, and Wyoming won seven and lost five. This is the first time Tulane has played in this bowl. Will Hall is coming back as the coach next season."
       },
       "lastGame": {
         "result": "L",
@@ -161,6 +197,15 @@
         "utc": "2026-11-28T20:30Z"
       },
       "news": [
+        {
+          "id": "694680dec36f",
+          "teamId": "tulane",
+          "headline": "Tulane plays Wyoming in the New Mexico Bowl",
+          "summary": "The Green Wave got its bowl spot on Sunday and will play Wyoming in Albuquerque, New Mexico, on Christmas Eve. It is the first time Tulane has ever played in this bowl game.",
+          "date": "2026-12-06",
+          "source": "WDSU",
+          "url": "https://www.wdsu.com/article/tulane-to-face-wyoming-in-the-new-mexico-bowl/74624253"
+        },
         {
           "id": "5cfe0b5ae2c0",
           "teamId": "tulane",
@@ -178,15 +223,6 @@
           "date": "2026-12-02",
           "source": "Tulane Athletics",
           "url": "https://tulanegreenwave.com/news/2026/12/2/football-live-december-signee-list"
-        },
-        {
-          "id": "a271091e0746",
-          "teamId": "tulane",
-          "headline": "Tulane is keeping Will Hall as its coach",
-          "summary": "Hall will be back for a second season after finishing his first one with six wins and six losses. The school has not announced it, but two reports say the decision is made.",
-          "date": "2026-11-30",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/tulane-reportedly-retains-coach-hall-211755683.html"
         }
       ]
     }

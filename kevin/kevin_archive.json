@@ -7,6 +7,51 @@
   },
   "items": [
     {
+      "id": "e498dc274a9a",
+      "teamId": "saints",
+      "headline": "Tyler Shough will not play against Green Bay",
+      "summary": "The Saints put out their last injury report of the week on Friday and listed Shough out with a hurt shoulder. Spencer Rattler plays quarterback on Sunday, and two cornerbacks, Martin Emerson Jr. and Quincy Riley, are listed as a maybe.",
+      "date": "2026-12-04",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/injury-report-green-bay-packers-vs-new-orleans-saints-2026-nfl-week-13-friday"
+    },
+    {
+      "id": "58147844f3ea",
+      "teamId": "saints",
+      "headline": "Cam Jordan wins the league community award",
+      "summary": "The players' union named Cam Jordan its community most valuable player for this week. He handed out 500 turkeys with side dishes to families before Thanksgiving, and the union is giving $10,000 to his charity.",
+      "date": "2026-12-04",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/cam-jordan-nflpa-community-mvp-week-13-2026-nfl-season"
+    },
+    {
+      "id": "e8d58fc519be",
+      "teamId": "florida",
+      "headline": "Florida signs 27 new players",
+      "summary": "Coach Jon Sumrall's first full group of high school players signed on Wednesday. ESPN ranks it the fifth best group in the country, and one of the 27 is Easton Royal, a wide receiver from Brother Martin in New Orleans.",
+      "date": "2026-12-02",
+      "source": "WCJB",
+      "url": "https://www.wcjb.com/2026/12/02/sumrall-signs-27-student-athletes-gators-national-signing-day/"
+    },
+    {
+      "id": "2f59ffe9dce6",
+      "teamId": "lsu",
+      "headline": "LSU's board tells its president to protect the school",
+      "summary": "The LSU board met Wednesday and voted, with nobody against, to let system president Wade Rousse hire lawyers and do whatever else he thinks the school needs. The board also said LSU wants to stay in the SEC.",
+      "date": "2026-12-02",
+      "source": "Fox 8 (WVUE)",
+      "url": "https://www.fox8live.com/2026/12/02/lsus-board-supervisors-empowers-rousse-defend-university-sec-fight/"
+    },
+    {
+      "id": "a271091e0746",
+      "teamId": "tulane",
+      "headline": "Tulane is keeping Will Hall as its coach",
+      "summary": "Hall will be back for a second season after finishing his first one with six wins and six losses. The school has not announced it, but two reports say the decision is made.",
+      "date": "2026-11-30",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/tulane-reportedly-retains-coach-hall-211755683.html"
+    },
+    {
       "id": "9962c7c3b998",
       "teamId": "saints",
       "headline": "Gayle Benson keeps Kellen Moore and Mickey Loomis for now",
@@ -4460,51 +4505,6 @@
       "date": "2026-08-18",
       "source": "LSU Athletics",
       "url": "https://lsusports.net/news/2026/08/18/three-tigers-on-ap-preseason-all-america-teams"
-    },
-    {
-      "id": "9c927efa32d5",
-      "teamId": "saints",
-      "headline": "Rookie receiver Jordyn Tyson out 8 weeks",
-      "summary": "First-round pick Jordyn Tyson strained his hamstring and is expected to miss about eight weeks. Coach Kellen Moore says this injury is not related to his past hamstring problems.",
-      "date": "2026-08-18",
-      "source": "Louisiana Radio Network",
-      "url": "https://louisianaradionetwork.com/2026/08/18/47836/"
-    },
-    {
-      "id": "3627ef62f53f",
-      "teamId": "saints",
-      "headline": "Saints, Cowboys scuffle in joint practice",
-      "summary": "Tuesday's joint practice with the Cowboys in Oxnard got chippy, with several scuffles breaking out. Coach Kellen Moore said the team still got the work it needed done.",
-      "date": "2026-08-18",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/morning-break-saints-look-ahead-to-rams-matchup-following-cowboys-joint-practice-new-orleans-news-headlines-8-19-2026"
-    },
-    {
-      "id": "69678f73ab72",
-      "teamId": "lsu",
-      "headline": "Trey'Dez Green named to Walter Camp watch list",
-      "summary": "The junior tight end is the only tight end on the 50-player list for national player of the year. He already holds LSU's career record for receiving touchdowns by a tight end.",
-      "date": "2026-08-18",
-      "source": "And The Valley Shook",
-      "url": "https://www.andthevalleyshook.com/lsu-tigers-football/51718/treydez-green-named-to-walter-camp-award-watch-list"
-    },
-    {
-      "id": "7bbc018fb7d6",
-      "teamId": "florida",
-      "headline": "QB battle still even after first scrimmage",
-      "summary": "Neither Aaron Philo nor Tramell Jones Jr. has separated himself in fall camp, coach Jon Sumrall said after Florida's first scrimmage. The competition is expected to continue right up until the season opener.",
-      "date": "2026-08-17",
-      "source": "WRUF",
-      "url": "https://www.wruf.com/headlines/2026/08/17/jon-sumrall-floridas-quarterback-battle-still-even-after-first-scrimmage/"
-    },
-    {
-      "id": "2b2be0a927cc",
-      "teamId": "florida",
-      "headline": "Florida left out of preseason AP Top 25",
-      "summary": "The Gators didn't crack the AP's preseason poll, though they had the second-most votes among unranked teams. It's a fresh-start season under new coach Jon Sumrall, so this is the low point expectations can only rise from.",
-      "date": "2026-08-17",
-      "source": "WRUF",
-      "url": "https://www.wruf.com/headlines/2026/08/17/florida-football-falls-outside-2026-preseason-ap-top-25-rankings/"
     }
   ]
 }

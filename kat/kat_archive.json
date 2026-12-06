@@ -7,6 +7,51 @@
   },
   "items": [
     {
+      "id": "e498dc274a9a",
+      "teamId": "saints",
+      "headline": "Tyler Shough will not play against Green Bay",
+      "summary": "The Saints put out their last injury report of the week on Friday and listed Shough out with a hurt shoulder. Spencer Rattler plays quarterback on Sunday, and two cornerbacks, Martin Emerson Jr. and Quincy Riley, are listed as a maybe.",
+      "date": "2026-12-04",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/injury-report-green-bay-packers-vs-new-orleans-saints-2026-nfl-week-13-friday"
+    },
+    {
+      "id": "58147844f3ea",
+      "teamId": "saints",
+      "headline": "Cam Jordan wins the league community award",
+      "summary": "The players' union named Cam Jordan its community most valuable player for this week. He handed out 500 turkeys with side dishes to families before Thanksgiving, and the union is giving $10,000 to his charity.",
+      "date": "2026-12-04",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/cam-jordan-nflpa-community-mvp-week-13-2026-nfl-season"
+    },
+    {
+      "id": "e8d58fc519be",
+      "teamId": "florida",
+      "headline": "Florida signs 27 new players",
+      "summary": "Coach Jon Sumrall's first full group of high school players signed on Wednesday. ESPN ranks it the fifth best group in the country, and one of the 27 is Easton Royal, a wide receiver from Brother Martin in New Orleans.",
+      "date": "2026-12-02",
+      "source": "WCJB",
+      "url": "https://www.wcjb.com/2026/12/02/sumrall-signs-27-student-athletes-gators-national-signing-day/"
+    },
+    {
+      "id": "2f59ffe9dce6",
+      "teamId": "lsu",
+      "headline": "LSU's board tells its president to protect the school",
+      "summary": "The LSU board met Wednesday and voted, with nobody against, to let system president Wade Rousse hire lawyers and do whatever else he thinks the school needs. The board also said LSU wants to stay in the SEC.",
+      "date": "2026-12-02",
+      "source": "Fox 8 (WVUE)",
+      "url": "https://www.fox8live.com/2026/12/02/lsus-board-supervisors-empowers-rousse-defend-university-sec-fight/"
+    },
+    {
+      "id": "a271091e0746",
+      "teamId": "tulane",
+      "headline": "Tulane is keeping Will Hall as its coach",
+      "summary": "Hall will be back for a second season after finishing his first one with six wins and six losses. The school has not announced it, but two reports say the decision is made.",
+      "date": "2026-11-30",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/tulane-reportedly-retains-coach-hall-211755683.html"
+    },
+    {
       "id": "9962c7c3b998",
       "teamId": "saints",
       "headline": "Gayle Benson keeps Kellen Moore and Mickey Loomis for now",
