@@ -2,10 +2,19 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "The Game Bureau",
-    "updated": "2026-12-06",
+    "updated": "2026-12-07",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "6a7b5d3a85f6",
+      "teamId": "saints",
+      "headline": "Saints call up two cornerbacks for Sunday",
+      "summary": "New Orleans moved cornerbacks TJ Hall Jr. and Jayden Price up from the practice squad for Sunday's game. The Saints did that because two of their cornerbacks, Martin Emerson Jr. and Quincy Riley, are both a maybe.",
+      "date": "2026-12-05",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/saints-roster-moves-week-13-elevations-game-status-packers-2026"
+    },
     {
       "id": "e498dc274a9a",
       "teamId": "saints",
@@ -4496,15 +4505,6 @@
       "date": "2026-08-19",
       "source": "WAFB",
       "url": "https://www.wafb.com/2026/08/19/saints-kamara-expected-be-sidelined-least-month-with-knee-sprain-report-says/"
-    },
-    {
-      "id": "5ae2204af7c4",
-      "teamId": "lsu",
-      "headline": "Three Tigers make AP Preseason All-America teams",
-      "summary": "Tight end Trey'Dez Green earned first-team honors, while transfers Jordan Seaton and Ty Benefield made second team. It is a strong vote of confidence for Lane Kiffin's first LSU roster.",
-      "date": "2026-08-18",
-      "source": "LSU Athletics",
-      "url": "https://lsusports.net/news/2026/08/18/three-tigers-on-ap-preseason-all-america-teams"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in steve.json and are never touched.",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "teams": {
     "tulane": {
       "record": "6-6",
@@ -130,7 +130,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Texas is in the national playoff. The Longhorns are the fifth team of twelve, and they play at home in Austin against Boise State on Saturday, December 19, at half past two in the afternoon on TNT. Texas has won ten games and lost three. Wake Forest passed Texas for the fourth spot on Sunday, so the Longhorns play this first-round game instead of getting a week off. If Texas wins, it plays Wake Forest in the Rose Bowl on New Year's Day."
+        "note": "Texas is in the national playoff. The Longhorns are the fifth team of twelve, and they play at home in Austin against Boise State on Saturday, December 19, at half past two in the afternoon on TNT. Texas has won ten games and lost three. Boise State won eleven games and lost two and is the Pac-12 champion. Wake Forest passed Texas for the fourth spot on Sunday, so the Longhorns play this first-round game instead of getting a week off. If Texas wins, it plays Wake Forest in the Rose Bowl on New Year's Day."
       },
       "lastGame": {
         "result": "L",
@@ -173,20 +173,20 @@
     "saints": {
       "record": "3-9",
       "nextGame": {
-        "homeAway": "home",
-        "opponent": "Green Bay Packers",
-        "date": "2026-12-06",
-        "utc": "2026-12-06T18:00Z",
+        "homeAway": "away",
+        "opponent": "Carolina Panthers",
+        "date": "2026-12-13",
+        "utc": "2026-12-13T18:00Z",
         "time": "12:00 PM",
-        "venue": "Caesars Superdome",
-        "city": "New Orleans, LA",
+        "venue": "Bank of America Stadium",
+        "city": "Charlotte, NC",
         "tv": {
-          "name": "Fox 8 (WVUE)",
-          "logo": "images/fox8.png",
+          "name": "WWL 4 (CBS)",
+          "logo": "",
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Today's home game is over. Green Bay won 33-20 in the Superdome. The Saints ran the ball well, and Travis Etienne gained 118 yards and Audric Estime 106, but Spencer Rattler threw for only 114 yards and was sacked four times. Green Bay's Jordan Love threw for 344 yards and three touchdowns. New Orleans has now won three games and lost nine. Next Sunday, December 13, the Saints play at Carolina at noon on Channel 4."
+        "note": "The Saints play at Carolina next Sunday, December 13, at noon our time, on Channel 4. Spencer Rattler should start again at quarterback. Tyler Shough hurt his shoulder two weeks ago and will be out a while longer. New Orleans has won three games and lost nine and has lost four in a row. Carolina has won six and lost six."
       },
       "lastGame": {
         "result": "L",
@@ -197,6 +197,15 @@
         "utc": "2026-12-06T18:00Z"
       },
       "news": [
+        {
+          "id": "bcfac07fc0d0",
+          "teamId": "saints",
+          "headline": "Saints fans put up billboards near the Superdome",
+          "summary": "A fan group put up billboards by the Superdome before Sunday's game that read \"No Moore. Loomis must go,\" asking the team to let go of coach Kellen Moore and general manager Mickey Loomis. Owner Gayle Benson says both men will finish the season and that she will decide about them when it ends.",
+          "date": "2026-12-06",
+          "source": "WDSU New Orleans",
+          "url": "https://www.wdsu.com/article/newspaper-ad-now-billboards-around-superdome-saints-fans-express-frustration-with-team-leaders/74623595"
+        },
         {
           "id": "cd1df5c139c4",
           "teamId": "saints",
@@ -214,15 +223,6 @@
           "date": "2026-12-06",
           "source": "ESPN",
           "url": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game"
-        },
-        {
-          "id": "6a7b5d3a85f6",
-          "teamId": "saints",
-          "headline": "Saints call up two cornerbacks for Sunday",
-          "summary": "New Orleans moved cornerbacks TJ Hall Jr. and Jayden Price up from the practice squad for Sunday's game. The Saints did that because two of their cornerbacks, Martin Emerson Jr. and Quincy Riley, are both a maybe.",
-          "date": "2026-12-05",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/saints-roster-moves-week-13-elevations-game-status-packers-2026"
         }
       ]
     },

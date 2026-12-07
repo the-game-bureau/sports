@@ -2,10 +2,19 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-06",
+    "updated": "2026-12-07",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "6a7b5d3a85f6",
+      "teamId": "saints",
+      "headline": "Saints call up two cornerbacks for Sunday",
+      "summary": "New Orleans moved cornerbacks TJ Hall Jr. and Jayden Price up from the practice squad for Sunday's game. The Saints did that because two of their cornerbacks, Martin Emerson Jr. and Quincy Riley, are both a maybe.",
+      "date": "2026-12-05",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/saints-roster-moves-week-13-elevations-game-status-packers-2026"
+    },
     {
       "id": "41865f56afdb",
       "teamId": "texas",
@@ -4496,15 +4505,6 @@
       "date": "2026-09-10",
       "source": "Yahoo Sports",
       "url": "https://sports.yahoo.com/articles/why-aaron-judge-not-playing-200412303.html"
-    },
-    {
-      "id": "6df0e4a96cab",
-      "teamId": "saints",
-      "headline": "Kamara practices again, but Cam Jordan sits out",
-      "summary": "Alvin Kamara practiced Thursday in a limited way as his sore knee gets better before Sunday's opener at Detroit. Cam Jordan did not practice at all with his hurt hamstring, and tight end Oscar Delp and running back Audric Estime sat out too.",
-      "date": "2026-09-10",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/injury-report-detroit-lions-vs-new-orleans-saints-2026-nfl-week-1-thursday"
     }
   ]
 }
