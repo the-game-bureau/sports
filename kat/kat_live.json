@@ -18,7 +18,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play at Carolina next Sunday, December 13, at noon our time, on Channel 4. Spencer Rattler should start again at quarterback. Tyler Shough hurt his shoulder two weeks ago and will be out a while longer. New Orleans has won three games and lost nine and has lost four in a row. Carolina has won six and lost six."
+        "note": "The Saints play at Carolina this coming Sunday, December 13, at noon our time, on Channel 4. Spencer Rattler should start again at quarterback. Tyler Shough hurt his shoulder at Cincinnati and will be out a while longer. New Orleans has won three games and lost nine and has lost four in a row. Carolina has won six and lost six."
       },
       "lastGame": {
         "result": "L",
@@ -29,6 +29,15 @@
         "utc": "2026-12-06T18:00Z"
       },
       "news": [
+        {
+          "id": "f4bfb8db08cf",
+          "teamId": "saints",
+          "headline": "Chris Olave gets to 1,000 yards for the fourth time",
+          "summary": "Olave caught a nine-yard pass in the second quarter on Sunday and went over 1,000 yards catching the ball for the season. He has done that four times in his five years with the Saints, and he got there faster this year than ever before.",
+          "date": "2026-12-07",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/morning-break-saints-rush-for-246-yards-against-packers-chris-olave-posts-fourth-1-000-yard-season-new-orleans-news-headlines-12-7-2026"
+        },
         {
           "id": "bcfac07fc0d0",
           "teamId": "saints",
@@ -46,15 +55,6 @@
           "date": "2026-12-06",
           "source": "ESPN",
           "url": "https://www.espn.com/nfl/recap?gameId=401873099"
-        },
-        {
-          "id": "319a885a3ab5",
-          "teamId": "saints",
-          "headline": "Tyler Shough is fined $50,000 for taking a knee",
-          "summary": "The league fined the Saints quarterback for kneeling down instead of walking off the field after he hurt his shoulder at Cincinnati, which the league called an attempt to delay the game. Doctors later found a separated shoulder that will keep him out for weeks, and his agent is appealing the fine.",
-          "date": "2026-12-06",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game"
         }
       ]
     },
@@ -142,6 +142,15 @@
       },
       "news": [
         {
+          "id": "24ab3ee409bb",
+          "teamId": "lsu",
+          "headline": "Whit Weeks is leaving LSU for the NFL draft",
+          "summary": "LSU's linebacker said Sunday that he is done with college and will put his name in next year's National Football League draft. He broke a bone in his lower leg early this season and played only four games, and he leaves with 228 tackles in four years at LSU.",
+          "date": "2026-12-06",
+          "source": "WBRZ Baton Rouge",
+          "url": "https://www.wbrz.com/news/lsu-linebacker-whit-weeks-announces-plans-to-declare-for-the-nfl-draft/"
+        },
+        {
           "id": "140653abd0a7",
           "teamId": "lsu",
           "headline": "LSU plays Iowa State in the Liberty Bowl",
@@ -158,15 +167,6 @@
           "date": "2026-12-04",
           "source": "Saturday Down South",
           "url": "https://www.saturdaydownsouth.com/news/college-football/lsu-holds-off-tennessee-to-sign-elite-ot-on-final-day-of-early-signing-period/"
-        },
-        {
-          "id": "fb552a60819c",
-          "teamId": "lsu",
-          "headline": "LSU is staying in the SEC",
-          "summary": "The Southeastern Conference and LSU announced Thursday that LSU stays in the league as a member in good standing. The other schools had been set to vote Monday on whether to throw LSU out.",
-          "date": "2026-12-03",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/breaking-news/article/lsu-to-remain-in-sec-as-a-member-in-good-standing-after-meeting-with-conference-210753094.html"
         }
       ]
     },

@@ -7,6 +7,24 @@
   },
   "items": [
     {
+      "id": "fb552a60819c",
+      "teamId": "lsu",
+      "headline": "LSU is staying in the SEC",
+      "summary": "The Southeastern Conference and LSU announced Thursday that LSU stays in the league as a member in good standing. The other schools had been set to vote Monday on whether to throw LSU out.",
+      "date": "2026-12-03",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/breaking-news/article/lsu-to-remain-in-sec-as-a-member-in-good-standing-after-meeting-with-conference-210753094.html"
+    },
+    {
+      "id": "319a885a3ab5",
+      "teamId": "saints",
+      "headline": "Tyler Shough is fined $50,000 for taking a knee",
+      "summary": "The league fined the Saints quarterback for kneeling down instead of walking off the field after he hurt his shoulder at Cincinnati, which the league called an attempt to delay the game. Doctors later found a separated shoulder that will keep him out for weeks, and his agent is appealing the fine.",
+      "date": "2026-12-06",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game"
+    },
+    {
       "id": "6a7b5d3a85f6",
       "teamId": "saints",
       "headline": "Saints call up two cornerbacks for Sunday",
