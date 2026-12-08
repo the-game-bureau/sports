@@ -2,10 +2,28 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "cd1df5c139c4",
+      "teamId": "saints",
+      "headline": "Green Bay beats the Saints 33-20 in the Superdome",
+      "summary": "The Saints ran for 246 yards, their best of the season, but Spencer Rattler threw for only 114 yards and was sacked four times. Green Bay's Jordan Love threw for 344 yards and three touchdowns, and New Orleans is now three wins and nine losses.",
+      "date": "2026-12-06",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/recap?gameId=401873099"
+    },
+    {
+      "id": "4aca296b09c1",
+      "teamId": "florida",
+      "headline": "Aaron Philo is cleared and will start the bowl game",
+      "summary": "Florida's quarterback left the Florida State win with a head injury. Coach Jon Sumrall said Thursday that Philo has been cleared to practice and that he expects him to start the bowl game.",
+      "date": "2026-12-03",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/florida-gators-receive-important-injury-160032902.html"
+    },
     {
       "id": "319a885a3ab5",
       "teamId": "saints",
@@ -4487,24 +4505,6 @@
       "date": "2026-09-10",
       "source": "Saturday Down South",
       "url": "https://www.saturdaydownsouth.com/news/college-football/florida-to-debut-new-uniform-combo-for-saturdays-week-2-game/"
-    },
-    {
-      "id": "eccd52f7863b",
-      "teamId": "saints",
-      "headline": "Travis Etienne will play his first game for the Saints",
-      "summary": "Running back Travis Etienne sat out the preseason, so Sunday at Detroit will be his first game in a Saints uniform. He grew up in Jennings, Louisiana, and ran for more than 1,000 yards in three of his four seasons with Jacksonville.",
-      "date": "2026-09-10",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/sunday-is-feeding-day-for-new-orleans-saints-running-back-travis-etienne"
-    },
-    {
-      "id": "dcd036148dc6",
-      "teamId": "yankees",
-      "headline": "Volpe's grand slam finishes off a sweep",
-      "summary": "Anthony Volpe hit a grand slam in the seventh inning Thursday night and drove in five runs in a 10-3 win. The Yankees swept all three games from Colorado and are now 84-62.",
-      "date": "2026-09-10",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/yankees-break-open-complete-sweep-025459946.html"
     }
   ]
 }

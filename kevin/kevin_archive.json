@@ -2,10 +2,28 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "The Game Bureau",
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "cd1df5c139c4",
+      "teamId": "saints",
+      "headline": "Green Bay beats the Saints 33-20 in the Superdome",
+      "summary": "The Saints ran for 246 yards, their best of the season, but Spencer Rattler threw for only 114 yards and was sacked four times. Green Bay's Jordan Love threw for 344 yards and three touchdowns, and New Orleans is now three wins and nine losses.",
+      "date": "2026-12-06",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/recap?gameId=401873099"
+    },
+    {
+      "id": "4aca296b09c1",
+      "teamId": "florida",
+      "headline": "Aaron Philo is cleared and will start the bowl game",
+      "summary": "Florida's quarterback left the Florida State win with a head injury. Coach Jon Sumrall said Thursday that Philo has been cleared to practice and that he expects him to start the bowl game.",
+      "date": "2026-12-03",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/florida-gators-receive-important-injury-160032902.html"
+    },
     {
       "id": "fb552a60819c",
       "teamId": "lsu",
@@ -4487,24 +4505,6 @@
       "date": "2026-08-20",
       "source": "Tulane Athletics",
       "url": "https://tulanegreenwave.com/news/2026/8/20/footballs-dickson-agu-named-to-college-football-comeback-player-of-the-year-preseason-watch-list"
-    },
-    {
-      "id": "3a6331fb4bf4",
-      "teamId": "florida",
-      "headline": "LJ McCray up for national comeback award",
-      "summary": "McCray broke his foot early last year and played only four snaps all season. He is back healthy and on the watch list for college football's Comeback Player of the Year award.",
-      "date": "2026-08-20",
-      "source": "Florida Gators",
-      "url": "https://floridagators.com/news/2026/8/20/mccray-named-to-2026-college-football-comeback-player-of-the-year-watch-list"
-    },
-    {
-      "id": "b1412180fe87",
-      "teamId": "lsu",
-      "headline": "LSU lands eight players on All-SEC team",
-      "summary": "The Tigers' preseason Coaches All-SEC team includes five first-team picks, tying for the most in the league. It's a strong show of respect for Lane Kiffin's first LSU roster.",
-      "date": "2026-08-20",
-      "source": "Sports Illustrated",
-      "url": "https://www.si.com/college/lsu/football/lsu-tigers-put-eight-players-on-preseason-coaches-all-sec-team"
     }
   ]
 }

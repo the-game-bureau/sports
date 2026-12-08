@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links and leagues live in kevin.json and are never touched.",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "teams": {
     "saints": {
       "record": "3-9",
@@ -30,6 +30,15 @@
       },
       "news": [
         {
+          "id": "2aeb6e50a40a",
+          "teamId": "saints",
+          "headline": "Two Saints run for over 100 yards in one game",
+          "summary": "Travis Etienne ran for 118 yards on Sunday and Audric Estimé ran for 106. The Saints ran for 246 yards as a team, their most in six years, and all five of their starting offensive linemen played together for the first time since September.",
+          "date": "2026-12-07",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/saints-run-game-against-packers-powered-by-healthy-offensive-line"
+        },
+        {
           "id": "f4bfb8db08cf",
           "teamId": "saints",
           "headline": "Chris Olave gets to 1,000 yards for the fourth time",
@@ -46,15 +55,6 @@
           "date": "2026-12-06",
           "source": "WDSU New Orleans",
           "url": "https://www.wdsu.com/article/newspaper-ad-now-billboards-around-superdome-saints-fans-express-frustration-with-team-leaders/74623595"
-        },
-        {
-          "id": "cd1df5c139c4",
-          "teamId": "saints",
-          "headline": "Green Bay beats the Saints 33-20 in the Superdome",
-          "summary": "The Saints ran for 246 yards, their best of the season, but Spencer Rattler threw for only 114 yards and was sacked four times. Green Bay's Jordan Love threw for 344 yards and three touchdowns, and New Orleans is now three wins and nine losses.",
-          "date": "2026-12-06",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/recap?gameId=401873099"
         }
       ]
     },
@@ -86,6 +86,15 @@
       },
       "news": [
         {
+          "id": "f2fb48190543",
+          "teamId": "florida",
+          "headline": "Aaron Philo is coming back to Florida next year",
+          "summary": "Florida's quarterback said Monday night that he will play for the Gators again in 2027. Receiver Bailey Stockton said a few minutes later that he is coming back too.",
+          "date": "2026-12-08",
+          "source": "WCJB",
+          "url": "https://www.wcjb.com/2026/12/08/aaron-philo-bailey-stockton-announce-return-florida-football-2027/"
+        },
+        {
           "id": "6d72c0e55e8e",
           "teamId": "florida",
           "headline": "Florida plays Nebraska in the ReliaQuest Bowl",
@@ -102,15 +111,6 @@
           "date": "2026-12-04",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/college-football/articles/florida-gators-6-foot-8-220750599.html"
-        },
-        {
-          "id": "4aca296b09c1",
-          "teamId": "florida",
-          "headline": "Aaron Philo is cleared and will start the bowl game",
-          "summary": "Florida's quarterback left the Florida State win with a head injury. Coach Jon Sumrall said Thursday that Philo has been cleared to practice and that he expects him to start the bowl game.",
-          "date": "2026-12-03",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/florida-gators-receive-important-injury-160032902.html"
         }
       ]
     },
