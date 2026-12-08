@@ -7,6 +7,24 @@
   },
   "items": [
     {
+      "id": "bcfac07fc0d0",
+      "teamId": "saints",
+      "headline": "Saints fans put up billboards near the Superdome",
+      "summary": "A fan group put up billboards by the Superdome before Sunday's game that read \"No Moore. Loomis must go,\" asking the team to let go of coach Kellen Moore and general manager Mickey Loomis. Owner Gayle Benson says both men will finish the season and that she will decide about them when it ends.",
+      "date": "2026-12-06",
+      "source": "WDSU New Orleans",
+      "url": "https://www.wdsu.com/article/newspaper-ad-now-billboards-around-superdome-saints-fans-express-frustration-with-team-leaders/74623595"
+    },
+    {
+      "id": "6af8bc34ab50",
+      "teamId": "texas",
+      "headline": "Sarkisian tells Texas to put the loss behind it",
+      "summary": "Coach Steve Sarkisian said he wanted his players done being angry about the Georgia game by Saturday night so they could get ready for the national playoff. Arch Manning threw for 194 yards with one touchdown and one interception and said the team had to be better.",
+      "date": "2026-12-05",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50698546/steve-sarkisian-urges-texas-flush-sec-title-loss-georgia"
+    },
+    {
       "id": "cd1df5c139c4",
       "teamId": "saints",
       "headline": "Green Bay beats the Saints 33-20 in the Superdome",
@@ -4487,24 +4505,6 @@
       "date": "2026-09-10",
       "source": "MLB Trade Rumors",
       "url": "https://www.mlbtraderumors.com/2026/09/yankees-to-place-jazz-chisholm-jr-on-injured-list.html"
-    },
-    {
-      "id": "7efaab37065a",
-      "teamId": "florida",
-      "headline": "Florida's game with Campbell is sold out",
-      "summary": "Every ticket is gone for Saturday afternoon's game in Gainesville. It is the 20th home game in a row the Gators have sold out.",
-      "date": "2026-09-10",
-      "source": "Florida Gators",
-      "url": "https://floridagators.com/news/2026/9/10/football-sold-out-campbell-game-marks-20th-straight-sellout-for-gators"
-    },
-    {
-      "id": "b79caae116ad",
-      "teamId": "florida",
-      "headline": "Florida will wear blue helmets Saturday",
-      "summary": "The Gators announced Thursday that they will wear blue helmets, orange jerseys and white pants against Campbell. They have not worn the blue helmets since 2020.",
-      "date": "2026-09-10",
-      "source": "Saturday Down South",
-      "url": "https://www.saturdaydownsouth.com/news/college-football/florida-to-debut-new-uniform-combo-for-saturdays-week-2-game/"
     }
   ]
 }
