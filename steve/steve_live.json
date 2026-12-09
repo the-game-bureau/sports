@@ -142,6 +142,15 @@
       },
       "news": [
         {
+          "id": "e6bac5afc55c",
+          "teamId": "texas",
+          "headline": "Colin Simmons is named the best defender in the SEC",
+          "summary": "The conference named the Texas pass rusher its Defensive Player of the Year on Wednesday. He is the first Texas player ever to win it, and he had 10.5 sacks this season even though he missed four games hurt.",
+          "date": "2026-12-09",
+          "source": "Texas Athletics",
+          "url": "https://texaslonghorns.com/news/2026/12/9/no-5-footballs-simmons-named-sec-defensive-player-of-the-year"
+        },
+        {
           "id": "c10b69fded7d",
           "teamId": "texas",
           "headline": "Seven Texas players make the All-SEC teams",
@@ -158,15 +167,6 @@
           "date": "2026-12-08",
           "source": "Sports Illustrated",
           "url": "https://www.si.com/college/texas/football/arch-manning-spotted-in-arm-sling-ahead-of-texas-college-football-playoff-opener"
-        },
-        {
-          "id": "67a7202e038c",
-          "teamId": "texas",
-          "headline": "Colin Simmons wins the top defense award",
-          "summary": "Simmons won the Bronko Nagurski Trophy on Monday night. It goes to the best defensive player in the country, and he is the third Texas player ever to win it.",
-          "date": "2026-12-07",
-          "source": "Texas Athletics",
-          "url": "https://texaslonghorns.com/news/2026/12/7/no-5-footballs-simmons-wins-2026-bronko-nagurski-trophy"
         }
       ]
     },
@@ -198,6 +198,24 @@
       },
       "news": [
         {
+          "id": "698f66f495e1",
+          "teamId": "saints",
+          "headline": "Five Saints sit out Wednesday's practice",
+          "summary": "Receiver Barion Brown, running back CJ Donaldson, cornerback Martin Emerson and quarterback Tyler Shough all missed practice hurt, and Alvin Kamara was given the day off to rest. The Saints play at Carolina on Sunday.",
+          "date": "2026-12-09",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-wednesday"
+        },
+        {
+          "id": "705c19d79e1c",
+          "teamId": "saints",
+          "headline": "Three Saints are high in the Pro Bowl voting",
+          "summary": "The first count of fan votes came out Wednesday. Pass rusher Chase Young is fourth at his position, Carl Granderson is seventh, and Barion Brown is ninth among kick returners, and fans can keep voting until Christmas Day.",
+          "date": "2026-12-09",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/chase-young-carl-granderson-barion-brown-2027-pro-bowl-voting-returns-12-9-2026"
+        },
+        {
           "id": "7f510ccd831f",
           "teamId": "saints",
           "headline": "Jahri Evans is close to the Hall of Fame",
@@ -205,24 +223,6 @@
           "date": "2026-12-08",
           "source": "New Orleans Saints",
           "url": "https://www.neworleanssaints.com/news/jahri-evans-advances-final-25-pro-football-hall-of-fame-class-of-2027"
-        },
-        {
-          "id": "2aeb6e50a40a",
-          "teamId": "saints",
-          "headline": "Two Saints run for over 100 yards in one game",
-          "summary": "Travis Etienne ran for 118 yards on Sunday and Audric Estimé ran for 106. The Saints ran for 246 yards as a team, their most in six years, and all five of their starting offensive linemen played together for the first time since September.",
-          "date": "2026-12-07",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/saints-run-game-against-packers-powered-by-healthy-offensive-line"
-        },
-        {
-          "id": "f4bfb8db08cf",
-          "teamId": "saints",
-          "headline": "Chris Olave gets to 1,000 yards for the fourth time",
-          "summary": "Olave caught a nine-yard pass in the second quarter on Sunday and went over 1,000 yards catching the ball for the season. He has done that four times in his five years with the Saints, and he got there faster this year than ever before.",
-          "date": "2026-12-07",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/morning-break-saints-rush-for-246-yards-against-packers-chris-olave-posts-fourth-1-000-yard-season-new-orleans-news-headlines-12-7-2026"
         }
       ]
     },

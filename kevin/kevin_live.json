@@ -30,6 +30,24 @@
       },
       "news": [
         {
+          "id": "698f66f495e1",
+          "teamId": "saints",
+          "headline": "Five Saints sit out Wednesday's practice",
+          "summary": "Receiver Barion Brown, running back CJ Donaldson, cornerback Martin Emerson and quarterback Tyler Shough all missed practice hurt, and Alvin Kamara was given the day off to rest. The Saints play at Carolina on Sunday.",
+          "date": "2026-12-09",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-wednesday"
+        },
+        {
+          "id": "705c19d79e1c",
+          "teamId": "saints",
+          "headline": "Three Saints are high in the Pro Bowl voting",
+          "summary": "The first count of fan votes came out Wednesday. Pass rusher Chase Young is fourth at his position, Carl Granderson is seventh, and Barion Brown is ninth among kick returners, and fans can keep voting until Christmas Day.",
+          "date": "2026-12-09",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/chase-young-carl-granderson-barion-brown-2027-pro-bowl-voting-returns-12-9-2026"
+        },
+        {
           "id": "7f510ccd831f",
           "teamId": "saints",
           "headline": "Jahri Evans is close to the Hall of Fame",
@@ -37,24 +55,6 @@
           "date": "2026-12-08",
           "source": "New Orleans Saints",
           "url": "https://www.neworleanssaints.com/news/jahri-evans-advances-final-25-pro-football-hall-of-fame-class-of-2027"
-        },
-        {
-          "id": "2aeb6e50a40a",
-          "teamId": "saints",
-          "headline": "Two Saints run for over 100 yards in one game",
-          "summary": "Travis Etienne ran for 118 yards on Sunday and Audric Estimé ran for 106. The Saints ran for 246 yards as a team, their most in six years, and all five of their starting offensive linemen played together for the first time since September.",
-          "date": "2026-12-07",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/saints-run-game-against-packers-powered-by-healthy-offensive-line"
-        },
-        {
-          "id": "f4bfb8db08cf",
-          "teamId": "saints",
-          "headline": "Chris Olave gets to 1,000 yards for the fourth time",
-          "summary": "Olave caught a nine-yard pass in the second quarter on Sunday and went over 1,000 yards catching the ball for the season. He has done that four times in his five years with the Saints, and he got there faster this year than ever before.",
-          "date": "2026-12-07",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/morning-break-saints-rush-for-246-yards-against-packers-chris-olave-posts-fourth-1-000-yard-season-new-orleans-news-headlines-12-7-2026"
         }
       ]
     },
@@ -142,6 +142,15 @@
       },
       "news": [
         {
+          "id": "b4500d851a2a",
+          "teamId": "lsu",
+          "headline": "LSU starts getting ready for the Liberty Bowl",
+          "summary": "The Tigers plan five practices the week of December 14 and three more starting December 21, then fly to Memphis around December 29. Coach Lane Kiffin is also hiring: special teams coach Joe Houston is gone, and Kiffin spent this week interviewing people for his open jobs.",
+          "date": "2026-12-09",
+          "source": "Tiger Rag",
+          "url": "https://www.tigerrag.com/lane-kiffin-to-be-ready-for-liberty-no-matter-how-many-coaches-players-may-exit-bowl-practices-tentatively-set/"
+        },
+        {
           "id": "c32ccc5c4b1f",
           "teamId": "lsu",
           "headline": "Eight LSU players make the All-SEC teams",
@@ -158,15 +167,6 @@
           "date": "2026-12-06",
           "source": "WBRZ Baton Rouge",
           "url": "https://www.wbrz.com/news/lsu-linebacker-whit-weeks-announces-plans-to-declare-for-the-nfl-draft/"
-        },
-        {
-          "id": "140653abd0a7",
-          "teamId": "lsu",
-          "headline": "LSU plays Iowa State in the Liberty Bowl",
-          "summary": "The Tigers will play Iowa State in Memphis, Tennessee, on Saturday, January 2, in the evening. It is LSU's first trip to this bowl game since 1985.",
-          "date": "2026-12-06",
-          "source": "WDSU",
-          "url": "https://www.wdsu.com/article/lackluster-season-will-end-with-lsu-facing-iowa-state-in-the-liberty-bowl-in-memphis/74624210"
         }
       ]
     },
