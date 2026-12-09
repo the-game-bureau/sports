@@ -2,10 +2,46 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "9982677158af",
+      "teamId": "saints",
+      "headline": "The Saints sign a defensive back and let a tackle go",
+      "summary": "The Saints signed defensive back Christian Braswell on Monday and let tackle Easton Kilty go. Braswell started this season with Jacksonville.",
+      "date": "2026-12-07",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/morning-break-etienne-jr-shines-saints-look-ahead-to-week-14-new-orleans-news-headlines-12-8-2026"
+    },
+    {
+      "id": "3d35e2c9212d",
+      "teamId": "texas",
+      "headline": "Georgia beats Texas 34-17 for the SEC title",
+      "summary": "Texas fell behind 24-3 in Atlanta, then got within seven points in the fourth quarter on Arch Manning's touchdown pass to Ryan Wingo before Georgia pulled away. Georgia has won the league three years in a row, and this was the last Southeastern Conference championship game that will ever be played.",
+      "date": "2026-12-05",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50697469/georgia-holds-texas-wins-third-straight-sec-title"
+    },
+    {
+      "id": "73c415485205",
+      "teamId": "texas",
+      "headline": "Texas is the fifth seed and hosts Boise State",
+      "summary": "The national playoff field came out Sunday, and Wake Forest passed Texas for the fourth spot and the week off that comes with it. The Longhorns instead play Boise State at home in Austin on Saturday, December 19.",
+      "date": "2026-12-06",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50703619/wake-forest-gets-no-4-seed-texas-college-football-playoff"
+    },
+    {
+      "id": "c3461df22962",
+      "teamId": "florida",
+      "headline": "Florida tackle Caden Jones is leaving",
+      "summary": "Jones started Florida's last four games at right tackle. His agent said Friday that the big lineman will look for another school in January.",
+      "date": "2026-12-04",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/florida-gators-6-foot-8-220750599.html"
+    },
     {
       "id": "bcfac07fc0d0",
       "teamId": "saints",
@@ -4469,42 +4505,6 @@
       "date": "2026-09-11",
       "source": "IUP Athletics",
       "url": "https://iupathletics.com/sports/womens-volleyball/stats/2026/shepherd/boxscore/15074"
-    },
-    {
-      "id": "1b05d109bcd3",
-      "teamId": "yankees",
-      "headline": "Bellinger homer lifts Yankees past the Mets",
-      "summary": "Cody Bellinger hit a three-run home run in the second inning Friday night and the Yankees beat the Mets 6-4. New York is 85-62 and leads Boston by five and a half games for the first wild card spot.",
-      "date": "2026-09-11",
-      "source": "NY1",
-      "url": "https://ny1.com/nyc/bronx/sports/2026/09/12/bellinger-hits-3-run-homer-as-yankees-beat-mets-6-4-on-25th-anniversary-of-9-11"
-    },
-    {
-      "id": "e11d33977d60",
-      "teamId": "saints",
-      "headline": "Tyler Shough starts his second season as a captain",
-      "summary": "Quarterback Tyler Shough is the starter again this year, and his teammates voted him one of the team captains. He now gives the speech in the huddle before games, a job Drew Brees used to have.",
-      "date": "2026-09-11",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/quarterback-tyler-shough-has-taken-lead-entering-his-second-season-with-new-orleans-saints"
-    },
-    {
-      "id": "d40aff98e770",
-      "teamId": "saints",
-      "headline": "Cam Jordan is out Sunday, Kamara is a maybe",
-      "summary": "The Saints ruled out Cam Jordan, tight end Oscar Delp and running back Audric Estime for Sunday's opener at Detroit. Alvin Kamara is listed as questionable after he practiced fully on Friday.",
-      "date": "2026-09-11",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/injury-report-detroit-lions-vs-new-orleans-saints-2026-nfl-week-1-friday"
-    },
-    {
-      "id": "5a8d8e1ce03d",
-      "teamId": "yankees",
-      "headline": "Chisholm goes on the injured list with a hurt thumb",
-      "summary": "Jazz Chisholm sprained his thumb sliding into second base and will not play for at least a week. Jose Caballero is taking his place at second base.",
-      "date": "2026-09-10",
-      "source": "MLB Trade Rumors",
-      "url": "https://www.mlbtraderumors.com/2026/09/yankees-to-place-jazz-chisholm-jr-on-injured-list.html"
     }
   ]
 }

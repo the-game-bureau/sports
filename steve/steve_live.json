@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in steve.json and are never touched.",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "teams": {
     "tulane": {
       "record": "6-6",
@@ -86,6 +86,15 @@
       },
       "news": [
         {
+          "id": "a5cb8a5bf4c2",
+          "teamId": "florida",
+          "headline": "Three Gators make the All-SEC teams",
+          "summary": "Running back Jadan Baugh and lineman Jayden Woods were picked for the first team on Tuesday. Kicker Patrick Durkin made the third team.",
+          "date": "2026-12-08",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/college/florida/football/jadan-baugh-two-other-florida-gators-named-to-all-sec-teams"
+        },
+        {
           "id": "f2fb48190543",
           "teamId": "florida",
           "headline": "Aaron Philo is coming back to Florida next year",
@@ -102,15 +111,6 @@
           "date": "2026-12-06",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/college-football/articles/florida-football-face-nebraska-reliaquest-193621687.html"
-        },
-        {
-          "id": "c3461df22962",
-          "teamId": "florida",
-          "headline": "Florida tackle Caden Jones is leaving",
-          "summary": "Jones started Florida's last four games at right tackle. His agent said Friday that the big lineman will look for another school in January.",
-          "date": "2026-12-04",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/florida-gators-6-foot-8-220750599.html"
         }
       ]
     },
@@ -142,6 +142,15 @@
       },
       "news": [
         {
+          "id": "c10b69fded7d",
+          "teamId": "texas",
+          "headline": "Seven Texas players make the All-SEC teams",
+          "summary": "The league's coaches picked seven Longhorns on Tuesday. Linebacker Rasheem Biles, defensive back Jelani McDonald and Colin Simmons were all named to the first team.",
+          "date": "2026-12-08",
+          "source": "Texas Athletics",
+          "url": "https://texaslonghorns.com/news/2026/12/8/no-5-football-lands-seven-on-coaches-all-sec-team"
+        },
+        {
           "id": "a8980e51f0f6",
           "teamId": "texas",
           "headline": "Arch Manning wears a sling but is expected to play",
@@ -151,22 +160,13 @@
           "url": "https://www.si.com/college/texas/football/arch-manning-spotted-in-arm-sling-ahead-of-texas-college-football-playoff-opener"
         },
         {
-          "id": "73c415485205",
+          "id": "67a7202e038c",
           "teamId": "texas",
-          "headline": "Texas is the fifth seed and hosts Boise State",
-          "summary": "The national playoff field came out Sunday, and Wake Forest passed Texas for the fourth spot and the week off that comes with it. The Longhorns instead play Boise State at home in Austin on Saturday, December 19.",
-          "date": "2026-12-06",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50703619/wake-forest-gets-no-4-seed-texas-college-football-playoff"
-        },
-        {
-          "id": "3d35e2c9212d",
-          "teamId": "texas",
-          "headline": "Georgia beats Texas 34-17 for the SEC title",
-          "summary": "Texas fell behind 24-3 in Atlanta, then got within seven points in the fourth quarter on Arch Manning's touchdown pass to Ryan Wingo before Georgia pulled away. Georgia has won the league three years in a row, and this was the last Southeastern Conference championship game that will ever be played.",
-          "date": "2026-12-05",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50697469/georgia-holds-texas-wins-third-straight-sec-title"
+          "headline": "Colin Simmons wins the top defense award",
+          "summary": "Simmons won the Bronko Nagurski Trophy on Monday night. It goes to the best defensive player in the country, and he is the third Texas player ever to win it.",
+          "date": "2026-12-07",
+          "source": "Texas Athletics",
+          "url": "https://texaslonghorns.com/news/2026/12/7/no-5-footballs-simmons-wins-2026-bronko-nagurski-trophy"
         }
       ]
     },
@@ -198,6 +198,15 @@
       },
       "news": [
         {
+          "id": "7f510ccd831f",
+          "teamId": "saints",
+          "headline": "Jahri Evans is close to the Hall of Fame",
+          "summary": "Jahri Evans played guard for the Saints for eleven years and started every game. He is now one of 25 players still in line for the Pro Football Hall of Fame, and the next cut comes in about three weeks.",
+          "date": "2026-12-08",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/jahri-evans-advances-final-25-pro-football-hall-of-fame-class-of-2027"
+        },
+        {
           "id": "2aeb6e50a40a",
           "teamId": "saints",
           "headline": "Two Saints run for over 100 yards in one game",
@@ -214,15 +223,6 @@
           "date": "2026-12-07",
           "source": "New Orleans Saints",
           "url": "https://www.neworleanssaints.com/news/morning-break-saints-rush-for-246-yards-against-packers-chris-olave-posts-fourth-1-000-yard-season-new-orleans-news-headlines-12-7-2026"
-        },
-        {
-          "id": "9982677158af",
-          "teamId": "saints",
-          "headline": "The Saints sign a defensive back and let a tackle go",
-          "summary": "The Saints signed defensive back Christian Braswell on Monday and let tackle Easton Kilty go. Braswell started this season with Jacksonville.",
-          "date": "2026-12-07",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/morning-break-etienne-jr-shines-saints-look-ahead-to-week-14-new-orleans-news-headlines-12-8-2026"
         }
       ]
     },

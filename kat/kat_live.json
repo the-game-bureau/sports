@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in kat.json and are never touched.",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "teams": {
     "saints": {
       "record": "3-9",
@@ -30,6 +30,15 @@
       },
       "news": [
         {
+          "id": "7f510ccd831f",
+          "teamId": "saints",
+          "headline": "Jahri Evans is close to the Hall of Fame",
+          "summary": "Jahri Evans played guard for the Saints for eleven years and started every game. He is now one of 25 players still in line for the Pro Football Hall of Fame, and the next cut comes in about three weeks.",
+          "date": "2026-12-08",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/jahri-evans-advances-final-25-pro-football-hall-of-fame-class-of-2027"
+        },
+        {
           "id": "2aeb6e50a40a",
           "teamId": "saints",
           "headline": "Two Saints run for over 100 yards in one game",
@@ -46,15 +55,6 @@
           "date": "2026-12-07",
           "source": "New Orleans Saints",
           "url": "https://www.neworleanssaints.com/news/morning-break-saints-rush-for-246-yards-against-packers-chris-olave-posts-fourth-1-000-yard-season-new-orleans-news-headlines-12-7-2026"
-        },
-        {
-          "id": "9982677158af",
-          "teamId": "saints",
-          "headline": "The Saints sign a defensive back and let a tackle go",
-          "summary": "The Saints signed defensive back Christian Braswell on Monday and let tackle Easton Kilty go. Braswell started this season with Jacksonville.",
-          "date": "2026-12-07",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/morning-break-etienne-jr-shines-saints-look-ahead-to-week-14-new-orleans-news-headlines-12-8-2026"
         }
       ]
     },
@@ -86,6 +86,15 @@
       },
       "news": [
         {
+          "id": "a5cb8a5bf4c2",
+          "teamId": "florida",
+          "headline": "Three Gators make the All-SEC teams",
+          "summary": "Running back Jadan Baugh and lineman Jayden Woods were picked for the first team on Tuesday. Kicker Patrick Durkin made the third team.",
+          "date": "2026-12-08",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/college/florida/football/jadan-baugh-two-other-florida-gators-named-to-all-sec-teams"
+        },
+        {
           "id": "f2fb48190543",
           "teamId": "florida",
           "headline": "Aaron Philo is coming back to Florida next year",
@@ -102,15 +111,6 @@
           "date": "2026-12-06",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/college-football/articles/florida-football-face-nebraska-reliaquest-193621687.html"
-        },
-        {
-          "id": "c3461df22962",
-          "teamId": "florida",
-          "headline": "Florida tackle Caden Jones is leaving",
-          "summary": "Jones started Florida's last four games at right tackle. His agent said Friday that the big lineman will look for another school in January.",
-          "date": "2026-12-04",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/florida-gators-6-foot-8-220750599.html"
         }
       ]
     },
@@ -142,6 +142,15 @@
       },
       "news": [
         {
+          "id": "c32ccc5c4b1f",
+          "teamId": "lsu",
+          "headline": "Eight LSU players make the All-SEC teams",
+          "summary": "The league's coaches picked eight Tigers on Tuesday. Lineman Princewill Umanmielen and defensive back Ty Benefield were both named to the first team.",
+          "date": "2026-12-08",
+          "source": "LSU Athletics",
+          "url": "https://lsusports.net/news/2026/12/08/eight-tigers-named-to-all-sec-football-teams"
+        },
+        {
           "id": "24ab3ee409bb",
           "teamId": "lsu",
           "headline": "Whit Weeks is leaving LSU for the NFL draft",
@@ -158,15 +167,6 @@
           "date": "2026-12-06",
           "source": "WDSU",
           "url": "https://www.wdsu.com/article/lackluster-season-will-end-with-lsu-facing-iowa-state-in-the-liberty-bowl-in-memphis/74624210"
-        },
-        {
-          "id": "c27a42d0bbf9",
-          "teamId": "lsu",
-          "headline": "LSU signs an offensive lineman on the last day",
-          "summary": "Terrance Smith, a tackle from Pennsylvania who stands six feet seven, signed with LSU on Friday, the last day high school players could sign early. Tennessee made a late run at him, and he said LSU was home.",
-          "date": "2026-12-04",
-          "source": "Saturday Down South",
-          "url": "https://www.saturdaydownsouth.com/news/college-football/lsu-holds-off-tennessee-to-sign-elite-ot-on-final-day-of-early-signing-period/"
         }
       ]
     },
