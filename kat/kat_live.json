@@ -30,6 +30,24 @@
       },
       "news": [
         {
+          "id": "9f493e26989e",
+          "teamId": "saints",
+          "headline": "Cam Jordan wins the Saints' Man of the Year award",
+          "summary": "The Saints picked Cam Jordan on Thursday for the league's award that honors what a player does for people away from football. He has made more than 250 school visits and pays for college for Louisiana high school seniors, and the league names its national winner in February.",
+          "date": "2026-12-10",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/cameron-jordan-saints-winner-2026-walter-payton-nfl-man-of-the-year-award-nationwide"
+        },
+        {
+          "id": "a5b1fd042501",
+          "teamId": "saints",
+          "headline": "Alvin Kamara is back at practice",
+          "summary": "Kamara was given Wednesday off to rest and practiced all the way through on Thursday. Four Saints missed practice again: Tyler Shough, Barion Brown, CJ Donaldson and Martin Emerson.",
+          "date": "2026-12-10",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-thursday"
+        },
+        {
           "id": "e333819489b2",
           "teamId": "saints",
           "headline": "The Saints try out another quarterback",
@@ -37,24 +55,6 @@
           "date": "2026-12-10",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/nfl/breaking-news/article/saints-coach-kellen-moore-backs-jalen-kitna-workout-years-after-arrest-and-dismissal-from-florida-phenomenal-kid-013150229.html"
-        },
-        {
-          "id": "698f66f495e1",
-          "teamId": "saints",
-          "headline": "Five Saints sit out Wednesday's practice",
-          "summary": "Receiver Barion Brown, running back CJ Donaldson, cornerback Martin Emerson and quarterback Tyler Shough all missed practice hurt, and Alvin Kamara was given the day off to rest. The Saints play at Carolina on Sunday.",
-          "date": "2026-12-09",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-wednesday"
-        },
-        {
-          "id": "705c19d79e1c",
-          "teamId": "saints",
-          "headline": "Three Saints are high in the Pro Bowl voting",
-          "summary": "The first count of fan votes came out Wednesday. Pass rusher Chase Young is fourth at his position, Carl Granderson is seventh, and Barion Brown is ninth among kick returners, and fans can keep voting until Christmas Day.",
-          "date": "2026-12-09",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/chase-young-carl-granderson-barion-brown-2027-pro-bowl-voting-returns-12-9-2026"
         }
       ]
     },
@@ -86,6 +86,24 @@
       },
       "news": [
         {
+          "id": "7c1644b570ff",
+          "teamId": "florida",
+          "headline": "Florida clears the way to rebuild its stadium",
+          "summary": "A group of Florida's trustees approved the money plan on Thursday for a rebuild of the Swamp that will cost about 1.45 billion dollars, and the full board votes Friday. Work is set to start in February, and the Gators will keep playing their home games in Gainesville while it goes on.",
+          "date": "2026-12-10",
+          "source": "Florida Gators",
+          "url": "https://floridagators.com/news/2026/12/10/football-a-committee-of-the-uf-board-of-trustees-approves-financing-plan-for-1-45-billion-renovation-of-ben-hill-griffin-stadium"
+        },
+        {
+          "id": "ec6cde195302",
+          "teamId": "florida",
+          "headline": "Two Gators make the all-league first team",
+          "summary": "The writers who cover the Southeastern Conference put running back Jadan Baugh and pass rusher Jayden Woods on their first team Wednesday. Baugh ran for 1,057 yards this season, the 11th-best year in Florida history, and Woods had 10 sacks.",
+          "date": "2026-12-09",
+          "source": "Florida Gators",
+          "url": "https://floridagators.com/news/2026/12/9/football-jadan-baugh-and-jayden-woods-named-to-ap-all-sec-first-team"
+        },
+        {
           "id": "5eed84b8cdb9",
           "teamId": "florida",
           "headline": "Florida lets its safeties coach go",
@@ -93,24 +111,6 @@
           "date": "2026-12-09",
           "source": "Hail Florida Hail",
           "url": "https://hailfloridahail.com/jon-sumrall-makes-first-big-staff-shake-up-parts-ways-with-safeties-coach-chris-collins-01m9cjz3vrqp"
-        },
-        {
-          "id": "e504500ad0e1",
-          "teamId": "florida",
-          "headline": "Eight Florida players plan to transfer",
-          "summary": "Eight Gators have now said they will look for a new school, and the two newest, cornerback C.J. Bronaugh and safety Kaiden Hall, said so on Monday. Florida still plays Nebraska in its bowl game on December 31.",
-          "date": "2026-12-09",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/florida-football-transfer-tracker-uf-140530727.html"
-        },
-        {
-          "id": "f2fb48190543",
-          "teamId": "florida",
-          "headline": "Aaron Philo is coming back to Florida next year",
-          "summary": "Florida's quarterback said Monday night that he will play for the Gators again in 2027. Receiver Bailey Stockton said a few minutes later that he is coming back too.",
-          "date": "2026-12-08",
-          "source": "WCJB",
-          "url": "https://www.wcjb.com/2026/12/08/aaron-philo-bailey-stockton-announce-return-florida-football-2027/"
         }
       ]
     },
@@ -142,6 +142,15 @@
       },
       "news": [
         {
+          "id": "30361f048d8b",
+          "teamId": "lsu",
+          "headline": "Deuce Geralds is named the best freshman in the SEC",
+          "summary": "The writers who cover the league picked the LSU defensive lineman on Thursday. He started all twelve games, made 38 tackles and had six sacks, the most by any first-year player in the country, and he is the first LSU player given the honor since 1995.",
+          "date": "2026-12-10",
+          "source": "LSU Athletics",
+          "url": "https://lsusports.net/news/2026/12/10/six-football-tigers-among-ap-all-sec-teams-geralds-top-freshman"
+        },
+        {
           "id": "b4500d851a2a",
           "teamId": "lsu",
           "headline": "LSU starts getting ready for the Liberty Bowl",
@@ -158,15 +167,6 @@
           "date": "2026-12-08",
           "source": "LSU Athletics",
           "url": "https://lsusports.net/news/2026/12/08/eight-tigers-named-to-all-sec-football-teams"
-        },
-        {
-          "id": "24ab3ee409bb",
-          "teamId": "lsu",
-          "headline": "Whit Weeks is leaving LSU for the NFL draft",
-          "summary": "LSU's linebacker said Sunday that he is done with college and will put his name in next year's National Football League draft. He broke a bone in his lower leg early this season and played only four games, and he leaves with 228 tackles in four years at LSU.",
-          "date": "2026-12-06",
-          "source": "WBRZ Baton Rouge",
-          "url": "https://www.wbrz.com/news/lsu-linebacker-whit-weeks-announces-plans-to-declare-for-the-nfl-draft/"
         }
       ]
     },

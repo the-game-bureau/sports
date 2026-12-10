@@ -7,6 +7,69 @@
   },
   "items": [
     {
+      "id": "e583b6fc7b6e",
+      "teamId": "yankees",
+      "headline": "The Yankees sign Luis Arraez to play second base",
+      "summary": "Arraez agreed to a three-year deal worth 45 million dollars, and the Yankees made it official Tuesday, just before baseball shut down. He hit .310 last season and takes over at second base for Jazz Chisholm, who left for Toronto.",
+      "date": "2026-12-01",
+      "source": "ESPN",
+      "url": "https://www.espn.com/mlb/story/_/id/50637818/sources-free-agent-luis-arraez-yankees-reach-deal"
+    },
+    {
+      "id": "a8980e51f0f6",
+      "teamId": "texas",
+      "headline": "Arch Manning wears a sling but is expected to play",
+      "summary": "Arch Manning was seen with his right arm in a sling after Saturday's game. Texas reporters say it is a small collarbone problem, the sling is only a precaution, and he is still expected to start against Boise State on December 19.",
+      "date": "2026-12-08",
+      "source": "Sports Illustrated",
+      "url": "https://www.si.com/college/texas/football/arch-manning-spotted-in-arm-sling-ahead-of-texas-college-football-playoff-opener"
+    },
+    {
+      "id": "c10b69fded7d",
+      "teamId": "texas",
+      "headline": "Seven Texas players make the All-SEC teams",
+      "summary": "The league's coaches picked seven Longhorns on Tuesday. Linebacker Rasheem Biles, defensive back Jelani McDonald and Colin Simmons were all named to the first team.",
+      "date": "2026-12-08",
+      "source": "Texas Athletics",
+      "url": "https://texaslonghorns.com/news/2026/12/8/no-5-football-lands-seven-on-coaches-all-sec-team"
+    },
+    {
+      "id": "f2fb48190543",
+      "teamId": "florida",
+      "headline": "Aaron Philo is coming back to Florida next year",
+      "summary": "Florida's quarterback said Monday night that he will play for the Gators again in 2027. Receiver Bailey Stockton said a few minutes later that he is coming back too.",
+      "date": "2026-12-08",
+      "source": "WCJB",
+      "url": "https://www.wcjb.com/2026/12/08/aaron-philo-bailey-stockton-announce-return-florida-football-2027/"
+    },
+    {
+      "id": "e504500ad0e1",
+      "teamId": "florida",
+      "headline": "Eight Florida players plan to transfer",
+      "summary": "Eight Gators have now said they will look for a new school, and the two newest, cornerback C.J. Bronaugh and safety Kaiden Hall, said so on Monday. Florida still plays Nebraska in its bowl game on December 31.",
+      "date": "2026-12-09",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/florida-football-transfer-tracker-uf-140530727.html"
+    },
+    {
+      "id": "705c19d79e1c",
+      "teamId": "saints",
+      "headline": "Three Saints are high in the Pro Bowl voting",
+      "summary": "The first count of fan votes came out Wednesday. Pass rusher Chase Young is fourth at his position, Carl Granderson is seventh, and Barion Brown is ninth among kick returners, and fans can keep voting until Christmas Day.",
+      "date": "2026-12-09",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/chase-young-carl-granderson-barion-brown-2027-pro-bowl-voting-returns-12-9-2026"
+    },
+    {
+      "id": "698f66f495e1",
+      "teamId": "saints",
+      "headline": "Five Saints sit out Wednesday's practice",
+      "summary": "Receiver Barion Brown, running back CJ Donaldson, cornerback Martin Emerson and quarterback Tyler Shough all missed practice hurt, and Alvin Kamara was given the day off to rest. The Saints play at Carolina on Sunday.",
+      "date": "2026-12-09",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-wednesday"
+    },
+    {
       "id": "7f510ccd831f",
       "teamId": "saints",
       "headline": "Jahri Evans is close to the Hall of Fame",
@@ -4442,69 +4505,6 @@
       "date": "2026-09-12",
       "source": "Yahoo Sports",
       "url": "https://sports.yahoo.com/articles/jaylin-lucas-runs-214-yards-025738761.html"
-    },
-    {
-      "id": "8c1f5e7cd6f9",
-      "teamId": "texas",
-      "headline": "Texas beats No. 1 Ohio State 24-23",
-      "summary": "Texas was losing 23-3 in the fourth quarter and scored three touchdowns to win. Hollywood Smothers ran the last one in from the 1-yard line with 25 seconds left.",
-      "date": "2026-09-12",
-      "source": "Associated Press",
-      "url": "https://www.ksat.com/sports/2026/09/13/texas-comes-back-to-defeat-no-1-ohio-state-in-final-minute-drive-for-the-win/"
-    },
-    {
-      "id": "fff3f4760302",
-      "teamId": "tulane",
-      "headline": "Tulane wears Mardi Gras uniforms Saturday night",
-      "summary": "Tulane plays South Alabama at home Saturday night in green, purple and gold uniforms made for Mardi Gras. The helmet shows the Angry Wave in a jester hat with beads around it, and the back of the helmet reads \"Uptown.\"",
-      "date": "2026-09-12",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/tulane-unveils-uniforms-home-opener-222232481.html"
-    },
-    {
-      "id": "1b24dda9aace",
-      "teamId": "florida",
-      "headline": "Florida rolls past Campbell 52-3",
-      "summary": "Vernell Brown III ran two punts back for touchdowns, something no Florida player had done in one game since 1996. Jadan Baugh ran for 136 yards and two more scores, and the Gators are 2-0.",
-      "date": "2026-09-12",
-      "source": "Florida Gators",
-      "url": "https://floridagators.com/news/2026/9/12/football-final-florida-vs-campbell-sept-12-2026"
-    },
-    {
-      "id": "99e63443c5a0",
-      "teamId": "yankees",
-      "headline": "Mets beat the Yankees 12-2 in the Bronx",
-      "summary": "Francisco Lindor hit two home runs and drove in five runs Saturday afternoon at Yankee Stadium. Gerrit Cole gave up five runs in four and a third innings, and the Yankees are now 85-63.",
-      "date": "2026-09-12",
-      "source": "ESPN",
-      "url": "https://www.espn.com/mlb/boxscore/_/gameId/401816909"
-    },
-    {
-      "id": "1e88d54ef0a6",
-      "teamId": "tulane",
-      "headline": "Jaylin Lucas runs for 214 yards",
-      "summary": "Lucas carried the ball 11 times for 214 yards and a touchdown in Saturday's 28-24 win over South Alabama. That is close to 20 yards every time he ran it.",
-      "date": "2026-09-12",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/recap/_/gameId/401864575"
-    },
-    {
-      "id": "20563369405f",
-      "teamId": "florida",
-      "headline": "Vernell Brown III returns two punts for touchdowns",
-      "summary": "Brown ran back two punts in a row for scores in Saturday's 52-3 win over Campbell. He is the first Florida player to return two punts for touchdowns in the same game since 1996.",
-      "date": "2026-09-12",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/recap/_/gameId/401856672"
-    },
-    {
-      "id": "cf1dc0d8d409",
-      "teamId": "texas",
-      "headline": "Arch Manning starts the comeback",
-      "summary": "Manning completed 23 of 37 passes for 195 yards, with one touchdown and one interception, and ran the ball eight times. His touchdown pass to Ryan Wingo early in the fourth quarter began the rally.",
-      "date": "2026-09-12",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401856682"
     }
   ]
 }

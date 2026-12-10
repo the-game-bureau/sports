@@ -7,6 +7,51 @@
   },
   "items": [
     {
+      "id": "24ab3ee409bb",
+      "teamId": "lsu",
+      "headline": "Whit Weeks is leaving LSU for the NFL draft",
+      "summary": "LSU's linebacker said Sunday that he is done with college and will put his name in next year's National Football League draft. He broke a bone in his lower leg early this season and played only four games, and he leaves with 228 tackles in four years at LSU.",
+      "date": "2026-12-06",
+      "source": "WBRZ Baton Rouge",
+      "url": "https://www.wbrz.com/news/lsu-linebacker-whit-weeks-announces-plans-to-declare-for-the-nfl-draft/"
+    },
+    {
+      "id": "f2fb48190543",
+      "teamId": "florida",
+      "headline": "Aaron Philo is coming back to Florida next year",
+      "summary": "Florida's quarterback said Monday night that he will play for the Gators again in 2027. Receiver Bailey Stockton said a few minutes later that he is coming back too.",
+      "date": "2026-12-08",
+      "source": "WCJB",
+      "url": "https://www.wcjb.com/2026/12/08/aaron-philo-bailey-stockton-announce-return-florida-football-2027/"
+    },
+    {
+      "id": "e504500ad0e1",
+      "teamId": "florida",
+      "headline": "Eight Florida players plan to transfer",
+      "summary": "Eight Gators have now said they will look for a new school, and the two newest, cornerback C.J. Bronaugh and safety Kaiden Hall, said so on Monday. Florida still plays Nebraska in its bowl game on December 31.",
+      "date": "2026-12-09",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/florida-football-transfer-tracker-uf-140530727.html"
+    },
+    {
+      "id": "705c19d79e1c",
+      "teamId": "saints",
+      "headline": "Three Saints are high in the Pro Bowl voting",
+      "summary": "The first count of fan votes came out Wednesday. Pass rusher Chase Young is fourth at his position, Carl Granderson is seventh, and Barion Brown is ninth among kick returners, and fans can keep voting until Christmas Day.",
+      "date": "2026-12-09",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/chase-young-carl-granderson-barion-brown-2027-pro-bowl-voting-returns-12-9-2026"
+    },
+    {
+      "id": "698f66f495e1",
+      "teamId": "saints",
+      "headline": "Five Saints sit out Wednesday's practice",
+      "summary": "Receiver Barion Brown, running back CJ Donaldson, cornerback Martin Emerson and quarterback Tyler Shough all missed practice hurt, and Alvin Kamara was given the day off to rest. The Saints play at Carolina on Sunday.",
+      "date": "2026-12-09",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-wednesday"
+    },
+    {
       "id": "7f510ccd831f",
       "teamId": "saints",
       "headline": "Jahri Evans is close to the Hall of Fame",
@@ -4460,51 +4505,6 @@
       "date": "2026-08-23",
       "source": "ESPN",
       "url": "https://www.espn.com/college-football/story/_/id/49705433/agents-daequan-wright-waived-browns-set-join-lsu"
-    },
-    {
-      "id": "a67cc0da76af",
-      "teamId": "saints",
-      "headline": "Rookie Christen Miller stands out in loss to Rams",
-      "summary": "The second-round pick made three run stops on only eight run-defense snaps in his first preseason game. He was one of the few bright spots in a 34-0 loss.",
-      "date": "2026-08-23",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/morning-break-takeaways-from-saints-rams-christen-miller-makes-early-impact-new-orleans-news-headlines-8-23-2026"
-    },
-    {
-      "id": "0ed2ee917188",
-      "teamId": "tulane",
-      "headline": "Two quarterbacks lead the way in last scrimmage",
-      "summary": "Kadin Semonza and Zeon Chriss-Gremillion took most of the first-team snaps in Tulane's final scrimmage on Saturday at Yulman Stadium. Coach Will Hall said he will name his starting quarterback on Monday.",
-      "date": "2026-08-22",
-      "source": "Sports Illustrated",
-      "url": "https://www.si.com/college/tulane/news/tulane-s-energetic-scrimmage-brings-looming-qb-announcement-01m0n3kr0f67"
-    },
-    {
-      "id": "76168a2794c1",
-      "teamId": "lsu",
-      "headline": "Durham breaks two long runs in LSU scrimmage",
-      "summary": "Running back Caden Durham ripped off two runs of more than 70 yards in LSU's last scrimmage on Saturday in Tiger Stadium. Kicker Scott Starzyk made three field goals from beyond 50 yards, the longest from 58.",
-      "date": "2026-08-22",
-      "source": "Louisiana Sports",
-      "url": "https://www.louisianasports.net/2026/08/22/lsu-scrimmage-report-leavitt-shines-durham-explodes/lsu-sports/"
-    },
-    {
-      "id": "a093c92b231d",
-      "teamId": "lsu",
-      "headline": "Clemson lineman suspended before LSU opener",
-      "summary": "Clemson defensive tackle Vic Burley was arrested early Saturday and charged with disorderly conduct. Coach Dabo Swinney suspended him from the team, and LSU opens against Clemson on September 5.",
-      "date": "2026-08-22",
-      "source": "Louisiana Sports",
-      "url": "https://www.louisianasports.net/2026/08/22/clemson-dt-arrested-and-suspended/lsu-sports/"
-    },
-    {
-      "id": "ea986e02b664",
-      "teamId": "saints",
-      "headline": "Three Saints hurt in loss to Rams",
-      "summary": "Running back Devin Neal hurt a hamstring and tight end Moliki Matavao hurt a knee in the first half. Lineman Torricelli Simpkins left the game with a concussion.",
-      "date": "2026-08-22",
-      "source": "Louisiana Sports",
-      "url": "https://www.louisianasports.net/2026/08/22/rams-shut-out-saints-in-second-preseason-game/saints-football/"
     }
   ]
 }

@@ -86,6 +86,24 @@
       },
       "news": [
         {
+          "id": "7c1644b570ff",
+          "teamId": "florida",
+          "headline": "Florida clears the way to rebuild its stadium",
+          "summary": "A group of Florida's trustees approved the money plan on Thursday for a rebuild of the Swamp that will cost about 1.45 billion dollars, and the full board votes Friday. Work is set to start in February, and the Gators will keep playing their home games in Gainesville while it goes on.",
+          "date": "2026-12-10",
+          "source": "Florida Gators",
+          "url": "https://floridagators.com/news/2026/12/10/football-a-committee-of-the-uf-board-of-trustees-approves-financing-plan-for-1-45-billion-renovation-of-ben-hill-griffin-stadium"
+        },
+        {
+          "id": "ec6cde195302",
+          "teamId": "florida",
+          "headline": "Two Gators make the all-league first team",
+          "summary": "The writers who cover the Southeastern Conference put running back Jadan Baugh and pass rusher Jayden Woods on their first team Wednesday. Baugh ran for 1,057 yards this season, the 11th-best year in Florida history, and Woods had 10 sacks.",
+          "date": "2026-12-09",
+          "source": "Florida Gators",
+          "url": "https://floridagators.com/news/2026/12/9/football-jadan-baugh-and-jayden-woods-named-to-ap-all-sec-first-team"
+        },
+        {
           "id": "5eed84b8cdb9",
           "teamId": "florida",
           "headline": "Florida lets its safeties coach go",
@@ -93,24 +111,6 @@
           "date": "2026-12-09",
           "source": "Hail Florida Hail",
           "url": "https://hailfloridahail.com/jon-sumrall-makes-first-big-staff-shake-up-parts-ways-with-safeties-coach-chris-collins-01m9cjz3vrqp"
-        },
-        {
-          "id": "e504500ad0e1",
-          "teamId": "florida",
-          "headline": "Eight Florida players plan to transfer",
-          "summary": "Eight Gators have now said they will look for a new school, and the two newest, cornerback C.J. Bronaugh and safety Kaiden Hall, said so on Monday. Florida still plays Nebraska in its bowl game on December 31.",
-          "date": "2026-12-09",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/florida-football-transfer-tracker-uf-140530727.html"
-        },
-        {
-          "id": "f2fb48190543",
-          "teamId": "florida",
-          "headline": "Aaron Philo is coming back to Florida next year",
-          "summary": "Florida's quarterback said Monday night that he will play for the Gators again in 2027. Receiver Bailey Stockton said a few minutes later that he is coming back too.",
-          "date": "2026-12-08",
-          "source": "WCJB",
-          "url": "https://www.wcjb.com/2026/12/08/aaron-philo-bailey-stockton-announce-return-florida-football-2027/"
         }
       ]
     },
@@ -130,7 +130,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Texas is in the national playoff. The Longhorns are the fifth team of twelve, and they play at home in Austin against Boise State on Saturday, December 19, at half past two in the afternoon on TNT. Texas has won ten games and lost three. Boise State won eleven games and lost two and is the Pac-12 champion. Wake Forest passed Texas for the fourth spot on Sunday, so the Longhorns play this first-round game instead of getting a week off. If Texas wins, it plays Wake Forest in the Rose Bowl on New Year's Day."
+        "note": "Texas is in the national playoff. The Longhorns are the fifth team of twelve, and they play at home in Austin against Boise State on Saturday, December 19, at half past two in the afternoon on TNT. Texas has won ten games and lost three. Boise State won eleven games and lost two and is the Pac-12 champion. Wake Forest passed Texas for the fourth spot on Sunday, so the Longhorns play this first-round game instead of getting a week off. If Texas wins, it plays Wake Forest in the Rose Bowl on New Year's Day. Arch Manning landed hard on his throwing shoulder in the Georgia game and was seen wearing a sling, but Texas reporters say it is a small problem and he is expected to play."
       },
       "lastGame": {
         "result": "L",
@@ -142,6 +142,24 @@
       },
       "news": [
         {
+          "id": "53ba65654edb",
+          "teamId": "texas",
+          "headline": "Colin Simmons wins the Lombardi Award",
+          "summary": "The Texas pass rusher was given the Lombardi Award on Wednesday, which goes to the best lineman or linebacker in college football. He is the fifth Texas player to win it, and it is the third award he has won in a week.",
+          "date": "2026-12-09",
+          "source": "Texas Athletics",
+          "url": "https://texaslonghorns.com/news/2026/12/9/no-5-footballs-simmons-wins-2026-lombardi-award"
+        },
+        {
+          "id": "747fa90b2d7b",
+          "teamId": "texas",
+          "headline": "Rasheem Biles wins the Lott Trophy",
+          "summary": "The Texas linebacker won the Lott Trophy on Wednesday. It goes to a defensive player for how he plays and also for his school work and the way he helps people, and no Texas player had ever won it before.",
+          "date": "2026-12-09",
+          "source": "Texas Athletics",
+          "url": "https://texaslonghorns.com/news/2026/12/9/no-5-footballs-biles-wins-2026-lott-impact-trophy"
+        },
+        {
           "id": "e6bac5afc55c",
           "teamId": "texas",
           "headline": "Colin Simmons is named the best defender in the SEC",
@@ -149,24 +167,6 @@
           "date": "2026-12-09",
           "source": "Texas Athletics",
           "url": "https://texaslonghorns.com/news/2026/12/9/no-5-footballs-simmons-named-sec-defensive-player-of-the-year"
-        },
-        {
-          "id": "c10b69fded7d",
-          "teamId": "texas",
-          "headline": "Seven Texas players make the All-SEC teams",
-          "summary": "The league's coaches picked seven Longhorns on Tuesday. Linebacker Rasheem Biles, defensive back Jelani McDonald and Colin Simmons were all named to the first team.",
-          "date": "2026-12-08",
-          "source": "Texas Athletics",
-          "url": "https://texaslonghorns.com/news/2026/12/8/no-5-football-lands-seven-on-coaches-all-sec-team"
-        },
-        {
-          "id": "a8980e51f0f6",
-          "teamId": "texas",
-          "headline": "Arch Manning wears a sling but is expected to play",
-          "summary": "Arch Manning was seen with his right arm in a sling after Saturday's game. Texas reporters say it is a small collarbone problem, the sling is only a precaution, and he is still expected to start against Boise State on December 19.",
-          "date": "2026-12-08",
-          "source": "Sports Illustrated",
-          "url": "https://www.si.com/college/texas/football/arch-manning-spotted-in-arm-sling-ahead-of-texas-college-football-playoff-opener"
         }
       ]
     },
@@ -198,6 +198,24 @@
       },
       "news": [
         {
+          "id": "9f493e26989e",
+          "teamId": "saints",
+          "headline": "Cam Jordan wins the Saints' Man of the Year award",
+          "summary": "The Saints picked Cam Jordan on Thursday for the league's award that honors what a player does for people away from football. He has made more than 250 school visits and pays for college for Louisiana high school seniors, and the league names its national winner in February.",
+          "date": "2026-12-10",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/cameron-jordan-saints-winner-2026-walter-payton-nfl-man-of-the-year-award-nationwide"
+        },
+        {
+          "id": "a5b1fd042501",
+          "teamId": "saints",
+          "headline": "Alvin Kamara is back at practice",
+          "summary": "Kamara was given Wednesday off to rest and practiced all the way through on Thursday. Four Saints missed practice again: Tyler Shough, Barion Brown, CJ Donaldson and Martin Emerson.",
+          "date": "2026-12-10",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-thursday"
+        },
+        {
           "id": "e333819489b2",
           "teamId": "saints",
           "headline": "The Saints try out another quarterback",
@@ -205,24 +223,6 @@
           "date": "2026-12-10",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/nfl/breaking-news/article/saints-coach-kellen-moore-backs-jalen-kitna-workout-years-after-arrest-and-dismissal-from-florida-phenomenal-kid-013150229.html"
-        },
-        {
-          "id": "698f66f495e1",
-          "teamId": "saints",
-          "headline": "Five Saints sit out Wednesday's practice",
-          "summary": "Receiver Barion Brown, running back CJ Donaldson, cornerback Martin Emerson and quarterback Tyler Shough all missed practice hurt, and Alvin Kamara was given the day off to rest. The Saints play at Carolina on Sunday.",
-          "date": "2026-12-09",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-wednesday"
-        },
-        {
-          "id": "705c19d79e1c",
-          "teamId": "saints",
-          "headline": "Three Saints are high in the Pro Bowl voting",
-          "summary": "The first count of fan votes came out Wednesday. Pass rusher Chase Young is fourth at his position, Carl Granderson is seventh, and Barion Brown is ninth among kick returners, and fans can keep voting until Christmas Day.",
-          "date": "2026-12-09",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/chase-young-carl-granderson-barion-brown-2027-pro-bowl-voting-returns-12-9-2026"
         }
       ]
     },
@@ -296,6 +296,15 @@
       },
       "news": [
         {
+          "id": "c3e5bbf2619b",
+          "teamId": "yankees",
+          "headline": "Other teams pick six Yankees minor leaguers",
+          "summary": "Six players the Yankees had in the minor leagues were taken by other clubs on Wednesday in a yearly draft that is still allowed while baseball is shut down. Pitcher Zach Messinger was the first player picked and goes to Colorado.",
+          "date": "2026-12-09",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mlb/articles/6-york-yankees-players-depart-014954297.html"
+        },
+        {
           "id": "ee641e8d3c19",
           "teamId": "yankees",
           "headline": "The Yankees hire Joe Espada for the front office",
@@ -312,15 +321,6 @@
           "date": "2026-12-02",
           "source": "MLB.com",
           "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"
-        },
-        {
-          "id": "e583b6fc7b6e",
-          "teamId": "yankees",
-          "headline": "The Yankees sign Luis Arraez to play second base",
-          "summary": "Arraez agreed to a three-year deal worth 45 million dollars, and the Yankees made it official Tuesday, just before baseball shut down. He hit .310 last season and takes over at second base for Jazz Chisholm, who left for Toronto.",
-          "date": "2026-12-01",
-          "source": "ESPN",
-          "url": "https://www.espn.com/mlb/story/_/id/50637818/sources-free-agent-luis-arraez-yankees-reach-deal"
         }
       ]
     },
