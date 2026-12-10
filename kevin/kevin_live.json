@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links and leagues live in kevin.json and are never touched.",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "teams": {
     "saints": {
       "record": "3-9",
@@ -30,6 +30,15 @@
       },
       "news": [
         {
+          "id": "e333819489b2",
+          "teamId": "saints",
+          "headline": "The Saints try out another quarterback",
+          "summary": "Tyler Shough is still out with a hurt shoulder, so the Saints worked out free agent quarterback Jalen Kitna on Tuesday. Coach Kellen Moore said Wednesday that the team has no plans to sign another quarterback right now.",
+          "date": "2026-12-10",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/breaking-news/article/saints-coach-kellen-moore-backs-jalen-kitna-workout-years-after-arrest-and-dismissal-from-florida-phenomenal-kid-013150229.html"
+        },
+        {
           "id": "698f66f495e1",
           "teamId": "saints",
           "headline": "Five Saints sit out Wednesday's practice",
@@ -46,15 +55,6 @@
           "date": "2026-12-09",
           "source": "New Orleans Saints",
           "url": "https://www.neworleanssaints.com/news/chase-young-carl-granderson-barion-brown-2027-pro-bowl-voting-returns-12-9-2026"
-        },
-        {
-          "id": "7f510ccd831f",
-          "teamId": "saints",
-          "headline": "Jahri Evans is close to the Hall of Fame",
-          "summary": "Jahri Evans played guard for the Saints for eleven years and started every game. He is now one of 25 players still in line for the Pro Football Hall of Fame, and the next cut comes in about three weeks.",
-          "date": "2026-12-08",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/jahri-evans-advances-final-25-pro-football-hall-of-fame-class-of-2027"
         }
       ]
     },
@@ -86,13 +86,22 @@
       },
       "news": [
         {
-          "id": "a5cb8a5bf4c2",
+          "id": "5eed84b8cdb9",
           "teamId": "florida",
-          "headline": "Three Gators make the All-SEC teams",
-          "summary": "Running back Jadan Baugh and lineman Jayden Woods were picked for the first team on Tuesday. Kicker Patrick Durkin made the third team.",
-          "date": "2026-12-08",
-          "source": "Sports Illustrated",
-          "url": "https://www.si.com/college/florida/football/jadan-baugh-two-other-florida-gators-named-to-all-sec-teams"
+          "headline": "Florida lets its safeties coach go",
+          "summary": "Florida parted ways with safeties coach Chris Collins on Wednesday. It is coach Jon Sumrall's first staff change since the season ended, and someone already on the staff will coach the safeties in the bowl game.",
+          "date": "2026-12-09",
+          "source": "Hail Florida Hail",
+          "url": "https://hailfloridahail.com/jon-sumrall-makes-first-big-staff-shake-up-parts-ways-with-safeties-coach-chris-collins-01m9cjz3vrqp"
+        },
+        {
+          "id": "e504500ad0e1",
+          "teamId": "florida",
+          "headline": "Eight Florida players plan to transfer",
+          "summary": "Eight Gators have now said they will look for a new school, and the two newest, cornerback C.J. Bronaugh and safety Kaiden Hall, said so on Monday. Florida still plays Nebraska in its bowl game on December 31.",
+          "date": "2026-12-09",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/florida-football-transfer-tracker-uf-140530727.html"
         },
         {
           "id": "f2fb48190543",
@@ -102,15 +111,6 @@
           "date": "2026-12-08",
           "source": "WCJB",
           "url": "https://www.wcjb.com/2026/12/08/aaron-philo-bailey-stockton-announce-return-florida-football-2027/"
-        },
-        {
-          "id": "6d72c0e55e8e",
-          "teamId": "florida",
-          "headline": "Florida plays Nebraska in the ReliaQuest Bowl",
-          "summary": "The Gators will play Nebraska in Tampa, Florida, on December 31 at eleven o'clock in the morning. Nebraska has won both of the two games these two schools have ever played.",
-          "date": "2026-12-06",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/florida-football-face-nebraska-reliaquest-193621687.html"
         }
       ]
     },

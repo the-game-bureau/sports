@@ -2,10 +2,37 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-09",
+    "updated": "2026-12-10",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "7f510ccd831f",
+      "teamId": "saints",
+      "headline": "Jahri Evans is close to the Hall of Fame",
+      "summary": "Jahri Evans played guard for the Saints for eleven years and started every game. He is now one of 25 players still in line for the Pro Football Hall of Fame, and the next cut comes in about three weeks.",
+      "date": "2026-12-08",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/jahri-evans-advances-final-25-pro-football-hall-of-fame-class-of-2027"
+    },
+    {
+      "id": "a5cb8a5bf4c2",
+      "teamId": "florida",
+      "headline": "Three Gators make the All-SEC teams",
+      "summary": "Running back Jadan Baugh and lineman Jayden Woods were picked for the first team on Tuesday. Kicker Patrick Durkin made the third team.",
+      "date": "2026-12-08",
+      "source": "Sports Illustrated",
+      "url": "https://www.si.com/college/florida/football/jadan-baugh-two-other-florida-gators-named-to-all-sec-teams"
+    },
+    {
+      "id": "6d72c0e55e8e",
+      "teamId": "florida",
+      "headline": "Florida plays Nebraska in the ReliaQuest Bowl",
+      "summary": "The Gators will play Nebraska in Tampa, Florida, on December 31 at eleven o'clock in the morning. Nebraska has won both of the two games these two schools have ever played.",
+      "date": "2026-12-06",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/florida-football-face-nebraska-reliaquest-193621687.html"
+    },
     {
       "id": "67a7202e038c",
       "teamId": "texas",
@@ -4478,33 +4505,6 @@
       "date": "2026-09-12",
       "source": "ESPN",
       "url": "https://www.espn.com/college-football/game/_/gameId/401856682"
-    },
-    {
-      "id": "a5a63aa00e74",
-      "teamId": "saints",
-      "headline": "Audric Estimé goes on injured reserve",
-      "summary": "The Saints put running back Audric Estimé on injured reserve Saturday, so he will miss at least the first four games. They also signed tight end Treyton Welch and moved up receiver Kevin Austin Jr. and running back CJ Donaldson from the practice squad for Sunday at Detroit.",
-      "date": "2026-09-12",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/new-orleans-saints-roster-moves-announced-transactions-2026-nfl-week-1-elevations"
-    },
-    {
-      "id": "3e6715dc8a65",
-      "teamId": "florida",
-      "headline": "Two Gators are out against Campbell",
-      "summary": "Receiver Davian Groce is out with a hurt back and running back Kelvin Jimenez is out for the rest of the season. Receiver Eric Singleton, running back Evan Pryor and tight end Evan Chieca are all listed as maybes for Saturday's game.",
-      "date": "2026-09-12",
-      "source": "Gators Wire",
-      "url": "https://sports.yahoo.com/articles/gameday-injury-report-florida-vs-154708062.html"
-    },
-    {
-      "id": "fe93f6aa1a1e",
-      "teamId": "texas",
-      "headline": "Cole Hutson can play against Ohio State",
-      "summary": "The NCAA cleared the Texas lineman on Saturday, a week after the school said he was not eligible. He is not expected to start, but he is available if Texas needs him.",
-      "date": "2026-09-12",
-      "source": "Sports Illustrated",
-      "url": "https://www.si.com/college/texas/football/texas-finally-gets-a-decision-in-the-cole-hutson-eligibility-case"
     }
   ]
 }

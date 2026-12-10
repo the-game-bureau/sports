@@ -2,10 +2,37 @@
   "meta": {
     "title": "Older Stories",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-09",
+    "updated": "2026-12-10",
     "note": "Stories that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "7f510ccd831f",
+      "teamId": "saints",
+      "headline": "Jahri Evans is close to the Hall of Fame",
+      "summary": "Jahri Evans played guard for the Saints for eleven years and started every game. He is now one of 25 players still in line for the Pro Football Hall of Fame, and the next cut comes in about three weeks.",
+      "date": "2026-12-08",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/jahri-evans-advances-final-25-pro-football-hall-of-fame-class-of-2027"
+    },
+    {
+      "id": "a5cb8a5bf4c2",
+      "teamId": "florida",
+      "headline": "Three Gators make the All-SEC teams",
+      "summary": "Running back Jadan Baugh and lineman Jayden Woods were picked for the first team on Tuesday. Kicker Patrick Durkin made the third team.",
+      "date": "2026-12-08",
+      "source": "Sports Illustrated",
+      "url": "https://www.si.com/college/florida/football/jadan-baugh-two-other-florida-gators-named-to-all-sec-teams"
+    },
+    {
+      "id": "6d72c0e55e8e",
+      "teamId": "florida",
+      "headline": "Florida plays Nebraska in the ReliaQuest Bowl",
+      "summary": "The Gators will play Nebraska in Tampa, Florida, on December 31 at eleven o'clock in the morning. Nebraska has won both of the two games these two schools have ever played.",
+      "date": "2026-12-06",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/florida-football-face-nebraska-reliaquest-193621687.html"
+    },
     {
       "id": "140653abd0a7",
       "teamId": "lsu",

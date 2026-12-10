@@ -2,10 +2,37 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "The Game Bureau",
-    "updated": "2026-12-09",
+    "updated": "2026-12-10",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "7f510ccd831f",
+      "teamId": "saints",
+      "headline": "Jahri Evans is close to the Hall of Fame",
+      "summary": "Jahri Evans played guard for the Saints for eleven years and started every game. He is now one of 25 players still in line for the Pro Football Hall of Fame, and the next cut comes in about three weeks.",
+      "date": "2026-12-08",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/jahri-evans-advances-final-25-pro-football-hall-of-fame-class-of-2027"
+    },
+    {
+      "id": "a5cb8a5bf4c2",
+      "teamId": "florida",
+      "headline": "Three Gators make the All-SEC teams",
+      "summary": "Running back Jadan Baugh and lineman Jayden Woods were picked for the first team on Tuesday. Kicker Patrick Durkin made the third team.",
+      "date": "2026-12-08",
+      "source": "Sports Illustrated",
+      "url": "https://www.si.com/college/florida/football/jadan-baugh-two-other-florida-gators-named-to-all-sec-teams"
+    },
+    {
+      "id": "6d72c0e55e8e",
+      "teamId": "florida",
+      "headline": "Florida plays Nebraska in the ReliaQuest Bowl",
+      "summary": "The Gators will play Nebraska in Tampa, Florida, on December 31 at eleven o'clock in the morning. Nebraska has won both of the two games these two schools have ever played.",
+      "date": "2026-12-06",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/florida-football-face-nebraska-reliaquest-193621687.html"
+    },
     {
       "id": "140653abd0a7",
       "teamId": "lsu",
@@ -4478,33 +4505,6 @@
       "date": "2026-08-22",
       "source": "Louisiana Sports",
       "url": "https://www.louisianasports.net/2026/08/22/rams-shut-out-saints-in-second-preseason-game/saints-football/"
-    },
-    {
-      "id": "610d46216cdd",
-      "teamId": "saints",
-      "headline": "Rams shut out Saints 34-0",
-      "summary": "The Saints did not score in Saturday's preseason game at Los Angeles. They gave the ball away three times, were called for 12 penalties, and missed their only field goal try.",
-      "date": "2026-08-22",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/2026-nfl-preseason-week-2-los-angeles-rams-vs-new-orleans-saints-game-recap"
-    },
-    {
-      "id": "46547e37671f",
-      "teamId": "lsu",
-      "headline": "Kiffin praises quarterback Sam Leavitt",
-      "summary": "Coach Lane Kiffin said Sam Leavitt has been awesome in camp and has the starting job settled. LSU held a closed scrimmage in Tiger Stadium on Saturday and opens the season against Clemson on September 5.",
-      "date": "2026-08-22",
-      "source": "Tiger Rag",
-      "url": "https://www.tigerrag.com/lsu-football-sam-leavitt-has-been-in-a-word-awesome-lane-kiffin-says/"
-    },
-    {
-      "id": "5a69e0a2562c",
-      "teamId": "florida",
-      "headline": "Myles Graham makes top defender watch list",
-      "summary": "Florida linebacker Myles Graham was named to the watch list for the Bednarik Award, given to college football's best defensive player. He led the Gators with 76 tackles last season.",
-      "date": "2026-08-21",
-      "source": "Florida Gators",
-      "url": "https://floridagators.com/news/2026/8/21/football-chuck-bednarik-award-names-myles-graham-to-preseason-watch-list"
     }
   ]
 }
