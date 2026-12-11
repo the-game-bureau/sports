@@ -7,6 +7,33 @@
   },
   "items": [
     {
+      "id": "a5b1fd042501",
+      "teamId": "saints",
+      "headline": "Alvin Kamara is back at practice",
+      "summary": "Kamara was given Wednesday off to rest and practiced all the way through on Thursday. Four Saints missed practice again: Tyler Shough, Barion Brown, CJ Donaldson and Martin Emerson.",
+      "date": "2026-12-10",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-thursday"
+    },
+    {
+      "id": "e333819489b2",
+      "teamId": "saints",
+      "headline": "The Saints try out another quarterback",
+      "summary": "Tyler Shough is still out with a hurt shoulder, so the Saints worked out free agent quarterback Jalen Kitna on Tuesday. Coach Kellen Moore said Wednesday that the team has no plans to sign another quarterback right now.",
+      "date": "2026-12-10",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/saints-coach-kellen-moore-backs-jalen-kitna-workout-years-after-arrest-and-dismissal-from-florida-phenomenal-kid-013150229.html"
+    },
+    {
+      "id": "ec6cde195302",
+      "teamId": "florida",
+      "headline": "Two Gators make the all-league first team",
+      "summary": "The writers who cover the Southeastern Conference put running back Jadan Baugh and pass rusher Jayden Woods on their first team Wednesday. Baugh ran for 1,057 yards this season, the 11th-best year in Florida history, and Woods had 10 sacks.",
+      "date": "2026-12-09",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/9/football-jadan-baugh-and-jayden-woods-named-to-ap-all-sec-first-team"
+    },
+    {
       "id": "5eed84b8cdb9",
       "teamId": "florida",
       "headline": "Florida lets its safeties coach go",
@@ -4478,33 +4505,6 @@
       "date": "2026-08-18",
       "source": "And The Valley Shook",
       "url": "https://www.andthevalleyshook.com/lsu-tigers-football/51718/treydez-green-named-to-walter-camp-award-watch-list"
-    },
-    {
-      "id": "7bbc018fb7d6",
-      "teamId": "florida",
-      "headline": "QB battle still even after first scrimmage",
-      "summary": "Neither Aaron Philo nor Tramell Jones Jr. has separated himself in fall camp, coach Jon Sumrall said after Florida's first scrimmage. The competition is expected to continue right up until the season opener.",
-      "date": "2026-08-17",
-      "source": "WRUF",
-      "url": "https://www.wruf.com/headlines/2026/08/17/jon-sumrall-floridas-quarterback-battle-still-even-after-first-scrimmage/"
-    },
-    {
-      "id": "2b2be0a927cc",
-      "teamId": "florida",
-      "headline": "Florida left out of preseason AP Top 25",
-      "summary": "The Gators didn't crack the AP's preseason poll, though they had the second-most votes among unranked teams. It's a fresh-start season under new coach Jon Sumrall, so this is the low point expectations can only rise from.",
-      "date": "2026-08-17",
-      "source": "WRUF",
-      "url": "https://www.wruf.com/headlines/2026/08/17/florida-football-falls-outside-2026-preseason-ap-top-25-rankings/"
-    },
-    {
-      "id": "78f49bbca788",
-      "teamId": "florida",
-      "headline": "Sumrall gives injury update after scrimmage",
-      "summary": "Receiver Vernell Brown III and defensive back Dijon Johnson, who both sat out the scrimmage as a precaution, were back at full practice Monday. Defensive back Jordy Lowery was the only player actually hurt, with a minor soft-tissue injury.",
-      "date": "2026-08-17",
-      "source": "On3",
-      "url": "https://www.on3.com/teams/florida-gators/news/jon-sumrall-provides-injury-report-after-florida-gators-scrimmage/"
     }
   ]
 }

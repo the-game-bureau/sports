@@ -18,7 +18,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play at Carolina this coming Sunday, December 13, at noon our time, on Channel 4. Spencer Rattler should start again at quarterback. Tyler Shough hurt his shoulder at Cincinnati and will be out a while longer. New Orleans has won three games and lost nine and has lost four in a row. Carolina has won six and lost six."
+        "note": "The Saints play at Carolina this coming Sunday, December 13, at noon our time, on Channel 4. Spencer Rattler should start again at quarterback. Four Saints will not play: quarterback Tyler Shough, who hurt his shoulder at Cincinnati, running back CJ Donaldson, receiver Barion Brown and cornerback Martin Emerson. New Orleans has won three games and lost nine and has lost four in a row. Carolina has won six and lost six."
       },
       "lastGame": {
         "result": "L",
@@ -30,6 +30,24 @@
       },
       "news": [
         {
+          "id": "e388aca45274",
+          "teamId": "saints",
+          "headline": "Four Saints will not play Sunday at Carolina",
+          "summary": "The Saints' Friday report lists four players out: quarterback Tyler Shough with a hurt shoulder, running back CJ Donaldson with a hurt knee, receiver Barion Brown with a hurt knee and cornerback Martin Emerson with a hurt shin. Kicker Charlie Smyth is listed as questionable with a sore hip.",
+          "date": "2026-12-11",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-friday"
+        },
+        {
+          "id": "9731b0385c7d",
+          "teamId": "saints",
+          "headline": "Saints add a kicker and put Donaldson on injured list",
+          "summary": "New Orleans put running back CJ Donaldson on injured reserve on Friday, so he will be out a while. The team also moved receiver Cedric Tillman up to the main roster and added kicker Tanner Brown to the practice squad.",
+          "date": "2026-12-11",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/cedric-tillman-cj-donaldson-tanner-brown-saints-roster-moves-transaction-alert-12-11-2026"
+        },
+        {
           "id": "9f493e26989e",
           "teamId": "saints",
           "headline": "Cam Jordan wins the Saints' Man of the Year award",
@@ -37,24 +55,6 @@
           "date": "2026-12-10",
           "source": "New Orleans Saints",
           "url": "https://www.neworleanssaints.com/news/cameron-jordan-saints-winner-2026-walter-payton-nfl-man-of-the-year-award-nationwide"
-        },
-        {
-          "id": "a5b1fd042501",
-          "teamId": "saints",
-          "headline": "Alvin Kamara is back at practice",
-          "summary": "Kamara was given Wednesday off to rest and practiced all the way through on Thursday. Four Saints missed practice again: Tyler Shough, Barion Brown, CJ Donaldson and Martin Emerson.",
-          "date": "2026-12-10",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-thursday"
-        },
-        {
-          "id": "e333819489b2",
-          "teamId": "saints",
-          "headline": "The Saints try out another quarterback",
-          "summary": "Tyler Shough is still out with a hurt shoulder, so the Saints worked out free agent quarterback Jalen Kitna on Tuesday. Coach Kellen Moore said Wednesday that the team has no plans to sign another quarterback right now.",
-          "date": "2026-12-10",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/breaking-news/article/saints-coach-kellen-moore-backs-jalen-kitna-workout-years-after-arrest-and-dismissal-from-florida-phenomenal-kid-013150229.html"
         }
       ]
     },
@@ -74,7 +74,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Florida has its bowl game. The Gators play Nebraska in the ReliaQuest Bowl in Tampa, Florida, on Thursday, December 31, at eleven o'clock in the morning on ESPN. Florida won eight games and lost four and has won its last three. Nebraska won seven and lost five. Quarterback Aaron Philo has been cleared to practice, and coach Jon Sumrall says he expects Philo to start."
+        "note": "Florida has its bowl game. The Gators play Nebraska in the ReliaQuest Bowl in Tampa, Florida, on Thursday, December 31, at eleven o'clock in the morning on ESPN. Florida won eight games and lost four and has won its last three. Nebraska won seven and lost five. Quarterback Aaron Philo has been cleared to practice, and coach Jon Sumrall says he expects Philo to start. If Florida wins, it will have nine wins in a season for the first time since 2019."
       },
       "lastGame": {
         "result": "W",
@@ -85,6 +85,15 @@
         "utc": "2026-11-27T20:30Z"
       },
       "news": [
+        {
+          "id": "18c3f6e9d4ed",
+          "teamId": "florida",
+          "headline": "Sumrall says the bowl game was an easy yes",
+          "summary": "Coach Jon Sumrall said playing Nebraska close to home on New Year's Eve was an easy choice for his team. A win would give Florida nine wins in a season for the first time since 2019.",
+          "date": "2026-12-11",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/florida-hc-reveals-why-bowl-130004104.html"
+        },
         {
           "id": "7c1644b570ff",
           "teamId": "florida",
@@ -102,15 +111,6 @@
           "date": "2026-12-10",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/college-football/articles/star-pass-rusher-jayden-woods-192734884.html"
-        },
-        {
-          "id": "ec6cde195302",
-          "teamId": "florida",
-          "headline": "Two Gators make the all-league first team",
-          "summary": "The writers who cover the Southeastern Conference put running back Jadan Baugh and pass rusher Jayden Woods on their first team Wednesday. Baugh ran for 1,057 yards this season, the 11th-best year in Florida history, and Woods had 10 sacks.",
-          "date": "2026-12-09",
-          "source": "Florida Gators",
-          "url": "https://floridagators.com/news/2026/12/9/football-jadan-baugh-and-jayden-woods-named-to-ap-all-sec-first-team"
         }
       ]
     },

@@ -7,6 +7,33 @@
   },
   "items": [
     {
+      "id": "a5b1fd042501",
+      "teamId": "saints",
+      "headline": "Alvin Kamara is back at practice",
+      "summary": "Kamara was given Wednesday off to rest and practiced all the way through on Thursday. Four Saints missed practice again: Tyler Shough, Barion Brown, CJ Donaldson and Martin Emerson.",
+      "date": "2026-12-10",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-thursday"
+    },
+    {
+      "id": "e333819489b2",
+      "teamId": "saints",
+      "headline": "The Saints try out another quarterback",
+      "summary": "Tyler Shough is still out with a hurt shoulder, so the Saints worked out free agent quarterback Jalen Kitna on Tuesday. Coach Kellen Moore said Wednesday that the team has no plans to sign another quarterback right now.",
+      "date": "2026-12-10",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/saints-coach-kellen-moore-backs-jalen-kitna-workout-years-after-arrest-and-dismissal-from-florida-phenomenal-kid-013150229.html"
+    },
+    {
+      "id": "ec6cde195302",
+      "teamId": "florida",
+      "headline": "Two Gators make the all-league first team",
+      "summary": "The writers who cover the Southeastern Conference put running back Jadan Baugh and pass rusher Jayden Woods on their first team Wednesday. Baugh ran for 1,057 yards this season, the 11th-best year in Florida history, and Woods had 10 sacks.",
+      "date": "2026-12-09",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/9/football-jadan-baugh-and-jayden-woods-named-to-ap-all-sec-first-team"
+    },
+    {
       "id": "5eed84b8cdb9",
       "teamId": "florida",
       "headline": "Florida lets its safeties coach go",
@@ -4478,33 +4505,6 @@
       "date": "2026-09-13",
       "source": "ESPN",
       "url": "https://www.espn.com/mlb/story/_/id/49929231/yankees-schmidt-activated-week-pitch-bullpen"
-    },
-    {
-      "id": "7e2f2d0be7da",
-      "teamId": "saints",
-      "headline": "Chris Olave has the best game of his career",
-      "summary": "Olave caught 10 passes for 182 yards at Detroit, more yards than he has ever had in a game. Tyler Shough threw for 410 yards and three touchdowns with two interceptions in his first game of the season.",
-      "date": "2026-09-13",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/game/_/gameId/401872923/saints-lions"
-    },
-    {
-      "id": "16533aa591ef",
-      "teamId": "florida",
-      "headline": "Sumrall is not satisfied after the big win",
-      "summary": "Coach Jon Sumrall said he still feels uneasy about his team even after a 52-3 win. Florida starts its conference schedule next Saturday at Auburn.",
-      "date": "2026-09-13",
-      "source": "News4JAX",
-      "url": "https://www.news4jax.com/sports/2026/09/13/florida-demolishes-campbell-52-3-jon-sumrall-uneasy-where-the-gators-are-heading-into-sec-play/"
-    },
-    {
-      "id": "c65e6a75aa3a",
-      "teamId": "yankees",
-      "headline": "Yankees shut out the Mets 2-0",
-      "summary": "Cam Schlittler gave up one hit in six innings Sunday and struck out eight Mets. Ben Rice and Austin Wells each hit a home run, and the Yankees are 86-63.",
-      "date": "2026-09-13",
-      "source": "ESPN",
-      "url": "https://www.espn.com/mlb/game/_/gameId/401816924/mets-yankees"
     }
   ]
 }
