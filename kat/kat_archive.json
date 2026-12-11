@@ -2,10 +2,28 @@
   "meta": {
     "title": "Older Stories",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "note": "Stories that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "5eed84b8cdb9",
+      "teamId": "florida",
+      "headline": "Florida lets its safeties coach go",
+      "summary": "Florida parted ways with safeties coach Chris Collins on Wednesday. It is coach Jon Sumrall's first staff change since the season ended, and someone already on the staff will coach the safeties in the bowl game.",
+      "date": "2026-12-09",
+      "source": "Hail Florida Hail",
+      "url": "https://hailfloridahail.com/jon-sumrall-makes-first-big-staff-shake-up-parts-ways-with-safeties-coach-chris-collins-01m9cjz3vrqp"
+    },
+    {
+      "id": "c32ccc5c4b1f",
+      "teamId": "lsu",
+      "headline": "Eight LSU players make the All-SEC teams",
+      "summary": "The league's coaches picked eight Tigers on Tuesday. Lineman Princewill Umanmielen and defensive back Ty Benefield were both named to the first team.",
+      "date": "2026-12-08",
+      "source": "LSU Athletics",
+      "url": "https://lsusports.net/news/2026/12/08/eight-tigers-named-to-all-sec-football-teams"
+    },
     {
       "id": "24ab3ee409bb",
       "teamId": "lsu",
@@ -4487,24 +4505,6 @@
       "date": "2026-08-17",
       "source": "On3",
       "url": "https://www.on3.com/teams/florida-gators/news/jon-sumrall-provides-injury-report-after-florida-gators-scrimmage/"
-    },
-    {
-      "id": "2b50cd6eef89",
-      "teamId": "lsu",
-      "headline": "LSU ranked No. 11 in preseason AP poll",
-      "summary": "The Tigers open the season Sept. 5 at home against Clemson, who did not make the poll. It is LSU's first season under new coach Lane Kiffin.",
-      "date": "2026-08-17",
-      "source": "WAFB",
-      "url": "https://www.wafb.com/2026/08/17/where-lsu-football-ranks-ap-preseason-top-25-poll/"
-    },
-    {
-      "id": "484166c834af",
-      "teamId": "tulane",
-      "headline": "Four quarterbacks still fighting for the job",
-      "summary": "Zeon Chriss-Gremillion ran for two touchdowns in the first fall scrimmage and the offense gave the ball away only once. Coach Will Hall names his first depth chart on August 24.",
-      "date": "2026-08-16",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/tulane-quarterbacks-check-off-wishlist-014505162.html"
     }
   ]
 }

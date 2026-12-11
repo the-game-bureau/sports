@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in steve.json and are never touched.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "teams": {
     "tulane": {
       "record": "6-6",
@@ -95,6 +95,15 @@
           "url": "https://floridagators.com/news/2026/12/10/football-a-committee-of-the-uf-board-of-trustees-approves-financing-plan-for-1-45-billion-renovation-of-ben-hill-griffin-stadium"
         },
         {
+          "id": "9d35faf15c7b",
+          "teamId": "florida",
+          "headline": "Jayden Woods is coming back to Florida",
+          "summary": "Florida's best pass rusher said Thursday that he will play for the Gators again next season instead of going to another school. He led the team with 10 sacks this year, the first Florida player to get to ten in a season since 2018.",
+          "date": "2026-12-10",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/star-pass-rusher-jayden-woods-192734884.html"
+        },
+        {
           "id": "ec6cde195302",
           "teamId": "florida",
           "headline": "Two Gators make the all-league first team",
@@ -102,15 +111,6 @@
           "date": "2026-12-09",
           "source": "Florida Gators",
           "url": "https://floridagators.com/news/2026/12/9/football-jadan-baugh-and-jayden-woods-named-to-ap-all-sec-first-team"
-        },
-        {
-          "id": "5eed84b8cdb9",
-          "teamId": "florida",
-          "headline": "Florida lets its safeties coach go",
-          "summary": "Florida parted ways with safeties coach Chris Collins on Wednesday. It is coach Jon Sumrall's first staff change since the season ended, and someone already on the staff will coach the safeties in the bowl game.",
-          "date": "2026-12-09",
-          "source": "Hail Florida Hail",
-          "url": "https://hailfloridahail.com/jon-sumrall-makes-first-big-staff-shake-up-parts-ways-with-safeties-coach-chris-collins-01m9cjz3vrqp"
         }
       ]
     },

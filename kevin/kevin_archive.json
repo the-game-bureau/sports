@@ -2,10 +2,28 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "The Game Bureau",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "5eed84b8cdb9",
+      "teamId": "florida",
+      "headline": "Florida lets its safeties coach go",
+      "summary": "Florida parted ways with safeties coach Chris Collins on Wednesday. It is coach Jon Sumrall's first staff change since the season ended, and someone already on the staff will coach the safeties in the bowl game.",
+      "date": "2026-12-09",
+      "source": "Hail Florida Hail",
+      "url": "https://hailfloridahail.com/jon-sumrall-makes-first-big-staff-shake-up-parts-ways-with-safeties-coach-chris-collins-01m9cjz3vrqp"
+    },
+    {
+      "id": "c32ccc5c4b1f",
+      "teamId": "lsu",
+      "headline": "Eight LSU players make the All-SEC teams",
+      "summary": "The league's coaches picked eight Tigers on Tuesday. Lineman Princewill Umanmielen and defensive back Ty Benefield were both named to the first team.",
+      "date": "2026-12-08",
+      "source": "LSU Athletics",
+      "url": "https://lsusports.net/news/2026/12/08/eight-tigers-named-to-all-sec-football-teams"
+    },
     {
       "id": "24ab3ee409bb",
       "teamId": "lsu",
@@ -4487,24 +4505,6 @@
       "date": "2026-08-24",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/daniel-carlson-zamir-white-saints-roster-moves-training-camp-august-24-2026"
-    },
-    {
-      "id": "120f6213a13a",
-      "teamId": "saints",
-      "headline": "Saints trade for running back Zamir White",
-      "summary": "The Saints got running back Zamir White from San Francisco and sent linebacker Deion Jones the other way. They needed help in the backfield with Alvin Kamara and Devin Neal both hurt.",
-      "date": "2026-08-24",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/daniel-carlson-zamir-white-saints-roster-moves-training-camp-august-24-2026"
-    },
-    {
-      "id": "5080a5bc4775",
-      "teamId": "lsu",
-      "headline": "Browns cut tight end who plans to join LSU",
-      "summary": "Cleveland waived Dae'Quan Wright, who has agreed to play for LSU this season if he clears waivers. He played for coach Lane Kiffin at Ole Miss and won another year of college eligibility in court.",
-      "date": "2026-08-23",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/49705433/agents-daequan-wright-waived-browns-set-join-lsu"
     }
   ]
 }

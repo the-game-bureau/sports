@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in kat.json and are never touched.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "teams": {
     "saints": {
       "record": "3-9",
@@ -95,6 +95,15 @@
           "url": "https://floridagators.com/news/2026/12/10/football-a-committee-of-the-uf-board-of-trustees-approves-financing-plan-for-1-45-billion-renovation-of-ben-hill-griffin-stadium"
         },
         {
+          "id": "9d35faf15c7b",
+          "teamId": "florida",
+          "headline": "Jayden Woods is coming back to Florida",
+          "summary": "Florida's best pass rusher said Thursday that he will play for the Gators again next season instead of going to another school. He led the team with 10 sacks this year, the first Florida player to get to ten in a season since 2018.",
+          "date": "2026-12-10",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/star-pass-rusher-jayden-woods-192734884.html"
+        },
+        {
           "id": "ec6cde195302",
           "teamId": "florida",
           "headline": "Two Gators make the all-league first team",
@@ -102,15 +111,6 @@
           "date": "2026-12-09",
           "source": "Florida Gators",
           "url": "https://floridagators.com/news/2026/12/9/football-jadan-baugh-and-jayden-woods-named-to-ap-all-sec-first-team"
-        },
-        {
-          "id": "5eed84b8cdb9",
-          "teamId": "florida",
-          "headline": "Florida lets its safeties coach go",
-          "summary": "Florida parted ways with safeties coach Chris Collins on Wednesday. It is coach Jon Sumrall's first staff change since the season ended, and someone already on the staff will coach the safeties in the bowl game.",
-          "date": "2026-12-09",
-          "source": "Hail Florida Hail",
-          "url": "https://hailfloridahail.com/jon-sumrall-makes-first-big-staff-shake-up-parts-ways-with-safeties-coach-chris-collins-01m9cjz3vrqp"
         }
       ]
     },
@@ -151,6 +151,15 @@
           "url": "https://lsusports.net/news/2026/12/10/six-football-tigers-among-ap-all-sec-teams-geralds-top-freshman"
         },
         {
+          "id": "bd24dd4eff8e",
+          "teamId": "lsu",
+          "headline": "LSU's kicking game coach will not be back",
+          "summary": "Joe Houston, who coached LSU's kicking and punting teams, is leaving after one season on the job. LSU was one of the worst teams in the country at kicking and returning this year, and nobody has been named to replace him.",
+          "date": "2026-12-10",
+          "source": "Athlon Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/lsus-special-teams-struggles-gave-180003140.html"
+        },
+        {
           "id": "b4500d851a2a",
           "teamId": "lsu",
           "headline": "LSU starts getting ready for the Liberty Bowl",
@@ -158,15 +167,6 @@
           "date": "2026-12-09",
           "source": "Tiger Rag",
           "url": "https://www.tigerrag.com/lane-kiffin-to-be-ready-for-liberty-no-matter-how-many-coaches-players-may-exit-bowl-practices-tentatively-set/"
-        },
-        {
-          "id": "c32ccc5c4b1f",
-          "teamId": "lsu",
-          "headline": "Eight LSU players make the All-SEC teams",
-          "summary": "The league's coaches picked eight Tigers on Tuesday. Lineman Princewill Umanmielen and defensive back Ty Benefield were both named to the first team.",
-          "date": "2026-12-08",
-          "source": "LSU Athletics",
-          "url": "https://lsusports.net/news/2026/12/08/eight-tigers-named-to-all-sec-football-teams"
         }
       ]
     },

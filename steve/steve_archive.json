@@ -2,10 +2,19 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "5eed84b8cdb9",
+      "teamId": "florida",
+      "headline": "Florida lets its safeties coach go",
+      "summary": "Florida parted ways with safeties coach Chris Collins on Wednesday. It is coach Jon Sumrall's first staff change since the season ended, and someone already on the staff will coach the safeties in the bowl game.",
+      "date": "2026-12-09",
+      "source": "Hail Florida Hail",
+      "url": "https://hailfloridahail.com/jon-sumrall-makes-first-big-staff-shake-up-parts-ways-with-safeties-coach-chris-collins-01m9cjz3vrqp"
+    },
     {
       "id": "e583b6fc7b6e",
       "teamId": "yankees",
@@ -4496,15 +4505,6 @@
       "date": "2026-09-13",
       "source": "ESPN",
       "url": "https://www.espn.com/mlb/game/_/gameId/401816924/mets-yankees"
-    },
-    {
-      "id": "c0b4ad77634c",
-      "teamId": "tulane",
-      "headline": "Tulane wins its home opener 28-24",
-      "summary": "Jaylin Lucas ran for 214 yards, including an 80-yard touchdown. Kadin Semonza threw a 14-yard touchdown pass to Destyn Hill with 1:17 left to put Tulane ahead for good.",
-      "date": "2026-09-12",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/jaylin-lucas-runs-214-yards-025738761.html"
     }
   ]
 }
