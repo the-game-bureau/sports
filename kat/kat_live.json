@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in kat.json and are never touched.",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "teams": {
     "saints": {
       "record": "3-9",
@@ -30,6 +30,14 @@
       },
       "news": [
         {
+          "id": "8a68a0dab2e4",
+          "headline": "Mickey Loomis says Kellen Moore will get more time",
+          "summary": "The man who runs the Saints said Friday that he thinks Kellen Moore is going to be really good and that the team wants to give him time. Loomis said the owner, Gayle Benson, will decide after the season is over.",
+          "date": "2026-12-11",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/saints-gm-mickey-loomis-says-165000444.html"
+        },
+        {
           "id": "e388aca45274",
           "teamId": "saints",
           "headline": "Four Saints will not play Sunday at Carolina",
@@ -46,15 +54,6 @@
           "date": "2026-12-11",
           "source": "New Orleans Saints",
           "url": "https://www.neworleanssaints.com/news/cedric-tillman-cj-donaldson-tanner-brown-saints-roster-moves-transaction-alert-12-11-2026"
-        },
-        {
-          "id": "9f493e26989e",
-          "teamId": "saints",
-          "headline": "Cam Jordan wins the Saints' Man of the Year award",
-          "summary": "The Saints picked Cam Jordan on Thursday for the league's award that honors what a player does for people away from football. He has made more than 250 school visits and pays for college for Louisiana high school seniors, and the league names its national winner in February.",
-          "date": "2026-12-10",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/cameron-jordan-saints-winner-2026-walter-payton-nfl-man-of-the-year-award-nationwide"
         }
       ]
     },

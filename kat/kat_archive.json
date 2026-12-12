@@ -2,10 +2,19 @@
   "meta": {
     "title": "Older Stories",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "note": "Stories that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "9f493e26989e",
+      "teamId": "saints",
+      "headline": "Cam Jordan wins the Saints' Man of the Year award",
+      "summary": "The Saints picked Cam Jordan on Thursday for the league's award that honors what a player does for people away from football. He has made more than 250 school visits and pays for college for Louisiana high school seniors, and the league names its national winner in February.",
+      "date": "2026-12-10",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/cameron-jordan-saints-winner-2026-walter-payton-nfl-man-of-the-year-award-nationwide"
+    },
     {
       "id": "a5b1fd042501",
       "teamId": "saints",
@@ -4496,15 +4505,6 @@
       "date": "2026-08-18",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/morning-break-saints-look-ahead-to-rams-matchup-following-cowboys-joint-practice-new-orleans-news-headlines-8-19-2026"
-    },
-    {
-      "id": "69678f73ab72",
-      "teamId": "lsu",
-      "headline": "Trey'Dez Green named to Walter Camp watch list",
-      "summary": "The junior tight end is the only tight end on the 50-player list for national player of the year. He already holds LSU's career record for receiving touchdowns by a tight end.",
-      "date": "2026-08-18",
-      "source": "And The Valley Shook",
-      "url": "https://www.andthevalleyshook.com/lsu-tigers-football/51718/treydez-green-named-to-walter-camp-award-watch-list"
     }
   ]
 }

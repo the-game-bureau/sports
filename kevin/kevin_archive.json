@@ -2,10 +2,19 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "The Game Bureau",
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "9f493e26989e",
+      "teamId": "saints",
+      "headline": "Cam Jordan wins the Saints' Man of the Year award",
+      "summary": "The Saints picked Cam Jordan on Thursday for the league's award that honors what a player does for people away from football. He has made more than 250 school visits and pays for college for Louisiana high school seniors, and the league names its national winner in February.",
+      "date": "2026-12-10",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/cameron-jordan-saints-winner-2026-walter-payton-nfl-man-of-the-year-award-nationwide"
+    },
     {
       "id": "a5b1fd042501",
       "teamId": "saints",
@@ -4496,15 +4505,6 @@
       "date": "2026-08-24",
       "source": "Underdog Dynasty",
       "url": "https://www.underdogdynasty.com/american-conference/45080/report-tulane-names-zeon-chriss-gremillion-starting-quarterback-2026"
-    },
-    {
-      "id": "57eb154ff883",
-      "teamId": "florida",
-      "headline": "Aaron Philo will start at quarterback for Florida",
-      "summary": "Coach Jon Sumrall named Philo his starting quarterback on Monday. Philo transferred in from Georgia Tech and beat out Tramell Jones Jr. for the job.",
-      "date": "2026-08-24",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/49712471/transfer-aaron-philo-start-quarterback-florida"
     }
   ]
 }

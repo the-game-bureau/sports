@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in steve.json and are never touched.",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "teams": {
     "tulane": {
       "record": "6-6",
@@ -198,6 +198,14 @@
       },
       "news": [
         {
+          "id": "8a68a0dab2e4",
+          "headline": "Mickey Loomis says Kellen Moore will get more time",
+          "summary": "The man who runs the Saints said Friday that he thinks Kellen Moore is going to be really good and that the team wants to give him time. Loomis said the owner, Gayle Benson, will decide after the season is over.",
+          "date": "2026-12-11",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/saints-gm-mickey-loomis-says-165000444.html"
+        },
+        {
           "id": "e388aca45274",
           "teamId": "saints",
           "headline": "Four Saints will not play Sunday at Carolina",
@@ -214,15 +222,6 @@
           "date": "2026-12-11",
           "source": "New Orleans Saints",
           "url": "https://www.neworleanssaints.com/news/cedric-tillman-cj-donaldson-tanner-brown-saints-roster-moves-transaction-alert-12-11-2026"
-        },
-        {
-          "id": "9f493e26989e",
-          "teamId": "saints",
-          "headline": "Cam Jordan wins the Saints' Man of the Year award",
-          "summary": "The Saints picked Cam Jordan on Thursday for the league's award that honors what a player does for people away from football. He has made more than 250 school visits and pays for college for Louisiana high school seniors, and the league names its national winner in February.",
-          "date": "2026-12-10",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/cameron-jordan-saints-winner-2026-walter-payton-nfl-man-of-the-year-award-nationwide"
         }
       ]
     },
@@ -285,7 +284,7 @@
         "time": "12:35 PM",
         "venue": "Yankee Stadium",
         "city": "Bronx, NY",
-        "note": "Baseball is finished until the spring. The Yankees open the new season at home against Toronto on Thursday, March 25, at twenty-five to one in the afternoon. No channel has been announced yet. Just before the shutdown the Yankees signed Luis Arraez to play second base. One more thing: the owners and the players did not agree on a new deal, so the owners locked the players out just after midnight Wednesday morning. Until the two sides settle it, no team can sign or trade anybody."
+        "note": "Baseball is finished until the spring. The Yankees open the new season at home against Toronto on Thursday, March 25, at twenty-five to one in the afternoon. No channel has been announced yet. Just before the shutdown the Yankees signed Luis Arraez to play second base. One more thing: the owners and the players did not agree on a new deal, so the owners locked the players out just after midnight Wednesday morning. Until the two sides settle it, no team can sign or trade anybody. The two sides met in New York on Thursday for the first time since the lockout started. They did not agree, and they will talk again on December 17."
       },
       "lastGame": {
         "result": "L",
@@ -295,6 +294,14 @@
         "date": "2026-10-07"
       },
       "news": [
+        {
+          "id": "3f22d5708c7b",
+          "headline": "Baseball owners and players meet for the first time",
+          "summary": "The two sides sat down in New York on Thursday, eight days after the owners locked the players out. They still do not agree on putting a limit on what teams can spend, and they will talk again on December 17.",
+          "date": "2026-12-10",
+          "source": "Yardbarker",
+          "url": "https://www.yardbarker.com/mlb/articles/mlb_and_players_union_meet_for_first_time_since_lockout/s1_13549_44696581"
+        },
         {
           "id": "c3e5bbf2619b",
           "teamId": "yankees",
@@ -312,15 +319,6 @@
           "date": "2026-12-04",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/mlb/articles/former-houston-astros-manager-joe-152839475.html"
-        },
-        {
-          "id": "4dd02727d3f4",
-          "teamId": "yankees",
-          "headline": "Baseball shuts down as the owners lock out the players",
-          "summary": "The owners and the players could not agree on a new deal, so the owners shut the sport down just after midnight Wednesday. No team can sign or trade a player, and teams and players are not allowed to talk to each other, until the two sides make a deal.",
-          "date": "2026-12-02",
-          "source": "MLB.com",
-          "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"
         }
       ]
     },
