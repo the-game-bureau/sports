@@ -7,6 +7,42 @@
   },
   "items": [
     {
+      "id": "ee641e8d3c19",
+      "teamId": "yankees",
+      "headline": "The Yankees hire Joe Espada for the front office",
+      "summary": "Espada managed the Houston Astros the last three seasons and coached third base for the Yankees from 2015 to 2017. He is coming back to help run the way the team teaches its young players.",
+      "date": "2026-12-04",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/mlb/articles/former-houston-astros-manager-joe-152839475.html"
+    },
+    {
+      "id": "9731b0385c7d",
+      "teamId": "saints",
+      "headline": "Saints add a kicker and put Donaldson on injured list",
+      "summary": "New Orleans put running back CJ Donaldson on injured reserve on Friday, so he will be out a while. The team also moved receiver Cedric Tillman up to the main roster and added kicker Tanner Brown to the practice squad.",
+      "date": "2026-12-11",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/cedric-tillman-cj-donaldson-tanner-brown-saints-roster-moves-transaction-alert-12-11-2026"
+    },
+    {
+      "id": "9d35faf15c7b",
+      "teamId": "florida",
+      "headline": "Jayden Woods is coming back to Florida",
+      "summary": "Florida's best pass rusher said Thursday that he will play for the Gators again next season instead of going to another school. He led the team with 10 sacks this year, the first Florida player to get to ten in a season since 2018.",
+      "date": "2026-12-10",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/star-pass-rusher-jayden-woods-192734884.html"
+    },
+    {
+      "id": "8883acfd004e",
+      "teamId": "tulane",
+      "headline": "Tulane signs 21 new players",
+      "summary": "Wednesday was the first day high school players can sign with a college, and 21 of them signed with Tulane. Five are offensive linemen and four are running backs.",
+      "date": "2026-12-02",
+      "source": "Tulane Athletics",
+      "url": "https://tulanegreenwave.com/news/2026/12/2/football-live-december-signee-list"
+    },
+    {
       "id": "9f493e26989e",
       "teamId": "saints",
       "headline": "Cam Jordan wins the Saints' Man of the Year award",
@@ -4469,42 +4505,6 @@
       "date": "2026-09-14",
       "source": "Florida Gators",
       "url": "https://floridagators.com/news/2026/9/14/football-brown-iii-named-sec-co-special-teams-player-of-the-week"
-    },
-    {
-      "id": "9f09f5e8ebfe",
-      "teamId": "florida",
-      "headline": "Eric Singleton may play Saturday at his old school",
-      "summary": "Singleton hurt his ankle in the first game and is now out of his walking boot, but he did very little at practice Monday. Coach Jon Sumrall says he is questionable for Saturday at Auburn, the team Singleton played for last year.",
-      "date": "2026-09-14",
-      "source": "Saturday Down South",
-      "url": "https://www.saturdaydownsouth.com/news/college-football/jon-sumrall-shares-update-on-florida-wr-eric-singleton-jr-ahead-of-auburn-game/"
-    },
-    {
-      "id": "65f53c25e3c5",
-      "teamId": "yankees",
-      "headline": "Aaron Judge hits his first home run since May",
-      "summary": "Judge hit a three-run homer in the eighth inning at Minnesota on Monday, his 18th of the season. His last one was on May 24, before the cracked rib that kept him out for three months.",
-      "date": "2026-09-14",
-      "source": "ESPN",
-      "url": "https://www.espn.com/mlb/boxscore/_/gameId/401816938"
-    },
-    {
-      "id": "69e3d7b331fc",
-      "teamId": "texas",
-      "headline": "Texas is the new No. 1 team in the country",
-      "summary": "The Longhorns took over the top spot in the Associated Press poll Sunday after beating Ohio State, with 56 of the first-place votes. It is the first time Texas has been No. 1 during a season since October 2024.",
-      "date": "2026-09-13",
-      "source": "Associated Press",
-      "url": "https://chicago.suntimes.com/college-sports/2026/09/13/ap-top-25-texas-michigan-ohio-state-oregon"
-    },
-    {
-      "id": "bee5ac3c034e",
-      "teamId": "saints",
-      "headline": "Saints touchdown taken away by replay review",
-      "summary": "Chase Young knocked the ball loose from Jared Goff in the second quarter and Jonas Sanker picked it up and ran it in. Officials looked at the replay and ruled it an incomplete pass instead, so the touchdown did not count.",
-      "date": "2026-09-13",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/49934999/saints-irked-overturned-defensive-td-ot-loss-lions"
     }
   ]
 }

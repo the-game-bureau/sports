@@ -18,7 +18,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play at Carolina this coming Sunday, December 13, at noon our time, on Channel 4. Spencer Rattler should start again at quarterback. Four Saints will not play: quarterback Tyler Shough, who hurt his shoulder at Cincinnati, running back CJ Donaldson, receiver Barion Brown and cornerback Martin Emerson. New Orleans has won three games and lost nine and has lost four in a row. Carolina has won six and lost six."
+        "note": "The Saints play at Carolina this coming Sunday, December 13, at noon our time, on Channel 4. Spencer Rattler should start again at quarterback. Four Saints will not play: quarterback Tyler Shough, who hurt his shoulder at Cincinnati, running back CJ Donaldson, receiver Barion Brown and cornerback Martin Emerson. New Orleans has won three games and lost nine and has lost four in a row. Carolina has won six and lost six. Cornerback Jayden Price and receiver Jalen Cropper were moved up from the practice squad for this game."
       },
       "lastGame": {
         "result": "L",
@@ -29,6 +29,15 @@
         "utc": "2026-12-06T18:00Z"
       },
       "news": [
+        {
+          "id": "1c994bc0ad67",
+          "teamId": "saints",
+          "headline": "Saints move two players up for Sunday",
+          "summary": "The Saints moved cornerback Jayden Price and receiver Jalen Cropper up from the practice squad for Sunday's game at Carolina. Both are allowed to play in this one game and then go back to the practice squad.",
+          "date": "2026-12-12",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/saints-roster-moves-week-14-elevations-game-status-panthers-2026"
+        },
         {
           "id": "8a68a0dab2e4",
           "headline": "Mickey Loomis says Kellen Moore will get more time",
@@ -45,15 +54,6 @@
           "date": "2026-12-11",
           "source": "New Orleans Saints",
           "url": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-friday"
-        },
-        {
-          "id": "9731b0385c7d",
-          "teamId": "saints",
-          "headline": "Saints add a kicker and put Donaldson on injured list",
-          "summary": "New Orleans put running back CJ Donaldson on injured reserve on Friday, so he will be out a while. The team also moved receiver Cedric Tillman up to the main roster and added kicker Tanner Brown to the practice squad.",
-          "date": "2026-12-11",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/cedric-tillman-cj-donaldson-tanner-brown-saints-roster-moves-transaction-alert-12-11-2026"
         }
       ]
     },
@@ -85,6 +85,15 @@
       },
       "news": [
         {
+          "id": "e87c93b6b9c9",
+          "teamId": "florida",
+          "headline": "Receiver TJ Abrams is leaving Florida",
+          "summary": "TJ Abrams played in every game this season and caught 12 passes for 193 yards and a touchdown. He is the ninth Florida player to say he is moving to another school.",
+          "date": "2026-12-12",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/florida-wr-tj-abrams-plans-193033624.html"
+        },
+        {
           "id": "18c3f6e9d4ed",
           "teamId": "florida",
           "headline": "Sumrall says the bowl game was an easy yes",
@@ -101,15 +110,6 @@
           "date": "2026-12-10",
           "source": "Florida Gators",
           "url": "https://floridagators.com/news/2026/12/10/football-a-committee-of-the-uf-board-of-trustees-approves-financing-plan-for-1-45-billion-renovation-of-ben-hill-griffin-stadium"
-        },
-        {
-          "id": "9d35faf15c7b",
-          "teamId": "florida",
-          "headline": "Jayden Woods is coming back to Florida",
-          "summary": "Florida's best pass rusher said Thursday that he will play for the Gators again next season instead of going to another school. He led the team with 10 sacks this year, the first Florida player to get to ten in a season since 2018.",
-          "date": "2026-12-10",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/star-pass-rusher-jayden-woods-192734884.html"
         }
       ]
     },
@@ -129,7 +129,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "LSU has its bowl game. The Tigers play Iowa State in the Liberty Bowl in Memphis, Tennessee, on Saturday, January 2, at half past six in the evening on Channel 26. LSU won seven games and lost five, and Iowa State won six and lost six. It is Lane Kiffin's first bowl game as LSU's coach and the first time LSU has played in this bowl since 1985."
+        "note": "LSU has its bowl game. The Tigers play Iowa State in the Liberty Bowl in Memphis, Tennessee, on Saturday, January 2, at half past six in the evening on Channel 26. LSU won seven games and lost five, and Iowa State won six and lost six. It is Lane Kiffin's first bowl game as LSU's coach and the first time LSU has played in this bowl since 1985. Charlie Weis Jr., who ran LSU's offense this season, is leaving to take the same job at Alabama."
       },
       "lastGame": {
         "result": "W",
@@ -140,6 +140,15 @@
         "utc": "2026-11-28T17:45Z"
       },
       "news": [
+        {
+          "id": "741cb9bc29ab",
+          "teamId": "lsu",
+          "headline": "Alabama hires LSU's offensive coach away",
+          "summary": "Charlie Weis Jr., who ran LSU's offense this season, is leaving to take the same job at Alabama after one year in Baton Rouge. Lane Kiffin now has to find someone new to run the offense.",
+          "date": "2026-12-11",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/charlie-weis-jr-leaves-lsu-111918727.html"
+        },
         {
           "id": "30361f048d8b",
           "teamId": "lsu",
@@ -157,15 +166,6 @@
           "date": "2026-12-10",
           "source": "Athlon Sports",
           "url": "https://sports.yahoo.com/college-football/articles/lsus-special-teams-struggles-gave-180003140.html"
-        },
-        {
-          "id": "b4500d851a2a",
-          "teamId": "lsu",
-          "headline": "LSU starts getting ready for the Liberty Bowl",
-          "summary": "The Tigers plan five practices the week of December 14 and three more starting December 21, then fly to Memphis around December 29. Coach Lane Kiffin is also hiring: special teams coach Joe Houston is gone, and Kiffin spent this week interviewing people for his open jobs.",
-          "date": "2026-12-09",
-          "source": "Tiger Rag",
-          "url": "https://www.tigerrag.com/lane-kiffin-to-be-ready-for-liberty-no-matter-how-many-coaches-players-may-exit-bowl-practices-tentatively-set/"
         }
       ]
     },
@@ -185,7 +185,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Tulane has its bowl game. The Green Wave plays Wyoming in the New Mexico Bowl on Christmas Eve, Thursday, December 24, at half past one in the afternoon on ESPN. The game is in Albuquerque, New Mexico. Tulane won six games and lost six this season, and Wyoming won seven and lost five. This is the first time Tulane has played in this bowl. Will Hall is coming back as the coach next season."
+        "note": "Tulane has its bowl game. The Green Wave plays Wyoming in the New Mexico Bowl on Christmas Eve, Thursday, December 24, at half past one in the afternoon on ESPN. The game is in Albuquerque, New Mexico. Tulane won six games and lost six this season, and Wyoming won seven and lost five. This is the first time Tulane has played in this bowl. Will Hall is coming back as the coach next season. Eleven Wyoming players have said they are transferring and will not play in this game."
       },
       "lastGame": {
         "result": "L",
@@ -196,6 +196,15 @@
         "utc": "2026-11-28T20:30Z"
       },
       "news": [
+        {
+          "id": "43a517ff744c",
+          "teamId": "tulane",
+          "headline": "Eleven Wyoming players will miss the bowl game",
+          "summary": "Eleven Wyoming players have said they are transferring to other schools, and Wyoming says none of them will play against Tulane on Christmas Eve. One of them is Wyoming's starting right tackle.",
+          "date": "2026-12-12",
+          "source": "Wyoming News Now",
+          "url": "https://www.wyomingnewsnow.tv/sports/wyoming-football-2026-transfer-portal-tracker/article_879ec212-7d23-4f73-813c-cc2d2b33efeb.html"
+        },
         {
           "id": "694680dec36f",
           "teamId": "tulane",
@@ -213,15 +222,6 @@
           "date": "2026-12-03",
           "source": "RotoWire",
           "url": "https://www.rotowire.com/cfootball/headlines/kadin-semonza-news-leaving-green-wave-242629"
-        },
-        {
-          "id": "8883acfd004e",
-          "teamId": "tulane",
-          "headline": "Tulane signs 21 new players",
-          "summary": "Wednesday was the first day high school players can sign with a college, and 21 of them signed with Tulane. Five are offensive linemen and four are running backs.",
-          "date": "2026-12-02",
-          "source": "Tulane Athletics",
-          "url": "https://tulanegreenwave.com/news/2026/12/2/football-live-december-signee-list"
         }
       ]
     },

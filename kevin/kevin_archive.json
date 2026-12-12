@@ -7,6 +7,42 @@
   },
   "items": [
     {
+      "id": "8883acfd004e",
+      "teamId": "tulane",
+      "headline": "Tulane signs 21 new players",
+      "summary": "Wednesday was the first day high school players can sign with a college, and 21 of them signed with Tulane. Five are offensive linemen and four are running backs.",
+      "date": "2026-12-02",
+      "source": "Tulane Athletics",
+      "url": "https://tulanegreenwave.com/news/2026/12/2/football-live-december-signee-list"
+    },
+    {
+      "id": "b4500d851a2a",
+      "teamId": "lsu",
+      "headline": "LSU starts getting ready for the Liberty Bowl",
+      "summary": "The Tigers plan five practices the week of December 14 and three more starting December 21, then fly to Memphis around December 29. Coach Lane Kiffin is also hiring: special teams coach Joe Houston is gone, and Kiffin spent this week interviewing people for his open jobs.",
+      "date": "2026-12-09",
+      "source": "Tiger Rag",
+      "url": "https://www.tigerrag.com/lane-kiffin-to-be-ready-for-liberty-no-matter-how-many-coaches-players-may-exit-bowl-practices-tentatively-set/"
+    },
+    {
+      "id": "9d35faf15c7b",
+      "teamId": "florida",
+      "headline": "Jayden Woods is coming back to Florida",
+      "summary": "Florida's best pass rusher said Thursday that he will play for the Gators again next season instead of going to another school. He led the team with 10 sacks this year, the first Florida player to get to ten in a season since 2018.",
+      "date": "2026-12-10",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/star-pass-rusher-jayden-woods-192734884.html"
+    },
+    {
+      "id": "9731b0385c7d",
+      "teamId": "saints",
+      "headline": "Saints add a kicker and put Donaldson on injured list",
+      "summary": "New Orleans put running back CJ Donaldson on injured reserve on Friday, so he will be out a while. The team also moved receiver Cedric Tillman up to the main roster and added kicker Tanner Brown to the practice squad.",
+      "date": "2026-12-11",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/cedric-tillman-cj-donaldson-tanner-brown-saints-roster-moves-transaction-alert-12-11-2026"
+    },
+    {
       "id": "9f493e26989e",
       "teamId": "saints",
       "headline": "Cam Jordan wins the Saints' Man of the Year award",
@@ -4469,42 +4505,6 @@
       "date": "2026-08-26",
       "source": "The Reveille",
       "url": "https://lsureveille.com/285622/tigertv/tiger-tv-trending-story-1/lsu-football-awards-braelin-moore-the-prestigious-no-18-jersey/"
-    },
-    {
-      "id": "ab5904c57122",
-      "teamId": "saints",
-      "headline": "Chris Olave hurt at practice, coach says it is minor",
-      "summary": "The receiver landed on his back late in Tuesday's practice and had the wind knocked out of him. Coach Kellen Moore said the injury looks minor.",
-      "date": "2026-08-25",
-      "source": "WWL Radio",
-      "url": "https://www.audacy.com/wwl/local-sports/saints/saints-place-2-on-ir"
-    },
-    {
-      "id": "9483cba6bfca",
-      "teamId": "saints",
-      "headline": "Cornerback Rejzohn Wright out for the season",
-      "summary": "Wright hurt his hip and needs surgery. The Saints put him on the injured list, so he will miss the whole season.",
-      "date": "2026-08-25",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-lose-cornerback-and-special-teamer-rejzohn-wright-to-season-ending-hip-injury"
-    },
-    {
-      "id": "80c8bedc821e",
-      "teamId": "saints",
-      "headline": "Two Saints out for the season with knee injuries",
-      "summary": "Running back Ty Chandler and tight end Moliki Matavao were both put on injured reserve Tuesday. Both got hurt in Saturday's game against the Rams, and neither will play again this year.",
-      "date": "2026-08-25",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/two-placed-on-injured-reserve-as-new-orleans-saints-continue-to-work-around-injuries"
-    },
-    {
-      "id": "931a769988df",
-      "teamId": "tulane",
-      "headline": "Zeon Chriss-Gremillion will start at quarterback",
-      "summary": "Coach Will Hall picked Chriss-Gremillion to start Tulane's opener at Duke on September 5. He has started 13 college games, first at Louisiana and then at Houston.",
-      "date": "2026-08-24",
-      "source": "Underdog Dynasty",
-      "url": "https://www.underdogdynasty.com/american-conference/45080/report-tulane-names-zeon-chriss-gremillion-starting-quarterback-2026"
     }
   ]
 }
