@@ -2,36 +2,18 @@
   "meta": {
     "title": "Older Stories",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-12",
+    "updated": "2026-12-13",
     "note": "Stories that have rolled off the front of the report. Newest first."
   },
   "items": [
     {
-      "id": "8883acfd004e",
-      "teamId": "tulane",
-      "headline": "Tulane signs 21 new players",
-      "summary": "Wednesday was the first day high school players can sign with a college, and 21 of them signed with Tulane. Five are offensive linemen and four are running backs.",
-      "date": "2026-12-02",
-      "source": "Tulane Athletics",
-      "url": "https://tulanegreenwave.com/news/2026/12/2/football-live-december-signee-list"
-    },
-    {
-      "id": "b4500d851a2a",
-      "teamId": "lsu",
-      "headline": "LSU starts getting ready for the Liberty Bowl",
-      "summary": "The Tigers plan five practices the week of December 14 and three more starting December 21, then fly to Memphis around December 29. Coach Lane Kiffin is also hiring: special teams coach Joe Houston is gone, and Kiffin spent this week interviewing people for his open jobs.",
-      "date": "2026-12-09",
-      "source": "Tiger Rag",
-      "url": "https://www.tigerrag.com/lane-kiffin-to-be-ready-for-liberty-no-matter-how-many-coaches-players-may-exit-bowl-practices-tentatively-set/"
-    },
-    {
-      "id": "9d35faf15c7b",
-      "teamId": "florida",
-      "headline": "Jayden Woods is coming back to Florida",
-      "summary": "Florida's best pass rusher said Thursday that he will play for the Gators again next season instead of going to another school. He led the team with 10 sacks this year, the first Florida player to get to ten in a season since 2018.",
-      "date": "2026-12-10",
+      "id": "8a68a0dab2e4",
+      "headline": "Mickey Loomis says Kellen Moore will get more time",
+      "summary": "The man who runs the Saints said Friday that he thinks Kellen Moore is going to be really good and that the team wants to give him time. Loomis said the owner, Gayle Benson, will decide after the season is over.",
+      "date": "2026-12-11",
       "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/college-football/articles/star-pass-rusher-jayden-woods-192734884.html"
+      "url": "https://sports.yahoo.com/nfl/articles/saints-gm-mickey-loomis-says-165000444.html",
+      "teamId": "saints"
     },
     {
       "id": "9731b0385c7d",
@@ -41,6 +23,24 @@
       "date": "2026-12-11",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/cedric-tillman-cj-donaldson-tanner-brown-saints-roster-moves-transaction-alert-12-11-2026"
+    },
+    {
+      "id": "7c1644b570ff",
+      "teamId": "florida",
+      "headline": "Florida clears the way to rebuild its stadium",
+      "summary": "A group of Florida's trustees approved the money plan on Thursday for a rebuild of the Swamp that will cost about 1.45 billion dollars, and the full board votes Friday. Work is set to start in February, and the Gators will keep playing their home games in Gainesville while it goes on.",
+      "date": "2026-12-10",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/10/football-a-committee-of-the-uf-board-of-trustees-approves-financing-plan-for-1-45-billion-renovation-of-ben-hill-griffin-stadium"
+    },
+    {
+      "id": "9d35faf15c7b",
+      "teamId": "florida",
+      "headline": "Jayden Woods is coming back to Florida",
+      "summary": "Florida's best pass rusher said Thursday that he will play for the Gators again next season instead of going to another school. He led the team with 10 sacks this year, the first Florida player to get to ten in a season since 2018.",
+      "date": "2026-12-10",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/star-pass-rusher-jayden-woods-192734884.html"
     },
     {
       "id": "9f493e26989e",
@@ -70,6 +70,15 @@
       "url": "https://sports.yahoo.com/nfl/breaking-news/article/saints-coach-kellen-moore-backs-jalen-kitna-workout-years-after-arrest-and-dismissal-from-florida-phenomenal-kid-013150229.html"
     },
     {
+      "id": "b4500d851a2a",
+      "teamId": "lsu",
+      "headline": "LSU starts getting ready for the Liberty Bowl",
+      "summary": "The Tigers plan five practices the week of December 14 and three more starting December 21, then fly to Memphis around December 29. Coach Lane Kiffin is also hiring: special teams coach Joe Houston is gone, and Kiffin spent this week interviewing people for his open jobs.",
+      "date": "2026-12-09",
+      "source": "Tiger Rag",
+      "url": "https://www.tigerrag.com/lane-kiffin-to-be-ready-for-liberty-no-matter-how-many-coaches-players-may-exit-bowl-practices-tentatively-set/"
+    },
+    {
       "id": "ec6cde195302",
       "teamId": "florida",
       "headline": "Two Gators make the all-league first team",
@@ -86,33 +95,6 @@
       "date": "2026-12-09",
       "source": "Hail Florida Hail",
       "url": "https://hailfloridahail.com/jon-sumrall-makes-first-big-staff-shake-up-parts-ways-with-safeties-coach-chris-collins-01m9cjz3vrqp"
-    },
-    {
-      "id": "c32ccc5c4b1f",
-      "teamId": "lsu",
-      "headline": "Eight LSU players make the All-SEC teams",
-      "summary": "The league's coaches picked eight Tigers on Tuesday. Lineman Princewill Umanmielen and defensive back Ty Benefield were both named to the first team.",
-      "date": "2026-12-08",
-      "source": "LSU Athletics",
-      "url": "https://lsusports.net/news/2026/12/08/eight-tigers-named-to-all-sec-football-teams"
-    },
-    {
-      "id": "24ab3ee409bb",
-      "teamId": "lsu",
-      "headline": "Whit Weeks is leaving LSU for the NFL draft",
-      "summary": "LSU's linebacker said Sunday that he is done with college and will put his name in next year's National Football League draft. He broke a bone in his lower leg early this season and played only four games, and he leaves with 228 tackles in four years at LSU.",
-      "date": "2026-12-06",
-      "source": "WBRZ Baton Rouge",
-      "url": "https://www.wbrz.com/news/lsu-linebacker-whit-weeks-announces-plans-to-declare-for-the-nfl-draft/"
-    },
-    {
-      "id": "f2fb48190543",
-      "teamId": "florida",
-      "headline": "Aaron Philo is coming back to Florida next year",
-      "summary": "Florida's quarterback said Monday night that he will play for the Gators again in 2027. Receiver Bailey Stockton said a few minutes later that he is coming back too.",
-      "date": "2026-12-08",
-      "source": "WCJB",
-      "url": "https://www.wcjb.com/2026/12/08/aaron-philo-bailey-stockton-announce-return-florida-football-2027/"
     },
     {
       "id": "e504500ad0e1",
@@ -142,6 +124,24 @@
       "url": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-wednesday"
     },
     {
+      "id": "c32ccc5c4b1f",
+      "teamId": "lsu",
+      "headline": "Eight LSU players make the All-SEC teams",
+      "summary": "The league's coaches picked eight Tigers on Tuesday. Lineman Princewill Umanmielen and defensive back Ty Benefield were both named to the first team.",
+      "date": "2026-12-08",
+      "source": "LSU Athletics",
+      "url": "https://lsusports.net/news/2026/12/08/eight-tigers-named-to-all-sec-football-teams"
+    },
+    {
+      "id": "f2fb48190543",
+      "teamId": "florida",
+      "headline": "Aaron Philo is coming back to Florida next year",
+      "summary": "Florida's quarterback said Monday night that he will play for the Gators again in 2027. Receiver Bailey Stockton said a few minutes later that he is coming back too.",
+      "date": "2026-12-08",
+      "source": "WCJB",
+      "url": "https://www.wcjb.com/2026/12/08/aaron-philo-bailey-stockton-announce-return-florida-football-2027/"
+    },
+    {
       "id": "7f510ccd831f",
       "teamId": "saints",
       "headline": "Jahri Evans is close to the Hall of Fame",
@@ -158,24 +158,6 @@
       "date": "2026-12-08",
       "source": "Sports Illustrated",
       "url": "https://www.si.com/college/florida/football/jadan-baugh-two-other-florida-gators-named-to-all-sec-teams"
-    },
-    {
-      "id": "6d72c0e55e8e",
-      "teamId": "florida",
-      "headline": "Florida plays Nebraska in the ReliaQuest Bowl",
-      "summary": "The Gators will play Nebraska in Tampa, Florida, on December 31 at eleven o'clock in the morning. Nebraska has won both of the two games these two schools have ever played.",
-      "date": "2026-12-06",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/college-football/articles/florida-football-face-nebraska-reliaquest-193621687.html"
-    },
-    {
-      "id": "140653abd0a7",
-      "teamId": "lsu",
-      "headline": "LSU plays Iowa State in the Liberty Bowl",
-      "summary": "The Tigers will play Iowa State in Memphis, Tennessee, on Saturday, January 2, in the evening. It is LSU's first trip to this bowl game since 1985.",
-      "date": "2026-12-06",
-      "source": "WDSU",
-      "url": "https://www.wdsu.com/article/lackluster-season-will-end-with-lsu-facing-iowa-state-in-the-liberty-bowl-in-memphis/74624210"
     },
     {
       "id": "f4bfb8db08cf",
@@ -196,24 +178,6 @@
       "url": "https://www.neworleanssaints.com/news/saints-run-game-against-packers-powered-by-healthy-offensive-line"
     },
     {
-      "id": "c27a42d0bbf9",
-      "teamId": "lsu",
-      "headline": "LSU signs an offensive lineman on the last day",
-      "summary": "Terrance Smith, a tackle from Pennsylvania who stands six feet seven, signed with LSU on Friday, the last day high school players could sign early. Tennessee made a late run at him, and he said LSU was home.",
-      "date": "2026-12-04",
-      "source": "Saturday Down South",
-      "url": "https://www.saturdaydownsouth.com/news/college-football/lsu-holds-off-tennessee-to-sign-elite-ot-on-final-day-of-early-signing-period/"
-    },
-    {
-      "id": "c3461df22962",
-      "teamId": "florida",
-      "headline": "Florida tackle Caden Jones is leaving",
-      "summary": "Jones started Florida's last four games at right tackle. His agent said Friday that the big lineman will look for another school in January.",
-      "date": "2026-12-04",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/college-football/articles/florida-gators-6-foot-8-220750599.html"
-    },
-    {
       "id": "9982677158af",
       "teamId": "saints",
       "headline": "The Saints sign a defensive back and let a tackle go",
@@ -221,6 +185,33 @@
       "date": "2026-12-07",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/morning-break-etienne-jr-shines-saints-look-ahead-to-week-14-new-orleans-news-headlines-12-8-2026"
+    },
+    {
+      "id": "24ab3ee409bb",
+      "teamId": "lsu",
+      "headline": "Whit Weeks is leaving LSU for the NFL draft",
+      "summary": "LSU's linebacker said Sunday that he is done with college and will put his name in next year's National Football League draft. He broke a bone in his lower leg early this season and played only four games, and he leaves with 228 tackles in four years at LSU.",
+      "date": "2026-12-06",
+      "source": "WBRZ Baton Rouge",
+      "url": "https://www.wbrz.com/news/lsu-linebacker-whit-weeks-announces-plans-to-declare-for-the-nfl-draft/"
+    },
+    {
+      "id": "6d72c0e55e8e",
+      "teamId": "florida",
+      "headline": "Florida plays Nebraska in the ReliaQuest Bowl",
+      "summary": "The Gators will play Nebraska in Tampa, Florida, on December 31 at eleven o'clock in the morning. Nebraska has won both of the two games these two schools have ever played.",
+      "date": "2026-12-06",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/florida-football-face-nebraska-reliaquest-193621687.html"
+    },
+    {
+      "id": "140653abd0a7",
+      "teamId": "lsu",
+      "headline": "LSU plays Iowa State in the Liberty Bowl",
+      "summary": "The Tigers will play Iowa State in Memphis, Tennessee, on Saturday, January 2, in the evening. It is LSU's first trip to this bowl game since 1985.",
+      "date": "2026-12-06",
+      "source": "WDSU",
+      "url": "https://www.wdsu.com/article/lackluster-season-will-end-with-lsu-facing-iowa-state-in-the-liberty-bowl-in-memphis/74624210"
     },
     {
       "id": "bcfac07fc0d0",
@@ -241,24 +232,6 @@
       "url": "https://www.espn.com/nfl/recap?gameId=401873099"
     },
     {
-      "id": "4aca296b09c1",
-      "teamId": "florida",
-      "headline": "Aaron Philo is cleared and will start the bowl game",
-      "summary": "Florida's quarterback left the Florida State win with a head injury. Coach Jon Sumrall said Thursday that Philo has been cleared to practice and that he expects him to start the bowl game.",
-      "date": "2026-12-03",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/college-football/articles/florida-gators-receive-important-injury-160032902.html"
-    },
-    {
-      "id": "fb552a60819c",
-      "teamId": "lsu",
-      "headline": "LSU is staying in the SEC",
-      "summary": "The Southeastern Conference and LSU announced Thursday that LSU stays in the league as a member in good standing. The other schools had been set to vote Monday on whether to throw LSU out.",
-      "date": "2026-12-03",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/college-football/breaking-news/article/lsu-to-remain-in-sec-as-a-member-in-good-standing-after-meeting-with-conference-210753094.html"
-    },
-    {
       "id": "319a885a3ab5",
       "teamId": "saints",
       "headline": "Tyler Shough is fined $50,000 for taking a knee",
@@ -275,6 +248,24 @@
       "date": "2026-12-05",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/saints-roster-moves-week-13-elevations-game-status-packers-2026"
+    },
+    {
+      "id": "c27a42d0bbf9",
+      "teamId": "lsu",
+      "headline": "LSU signs an offensive lineman on the last day",
+      "summary": "Terrance Smith, a tackle from Pennsylvania who stands six feet seven, signed with LSU on Friday, the last day high school players could sign early. Tennessee made a late run at him, and he said LSU was home.",
+      "date": "2026-12-04",
+      "source": "Saturday Down South",
+      "url": "https://www.saturdaydownsouth.com/news/college-football/lsu-holds-off-tennessee-to-sign-elite-ot-on-final-day-of-early-signing-period/"
+    },
+    {
+      "id": "c3461df22962",
+      "teamId": "florida",
+      "headline": "Florida tackle Caden Jones is leaving",
+      "summary": "Jones started Florida's last four games at right tackle. His agent said Friday that the big lineman will look for another school in January.",
+      "date": "2026-12-04",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/florida-gators-6-foot-8-220750599.html"
     },
     {
       "id": "e498dc274a9a",
@@ -295,6 +286,42 @@
       "url": "https://www.neworleanssaints.com/news/cam-jordan-nflpa-community-mvp-week-13-2026-nfl-season"
     },
     {
+      "id": "4aca296b09c1",
+      "teamId": "florida",
+      "headline": "Aaron Philo is cleared and will start the bowl game",
+      "summary": "Florida's quarterback left the Florida State win with a head injury. Coach Jon Sumrall said Thursday that Philo has been cleared to practice and that he expects him to start the bowl game.",
+      "date": "2026-12-03",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/florida-gators-receive-important-injury-160032902.html"
+    },
+    {
+      "id": "fb552a60819c",
+      "teamId": "lsu",
+      "headline": "LSU is staying in the SEC",
+      "summary": "The Southeastern Conference and LSU announced Thursday that LSU stays in the league as a member in good standing. The other schools had been set to vote Monday on whether to throw LSU out.",
+      "date": "2026-12-03",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/breaking-news/article/lsu-to-remain-in-sec-as-a-member-in-good-standing-after-meeting-with-conference-210753094.html"
+    },
+    {
+      "id": "9962c7c3b998",
+      "teamId": "saints",
+      "headline": "Gayle Benson keeps Kellen Moore and Mickey Loomis for now",
+      "summary": "The Saints owner said Thursday that coach Kellen Moore and general manager Mickey Loomis both stay through the end of this season. She said she will decide about next year once the season is over.",
+      "date": "2026-12-03",
+      "source": "NFL.com",
+      "url": "https://www.nfl.com/news/saints-owner-gayle-benson-kellen-moore-mickey-loomis-safe-2026-season"
+    },
+    {
+      "id": "8883acfd004e",
+      "teamId": "tulane",
+      "headline": "Tulane signs 21 new players",
+      "summary": "Wednesday was the first day high school players can sign with a college, and 21 of them signed with Tulane. Five are offensive linemen and four are running backs.",
+      "date": "2026-12-02",
+      "source": "Tulane Athletics",
+      "url": "https://tulanegreenwave.com/news/2026/12/2/football-live-december-signee-list"
+    },
+    {
       "id": "e8d58fc519be",
       "teamId": "florida",
       "headline": "Florida signs 27 new players",
@@ -313,24 +340,6 @@
       "url": "https://www.fox8live.com/2026/12/02/lsus-board-supervisors-empowers-rousse-defend-university-sec-fight/"
     },
     {
-      "id": "a271091e0746",
-      "teamId": "tulane",
-      "headline": "Tulane is keeping Will Hall as its coach",
-      "summary": "Hall will be back for a second season after finishing his first one with six wins and six losses. The school has not announced it, but two reports say the decision is made.",
-      "date": "2026-11-30",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/college-football/articles/tulane-reportedly-retains-coach-hall-211755683.html"
-    },
-    {
-      "id": "9962c7c3b998",
-      "teamId": "saints",
-      "headline": "Gayle Benson keeps Kellen Moore and Mickey Loomis for now",
-      "summary": "The Saints owner said Thursday that coach Kellen Moore and general manager Mickey Loomis both stay through the end of this season. She said she will decide about next year once the season is over.",
-      "date": "2026-12-03",
-      "source": "NFL.com",
-      "url": "https://www.nfl.com/news/saints-owner-gayle-benson-kellen-moore-mickey-loomis-safe-2026-season"
-    },
-    {
       "id": "669e3b19d521",
       "teamId": "saints",
       "headline": "A newspaper ad asks the Saints to fire Mickey Loomis",
@@ -338,15 +347,6 @@
       "date": "2026-12-02",
       "source": "Yahoo Sports",
       "url": "https://sports.yahoo.com/nfl/articles/ad-times-picayune-calls-saints-195503075.html"
-    },
-    {
-      "id": "5f23e1df7d51",
-      "teamId": "florida",
-      "headline": "Four Florida players say they are leaving",
-      "summary": "Three first-year players, Davian Groce, Javarii Luckas and JaReylan McCoy, and defensive back Dijon Johnson all said Tuesday that they will look for another school in January. Florida has to replace them while it gets ready for its bowl game.",
-      "date": "2026-12-01",
-      "source": "Saturday Down South",
-      "url": "https://www.saturdaydownsouth.com/news/college-football/trio-of-florida-freshmen-announce-plans-to-enter-transfer-portal/"
     },
     {
       "id": "e363e3ad4755",
@@ -367,24 +367,6 @@
       "url": "https://lsusports.net/news/2026/12/02/lsu-football-signing-class-of-2027"
     },
     {
-      "teamId": "tulane",
-      "id": "2ed47e0b91e6",
-      "headline": "Will Hall says Tulane has to win its bowl game",
-      "summary": "The Tulane coach said after the South Florida loss that he is looking forward to the bowl practices and that the Green Wave has to win the game. He said it has been a while since Tulane won one.",
-      "date": "2026-11-29",
-      "source": "Tulane Green Wave On SI",
-      "url": "https://www.si.com/college/tulane/news/tulane-s-hall-speaks-to-loss-to-usf-bowl-possibilities-01m8jm6mrx9v"
-    },
-    {
-      "id": "07a87fb2e8db",
-      "teamId": "saints",
-      "headline": "Spencer Rattler will start if Shough cannot play",
-      "summary": "Coach Kellen Moore said Monday that Rattler takes over Sunday against Green Bay if Tyler Shough's sore shoulder keeps him out. Rattler has been the backup all season and started eight games for the Saints last year.",
-      "date": "2026-11-30",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/fantasy/football/news/saints-spencer-rattler-will-start-if-shough-cant-play/"
-    },
-    {
       "id": "1e9e33ab46f3",
       "teamId": "lsu",
       "headline": "The SEC puts off its vote on LSU until Monday",
@@ -394,13 +376,13 @@
       "url": "https://www.saturdaydownsouth.com/news/college-football/sec-presidents-reschedule-lsu-vote-to-next-week-per-release/"
     },
     {
-      "id": "c2a75d1c1765",
+      "id": "5f23e1df7d51",
       "teamId": "florida",
-      "headline": "Two Gators win conference awards for the Florida State game",
-      "summary": "J'Vari Flowers caught two Florida State passes on defense, the first two of his career, and was named the Southeastern Conference co-defensive player of the week. Jayden Woods had three sacks in the same game and was named co-defensive lineman of the week.",
-      "date": "2026-11-30",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/college-football/articles/gators-flowers-woods-rewarded-performances-175910499.html"
+      "headline": "Four Florida players say they are leaving",
+      "summary": "Three first-year players, Davian Groce, Javarii Luckas and JaReylan McCoy, and defensive back Dijon Johnson all said Tuesday that they will look for another school in January. Florida has to replace them while it gets ready for its bowl game.",
+      "date": "2026-12-01",
+      "source": "Saturday Down South",
+      "url": "https://www.saturdaydownsouth.com/news/college-football/trio-of-florida-freshmen-announce-plans-to-enter-transfer-portal/"
     },
     {
       "id": "9585feb55a68",
@@ -410,24 +392,6 @@
       "date": "2026-12-01",
       "source": "ESPN",
       "url": "https://www.espn.com/mens-college-basketball/story/_/id/50660421/louisiana-gov-jeff-landry-sees-resolution-sec-vs-lsu"
-    },
-    {
-      "id": "8f0b7177c9d6",
-      "teamId": "saints",
-      "headline": "Cameron Jordan is the Saints' pick for a sportsmanship award",
-      "summary": "Every team names one player for the Art Rooney Sportsmanship Award, and the Saints named Cameron Jordan. Players around the league vote on the winner, and nobody is allowed to vote for his own teammate.",
-      "date": "2026-11-30",
-      "source": "NewOrleansSaints.com",
-      "url": "https://www.neworleanssaints.com/news/cameron-jordan-saints-nominee-2026-art-rooney-sportsmanship-award"
-    },
-    {
-      "id": "96cec3db6177",
-      "teamId": "tulane",
-      "headline": "South Florida beats Tulane 34-24",
-      "summary": "Tulane led 24-17 early in the third quarter on Saturday in Tampa, then did not score again. South Florida went ahead on a field goal and finished it off when Zavier Hamilton caught a Tulane pass and ran it back 62 yards for a touchdown.",
-      "date": "2026-11-28",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401862839"
     },
     {
       "id": "d154621994a1",
@@ -466,6 +430,42 @@
       "url": "https://sports.yahoo.com/college-sports/articles/lsu-president-says-hell-donde-190450504.html"
     },
     {
+      "id": "a271091e0746",
+      "teamId": "tulane",
+      "headline": "Tulane is keeping Will Hall as its coach",
+      "summary": "Hall will be back for a second season after finishing his first one with six wins and six losses. The school has not announced it, but two reports say the decision is made.",
+      "date": "2026-11-30",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/tulane-reportedly-retains-coach-hall-211755683.html"
+    },
+    {
+      "id": "07a87fb2e8db",
+      "teamId": "saints",
+      "headline": "Spencer Rattler will start if Shough cannot play",
+      "summary": "Coach Kellen Moore said Monday that Rattler takes over Sunday against Green Bay if Tyler Shough's sore shoulder keeps him out. Rattler has been the backup all season and started eight games for the Saints last year.",
+      "date": "2026-11-30",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/fantasy/football/news/saints-spencer-rattler-will-start-if-shough-cant-play/"
+    },
+    {
+      "id": "c2a75d1c1765",
+      "teamId": "florida",
+      "headline": "Two Gators win conference awards for the Florida State game",
+      "summary": "J'Vari Flowers caught two Florida State passes on defense, the first two of his career, and was named the Southeastern Conference co-defensive player of the week. Jayden Woods had three sacks in the same game and was named co-defensive lineman of the week.",
+      "date": "2026-11-30",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/gators-flowers-woods-rewarded-performances-175910499.html"
+    },
+    {
+      "id": "8f0b7177c9d6",
+      "teamId": "saints",
+      "headline": "Cameron Jordan is the Saints' pick for a sportsmanship award",
+      "summary": "Every team names one player for the Art Rooney Sportsmanship Award, and the Saints named Cameron Jordan. Players around the league vote on the winner, and nobody is allowed to vote for his own teammate.",
+      "date": "2026-11-30",
+      "source": "NewOrleansSaints.com",
+      "url": "https://www.neworleanssaints.com/news/cameron-jordan-saints-nominee-2026-art-rooney-sportsmanship-award"
+    },
+    {
       "id": "eab7ea29f6b2",
       "teamId": "lsu",
       "headline": "LSU hires a lawyer ahead of Thursday's vote",
@@ -475,15 +475,6 @@
       "url": "https://www.cbssports.com/college-football/news/lsu-seeks-damages-sec-if-expelled/"
     },
     {
-      "id": "c7a7c748183d",
-      "teamId": "lsu",
-      "headline": "LSU beats Arkansas 25-10 and keeps the Golden Boot",
-      "summary": "LSU won Saturday in Fayetteville to finish the regular season with seven wins and five losses. The Golden Boot, the trophy the two schools play for every year, stays in Baton Rouge.",
-      "date": "2026-11-28",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/recap?gameId=401856758"
-    },
-    {
       "id": "ee7e0ec85d1d",
       "teamId": "saints",
       "headline": "Still no word on Tyler Shough's shoulder",
@@ -491,6 +482,15 @@
       "date": "2026-11-30",
       "source": "WDSU",
       "url": "https://www.wdsu.com/article/new-orleans-saints-tyler-shough-injury-update/74568257"
+    },
+    {
+      "teamId": "tulane",
+      "id": "2ed47e0b91e6",
+      "headline": "Will Hall says Tulane has to win its bowl game",
+      "summary": "The Tulane coach said after the South Florida loss that he is looking forward to the bowl practices and that the Green Wave has to win the game. He said it has been a while since Tulane won one.",
+      "date": "2026-11-29",
+      "source": "Tulane Green Wave On SI",
+      "url": "https://www.si.com/college/tulane/news/tulane-s-hall-speaks-to-loss-to-usf-bowl-possibilities-01m8jm6mrx9v"
     },
     {
       "id": "39de6811ded3",
@@ -536,6 +536,24 @@
       "date": "2026-11-29",
       "source": "Local 12",
       "url": "https://local12.com/sports/bengals/defense-stops-saints-four-times-on-4th-down-leads-bengals-to-19-9-win"
+    },
+    {
+      "id": "96cec3db6177",
+      "teamId": "tulane",
+      "headline": "South Florida beats Tulane 34-24",
+      "summary": "Tulane led 24-17 early in the third quarter on Saturday in Tampa, then did not score again. South Florida went ahead on a field goal and finished it off when Zavier Hamilton caught a Tulane pass and ran it back 62 yards for a touchdown.",
+      "date": "2026-11-28",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401862839"
+    },
+    {
+      "id": "c7a7c748183d",
+      "teamId": "lsu",
+      "headline": "LSU beats Arkansas 25-10 and keeps the Golden Boot",
+      "summary": "LSU won Saturday in Fayetteville to finish the regular season with seven wins and five losses. The Golden Boot, the trophy the two schools play for every year, stays in Baton Rouge.",
+      "date": "2026-11-28",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/recap?gameId=401856758"
     },
     {
       "teamId": "florida",
@@ -4487,24 +4505,6 @@
       "date": "2026-08-20",
       "source": "Florida Gators",
       "url": "https://floridagators.com/news/2026/8/20/mccray-named-to-2026-college-football-comeback-player-of-the-year-watch-list"
-    },
-    {
-      "id": "b1412180fe87",
-      "teamId": "lsu",
-      "headline": "LSU lands eight players on All-SEC team",
-      "summary": "The Tigers' preseason Coaches All-SEC team includes five first-team picks, tying for the most in the league. It's a strong show of respect for Lane Kiffin's first LSU roster.",
-      "date": "2026-08-20",
-      "source": "Sports Illustrated",
-      "url": "https://www.si.com/college/lsu/football/lsu-tigers-put-eight-players-on-preseason-coaches-all-sec-team"
-    },
-    {
-      "id": "7df4ff2c5f54",
-      "teamId": "saints",
-      "headline": "Three Saints leave joint practice early",
-      "summary": "Guard Cesar Ruiz hurt an ankle and did not finish Thursday's practice with the Rams. Lineman John Ridgeway and cornerback Dalys Beanum also left early, and coach Kellen Moore said the team will keep an eye on all three.",
-      "date": "2026-08-20",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/kellen-moore-shares-injury-updates-232755638.html"
     }
   ]
 }

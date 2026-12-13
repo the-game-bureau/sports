@@ -2,18 +2,18 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-12",
+    "updated": "2026-12-13",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
     {
-      "id": "ee641e8d3c19",
-      "teamId": "yankees",
-      "headline": "The Yankees hire Joe Espada for the front office",
-      "summary": "Espada managed the Houston Astros the last three seasons and coached third base for the Yankees from 2015 to 2017. He is coming back to help run the way the team teaches its young players.",
-      "date": "2026-12-04",
+      "id": "8a68a0dab2e4",
+      "headline": "Mickey Loomis says Kellen Moore will get more time",
+      "summary": "The man who runs the Saints said Friday that he thinks Kellen Moore is going to be really good and that the team wants to give him time. Loomis said the owner, Gayle Benson, will decide after the season is over.",
+      "date": "2026-12-11",
       "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/mlb/articles/former-houston-astros-manager-joe-152839475.html"
+      "url": "https://sports.yahoo.com/nfl/articles/saints-gm-mickey-loomis-says-165000444.html",
+      "teamId": "saints"
     },
     {
       "id": "9731b0385c7d",
@@ -25,6 +25,15 @@
       "url": "https://www.neworleanssaints.com/news/cedric-tillman-cj-donaldson-tanner-brown-saints-roster-moves-transaction-alert-12-11-2026"
     },
     {
+      "id": "7c1644b570ff",
+      "teamId": "florida",
+      "headline": "Florida clears the way to rebuild its stadium",
+      "summary": "A group of Florida's trustees approved the money plan on Thursday for a rebuild of the Swamp that will cost about 1.45 billion dollars, and the full board votes Friday. Work is set to start in February, and the Gators will keep playing their home games in Gainesville while it goes on.",
+      "date": "2026-12-10",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/10/football-a-committee-of-the-uf-board-of-trustees-approves-financing-plan-for-1-45-billion-renovation-of-ben-hill-griffin-stadium"
+    },
+    {
       "id": "9d35faf15c7b",
       "teamId": "florida",
       "headline": "Jayden Woods is coming back to Florida",
@@ -34,15 +43,6 @@
       "url": "https://sports.yahoo.com/college-football/articles/star-pass-rusher-jayden-woods-192734884.html"
     },
     {
-      "id": "8883acfd004e",
-      "teamId": "tulane",
-      "headline": "Tulane signs 21 new players",
-      "summary": "Wednesday was the first day high school players can sign with a college, and 21 of them signed with Tulane. Five are offensive linemen and four are running backs.",
-      "date": "2026-12-02",
-      "source": "Tulane Athletics",
-      "url": "https://tulanegreenwave.com/news/2026/12/2/football-live-december-signee-list"
-    },
-    {
       "id": "9f493e26989e",
       "teamId": "saints",
       "headline": "Cam Jordan wins the Saints' Man of the Year award",
@@ -50,15 +50,6 @@
       "date": "2026-12-10",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/cameron-jordan-saints-winner-2026-walter-payton-nfl-man-of-the-year-award-nationwide"
-    },
-    {
-      "id": "4dd02727d3f4",
-      "teamId": "yankees",
-      "headline": "Baseball shuts down as the owners lock out the players",
-      "summary": "The owners and the players could not agree on a new deal, so the owners shut the sport down just after midnight Wednesday. No team can sign or trade a player, and teams and players are not allowed to talk to each other, until the two sides make a deal.",
-      "date": "2026-12-02",
-      "source": "MLB.com",
-      "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"
     },
     {
       "id": "a5b1fd042501",
@@ -79,6 +70,24 @@
       "url": "https://sports.yahoo.com/nfl/breaking-news/article/saints-coach-kellen-moore-backs-jalen-kitna-workout-years-after-arrest-and-dismissal-from-florida-phenomenal-kid-013150229.html"
     },
     {
+      "id": "747fa90b2d7b",
+      "teamId": "texas",
+      "headline": "Rasheem Biles wins the Lott Trophy",
+      "summary": "The Texas linebacker won the Lott Trophy on Wednesday. It goes to a defensive player for how he plays and also for his school work and the way he helps people, and no Texas player had ever won it before.",
+      "date": "2026-12-09",
+      "source": "Texas Athletics",
+      "url": "https://texaslonghorns.com/news/2026/12/9/no-5-footballs-biles-wins-2026-lott-impact-trophy"
+    },
+    {
+      "id": "e6bac5afc55c",
+      "teamId": "texas",
+      "headline": "Colin Simmons is named the best defender in the SEC",
+      "summary": "The conference named the Texas pass rusher its Defensive Player of the Year on Wednesday. He is the first Texas player ever to win it, and he had 10.5 sacks this season even though he missed four games hurt.",
+      "date": "2026-12-09",
+      "source": "Texas Athletics",
+      "url": "https://texaslonghorns.com/news/2026/12/9/no-5-footballs-simmons-named-sec-defensive-player-of-the-year"
+    },
+    {
       "id": "ec6cde195302",
       "teamId": "florida",
       "headline": "Two Gators make the all-league first team",
@@ -95,42 +104,6 @@
       "date": "2026-12-09",
       "source": "Hail Florida Hail",
       "url": "https://hailfloridahail.com/jon-sumrall-makes-first-big-staff-shake-up-parts-ways-with-safeties-coach-chris-collins-01m9cjz3vrqp"
-    },
-    {
-      "id": "e583b6fc7b6e",
-      "teamId": "yankees",
-      "headline": "The Yankees sign Luis Arraez to play second base",
-      "summary": "Arraez agreed to a three-year deal worth 45 million dollars, and the Yankees made it official Tuesday, just before baseball shut down. He hit .310 last season and takes over at second base for Jazz Chisholm, who left for Toronto.",
-      "date": "2026-12-01",
-      "source": "ESPN",
-      "url": "https://www.espn.com/mlb/story/_/id/50637818/sources-free-agent-luis-arraez-yankees-reach-deal"
-    },
-    {
-      "id": "a8980e51f0f6",
-      "teamId": "texas",
-      "headline": "Arch Manning wears a sling but is expected to play",
-      "summary": "Arch Manning was seen with his right arm in a sling after Saturday's game. Texas reporters say it is a small collarbone problem, the sling is only a precaution, and he is still expected to start against Boise State on December 19.",
-      "date": "2026-12-08",
-      "source": "Sports Illustrated",
-      "url": "https://www.si.com/college/texas/football/arch-manning-spotted-in-arm-sling-ahead-of-texas-college-football-playoff-opener"
-    },
-    {
-      "id": "c10b69fded7d",
-      "teamId": "texas",
-      "headline": "Seven Texas players make the All-SEC teams",
-      "summary": "The league's coaches picked seven Longhorns on Tuesday. Linebacker Rasheem Biles, defensive back Jelani McDonald and Colin Simmons were all named to the first team.",
-      "date": "2026-12-08",
-      "source": "Texas Athletics",
-      "url": "https://texaslonghorns.com/news/2026/12/8/no-5-football-lands-seven-on-coaches-all-sec-team"
-    },
-    {
-      "id": "f2fb48190543",
-      "teamId": "florida",
-      "headline": "Aaron Philo is coming back to Florida next year",
-      "summary": "Florida's quarterback said Monday night that he will play for the Gators again in 2027. Receiver Bailey Stockton said a few minutes later that he is coming back too.",
-      "date": "2026-12-08",
-      "source": "WCJB",
-      "url": "https://www.wcjb.com/2026/12/08/aaron-philo-bailey-stockton-announce-return-florida-football-2027/"
     },
     {
       "id": "e504500ad0e1",
@@ -160,6 +133,33 @@
       "url": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-wednesday"
     },
     {
+      "id": "a8980e51f0f6",
+      "teamId": "texas",
+      "headline": "Arch Manning wears a sling but is expected to play",
+      "summary": "Arch Manning was seen with his right arm in a sling after Saturday's game. Texas reporters say it is a small collarbone problem, the sling is only a precaution, and he is still expected to start against Boise State on December 19.",
+      "date": "2026-12-08",
+      "source": "Sports Illustrated",
+      "url": "https://www.si.com/college/texas/football/arch-manning-spotted-in-arm-sling-ahead-of-texas-college-football-playoff-opener"
+    },
+    {
+      "id": "c10b69fded7d",
+      "teamId": "texas",
+      "headline": "Seven Texas players make the All-SEC teams",
+      "summary": "The league's coaches picked seven Longhorns on Tuesday. Linebacker Rasheem Biles, defensive back Jelani McDonald and Colin Simmons were all named to the first team.",
+      "date": "2026-12-08",
+      "source": "Texas Athletics",
+      "url": "https://texaslonghorns.com/news/2026/12/8/no-5-football-lands-seven-on-coaches-all-sec-team"
+    },
+    {
+      "id": "f2fb48190543",
+      "teamId": "florida",
+      "headline": "Aaron Philo is coming back to Florida next year",
+      "summary": "Florida's quarterback said Monday night that he will play for the Gators again in 2027. Receiver Bailey Stockton said a few minutes later that he is coming back too.",
+      "date": "2026-12-08",
+      "source": "WCJB",
+      "url": "https://www.wcjb.com/2026/12/08/aaron-philo-bailey-stockton-announce-return-florida-football-2027/"
+    },
+    {
       "id": "7f510ccd831f",
       "teamId": "saints",
       "headline": "Jahri Evans is close to the Hall of Fame",
@@ -176,15 +176,6 @@
       "date": "2026-12-08",
       "source": "Sports Illustrated",
       "url": "https://www.si.com/college/florida/football/jadan-baugh-two-other-florida-gators-named-to-all-sec-teams"
-    },
-    {
-      "id": "6d72c0e55e8e",
-      "teamId": "florida",
-      "headline": "Florida plays Nebraska in the ReliaQuest Bowl",
-      "summary": "The Gators will play Nebraska in Tampa, Florida, on December 31 at eleven o'clock in the morning. Nebraska has won both of the two games these two schools have ever played.",
-      "date": "2026-12-06",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/college-football/articles/florida-football-face-nebraska-reliaquest-193621687.html"
     },
     {
       "id": "67a7202e038c",
@@ -223,13 +214,13 @@
       "url": "https://www.neworleanssaints.com/news/morning-break-etienne-jr-shines-saints-look-ahead-to-week-14-new-orleans-news-headlines-12-8-2026"
     },
     {
-      "id": "3d35e2c9212d",
-      "teamId": "texas",
-      "headline": "Georgia beats Texas 34-17 for the SEC title",
-      "summary": "Texas fell behind 24-3 in Atlanta, then got within seven points in the fourth quarter on Arch Manning's touchdown pass to Ryan Wingo before Georgia pulled away. Georgia has won the league three years in a row, and this was the last Southeastern Conference championship game that will ever be played.",
-      "date": "2026-12-05",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/50697469/georgia-holds-texas-wins-third-straight-sec-title"
+      "id": "6d72c0e55e8e",
+      "teamId": "florida",
+      "headline": "Florida plays Nebraska in the ReliaQuest Bowl",
+      "summary": "The Gators will play Nebraska in Tampa, Florida, on December 31 at eleven o'clock in the morning. Nebraska has won both of the two games these two schools have ever played.",
+      "date": "2026-12-06",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/florida-football-face-nebraska-reliaquest-193621687.html"
     },
     {
       "id": "73c415485205",
@@ -241,15 +232,6 @@
       "url": "https://www.espn.com/college-football/story/_/id/50703619/wake-forest-gets-no-4-seed-texas-college-football-playoff"
     },
     {
-      "id": "c3461df22962",
-      "teamId": "florida",
-      "headline": "Florida tackle Caden Jones is leaving",
-      "summary": "Jones started Florida's last four games at right tackle. His agent said Friday that the big lineman will look for another school in January.",
-      "date": "2026-12-04",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/college-football/articles/florida-gators-6-foot-8-220750599.html"
-    },
-    {
       "id": "bcfac07fc0d0",
       "teamId": "saints",
       "headline": "Saints fans put up billboards near the Superdome",
@@ -257,15 +239,6 @@
       "date": "2026-12-06",
       "source": "WDSU New Orleans",
       "url": "https://www.wdsu.com/article/newspaper-ad-now-billboards-around-superdome-saints-fans-express-frustration-with-team-leaders/74623595"
-    },
-    {
-      "id": "6af8bc34ab50",
-      "teamId": "texas",
-      "headline": "Sarkisian tells Texas to put the loss behind it",
-      "summary": "Coach Steve Sarkisian said he wanted his players done being angry about the Georgia game by Saturday night so they could get ready for the national playoff. Arch Manning threw for 194 yards with one touchdown and one interception and said the team had to be better.",
-      "date": "2026-12-05",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/50698546/steve-sarkisian-urges-texas-flush-sec-title-loss-georgia"
     },
     {
       "id": "cd1df5c139c4",
@@ -277,15 +250,6 @@
       "url": "https://www.espn.com/nfl/recap?gameId=401873099"
     },
     {
-      "id": "4aca296b09c1",
-      "teamId": "florida",
-      "headline": "Aaron Philo is cleared and will start the bowl game",
-      "summary": "Florida's quarterback left the Florida State win with a head injury. Coach Jon Sumrall said Thursday that Philo has been cleared to practice and that he expects him to start the bowl game.",
-      "date": "2026-12-03",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/college-football/articles/florida-gators-receive-important-injury-160032902.html"
-    },
-    {
       "id": "319a885a3ab5",
       "teamId": "saints",
       "headline": "Tyler Shough is fined $50,000 for taking a knee",
@@ -295,6 +259,24 @@
       "url": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game"
     },
     {
+      "id": "3d35e2c9212d",
+      "teamId": "texas",
+      "headline": "Georgia beats Texas 34-17 for the SEC title",
+      "summary": "Texas fell behind 24-3 in Atlanta, then got within seven points in the fourth quarter on Arch Manning's touchdown pass to Ryan Wingo before Georgia pulled away. Georgia has won the league three years in a row, and this was the last Southeastern Conference championship game that will ever be played.",
+      "date": "2026-12-05",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50697469/georgia-holds-texas-wins-third-straight-sec-title"
+    },
+    {
+      "id": "6af8bc34ab50",
+      "teamId": "texas",
+      "headline": "Sarkisian tells Texas to put the loss behind it",
+      "summary": "Coach Steve Sarkisian said he wanted his players done being angry about the Georgia game by Saturday night so they could get ready for the national playoff. Arch Manning threw for 194 yards with one touchdown and one interception and said the team had to be better.",
+      "date": "2026-12-05",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50698546/steve-sarkisian-urges-texas-flush-sec-title-loss-georgia"
+    },
+    {
       "id": "6a7b5d3a85f6",
       "teamId": "saints",
       "headline": "Saints call up two cornerbacks for Sunday",
@@ -302,6 +284,24 @@
       "date": "2026-12-05",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/saints-roster-moves-week-13-elevations-game-status-packers-2026"
+    },
+    {
+      "id": "ee641e8d3c19",
+      "teamId": "yankees",
+      "headline": "The Yankees hire Joe Espada for the front office",
+      "summary": "Espada managed the Houston Astros the last three seasons and coached third base for the Yankees from 2015 to 2017. He is coming back to help run the way the team teaches its young players.",
+      "date": "2026-12-04",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/mlb/articles/former-houston-astros-manager-joe-152839475.html"
+    },
+    {
+      "id": "c3461df22962",
+      "teamId": "florida",
+      "headline": "Florida tackle Caden Jones is leaving",
+      "summary": "Jones started Florida's last four games at right tackle. His agent said Friday that the big lineman will look for another school in January.",
+      "date": "2026-12-04",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/florida-gators-6-foot-8-220750599.html"
     },
     {
       "id": "41865f56afdb",
@@ -331,22 +331,13 @@
       "url": "https://www.neworleanssaints.com/news/cam-jordan-nflpa-community-mvp-week-13-2026-nfl-season"
     },
     {
-      "id": "e8d58fc519be",
+      "id": "4aca296b09c1",
       "teamId": "florida",
-      "headline": "Florida signs 27 new players",
-      "summary": "Coach Jon Sumrall's first full group of high school players signed on Wednesday. ESPN ranks it the fifth best group in the country, and one of the 27 is Easton Royal, a wide receiver from Brother Martin in New Orleans.",
-      "date": "2026-12-02",
-      "source": "WCJB",
-      "url": "https://www.wcjb.com/2026/12/02/sumrall-signs-27-student-athletes-gators-national-signing-day/"
-    },
-    {
-      "id": "a271091e0746",
-      "teamId": "tulane",
-      "headline": "Tulane is keeping Will Hall as its coach",
-      "summary": "Hall will be back for a second season after finishing his first one with six wins and six losses. The school has not announced it, but two reports say the decision is made.",
-      "date": "2026-11-30",
+      "headline": "Aaron Philo is cleared and will start the bowl game",
+      "summary": "Florida's quarterback left the Florida State win with a head injury. Coach Jon Sumrall said Thursday that Philo has been cleared to practice and that he expects him to start the bowl game.",
+      "date": "2026-12-03",
       "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/college-football/articles/tulane-reportedly-retains-coach-hall-211755683.html"
+      "url": "https://sports.yahoo.com/college-football/articles/florida-gators-receive-important-injury-160032902.html"
     },
     {
       "id": "f152743285d9",
@@ -358,15 +349,6 @@
       "url": "https://sports.yahoo.com/college-football/articles/colin-simmons-among-4-texas-014615261.html"
     },
     {
-      "id": "0f11c43bf3f7",
-      "teamId": "texas",
-      "headline": "Texas signs 23 new players",
-      "summary": "Twenty-three high school players signed with Texas on Wednesday, the first day they are allowed to. The recruiting service 247Sports ranks the group the seventh best in the country.",
-      "date": "2026-12-02",
-      "source": "Longhorns Wire",
-      "url": "https://sports.yahoo.com/college-football/articles/texas-football-2027-recruiting-hub-211917172.html"
-    },
-    {
       "id": "9962c7c3b998",
       "teamId": "saints",
       "headline": "Gayle Benson keeps Kellen Moore and Mickey Loomis for now",
@@ -376,6 +358,42 @@
       "url": "https://www.nfl.com/news/saints-owner-gayle-benson-kellen-moore-mickey-loomis-safe-2026-season"
     },
     {
+      "id": "8883acfd004e",
+      "teamId": "tulane",
+      "headline": "Tulane signs 21 new players",
+      "summary": "Wednesday was the first day high school players can sign with a college, and 21 of them signed with Tulane. Five are offensive linemen and four are running backs.",
+      "date": "2026-12-02",
+      "source": "Tulane Athletics",
+      "url": "https://tulanegreenwave.com/news/2026/12/2/football-live-december-signee-list"
+    },
+    {
+      "id": "4dd02727d3f4",
+      "teamId": "yankees",
+      "headline": "Baseball shuts down as the owners lock out the players",
+      "summary": "The owners and the players could not agree on a new deal, so the owners shut the sport down just after midnight Wednesday. No team can sign or trade a player, and teams and players are not allowed to talk to each other, until the two sides make a deal.",
+      "date": "2026-12-02",
+      "source": "MLB.com",
+      "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"
+    },
+    {
+      "id": "e8d58fc519be",
+      "teamId": "florida",
+      "headline": "Florida signs 27 new players",
+      "summary": "Coach Jon Sumrall's first full group of high school players signed on Wednesday. ESPN ranks it the fifth best group in the country, and one of the 27 is Easton Royal, a wide receiver from Brother Martin in New Orleans.",
+      "date": "2026-12-02",
+      "source": "WCJB",
+      "url": "https://www.wcjb.com/2026/12/02/sumrall-signs-27-student-athletes-gators-national-signing-day/"
+    },
+    {
+      "id": "0f11c43bf3f7",
+      "teamId": "texas",
+      "headline": "Texas signs 23 new players",
+      "summary": "Twenty-three high school players signed with Texas on Wednesday, the first day they are allowed to. The recruiting service 247Sports ranks the group the seventh best in the country.",
+      "date": "2026-12-02",
+      "source": "Longhorns Wire",
+      "url": "https://sports.yahoo.com/college-football/articles/texas-football-2027-recruiting-hub-211917172.html"
+    },
+    {
       "id": "669e3b19d521",
       "teamId": "saints",
       "headline": "A newspaper ad asks the Saints to fire Mickey Loomis",
@@ -383,6 +401,42 @@
       "date": "2026-12-02",
       "source": "Yahoo Sports",
       "url": "https://sports.yahoo.com/nfl/articles/ad-times-picayune-calls-saints-195503075.html"
+    },
+    {
+      "id": "e363e3ad4755",
+      "teamId": "saints",
+      "headline": "Tyler Shough is out but hopes to be back in a few weeks",
+      "summary": "Shough sprained a joint in his throwing shoulder in Sunday's loss at Cincinnati. Coach Kellen Moore said Wednesday that the Saints hope he can play again in a few weeks and are not shutting him down for the season.",
+      "date": "2026-12-02",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/saints-qb-tyler-shough-not-getting-added-to-ir-as-new-orleans-hopes-he-can-return-in-a-few-weeks-213952447.html"
+    },
+    {
+      "id": "063f8dcf3363",
+      "teamId": "texas",
+      "headline": "Will Muschamp is up for the top assistant coach award",
+      "summary": "Muschamp, who runs the Texas defense, is one of 15 men still in the running for the Broyles Award, which goes to the best assistant coach in the country. His defense has held the last two opponents to six points or fewer, something Texas had not done since 1983.",
+      "date": "2026-12-02",
+      "source": "Burnt Orange Nation",
+      "url": "https://sports.yahoo.com/college-football/articles/longhorns-daily-news-texas-dc-111100476.html"
+    },
+    {
+      "id": "1630e01ac57e",
+      "teamId": "iup",
+      "headline": "IUP plays Thursday for a spot in the final four",
+      "summary": "This is the first time an IUP volleyball team has reached the last eight in the country. The Crimson Hawks play Wayne State of Nebraska, which has won thirty-two games and lost three.",
+      "date": "2026-12-02",
+      "source": "IUP Athletics",
+      "url": "https://iupathletics.com/news/2026/12/2/womens-volleyball-iup-volleyball-set-for-historic-elite-eight-matchup-against-wayne-state.aspx"
+    },
+    {
+      "id": "e583b6fc7b6e",
+      "teamId": "yankees",
+      "headline": "The Yankees sign Luis Arraez to play second base",
+      "summary": "Arraez agreed to a three-year deal worth 45 million dollars, and the Yankees made it official Tuesday, just before baseball shut down. He hit .310 last season and takes over at second base for Jazz Chisholm, who left for Toronto.",
+      "date": "2026-12-01",
+      "source": "ESPN",
+      "url": "https://www.espn.com/mlb/story/_/id/50637818/sources-free-agent-luis-arraez-yankees-reach-deal"
     },
     {
       "id": "5f23e1df7d51",
@@ -403,15 +457,6 @@
       "url": "https://sports.yahoo.com/mlb/articles/york-yankees-announce-aaron-judge-054022569.html"
     },
     {
-      "id": "e363e3ad4755",
-      "teamId": "saints",
-      "headline": "Tyler Shough is out but hopes to be back in a few weeks",
-      "summary": "Shough sprained a joint in his throwing shoulder in Sunday's loss at Cincinnati. Coach Kellen Moore said Wednesday that the Saints hope he can play again in a few weeks and are not shutting him down for the season.",
-      "date": "2026-12-02",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nfl/breaking-news/article/saints-qb-tyler-shough-not-getting-added-to-ir-as-new-orleans-hopes-he-can-return-in-a-few-weeks-213952447.html"
-    },
-    {
       "id": "d501a958adaf",
       "teamId": "iup",
       "headline": "Three Crimson Hawks are named All-Americans",
@@ -419,114 +464,6 @@
       "date": "2026-12-01",
       "source": "IUP Athletics",
       "url": "https://iupathletics.com/news/2026/12/1/womens-volleyball-three-crimson-hawks-earn-avca-all-america-honorable-mention-honors.aspx"
-    },
-    {
-      "teamId": "tulane",
-      "id": "2ed47e0b91e6",
-      "headline": "Will Hall says Tulane has to win its bowl game",
-      "summary": "The Tulane coach said after the South Florida loss that he is looking forward to the bowl practices and that the Green Wave has to win the game. He said it has been a while since Tulane won one.",
-      "date": "2026-11-29",
-      "source": "Tulane Green Wave On SI",
-      "url": "https://www.si.com/college/tulane/news/tulane-s-hall-speaks-to-loss-to-usf-bowl-possibilities-01m8jm6mrx9v"
-    },
-    {
-      "id": "063f8dcf3363",
-      "teamId": "texas",
-      "headline": "Will Muschamp is up for the top assistant coach award",
-      "summary": "Muschamp, who runs the Texas defense, is one of 15 men still in the running for the Broyles Award, which goes to the best assistant coach in the country. His defense has held the last two opponents to six points or fewer, something Texas had not done since 1983.",
-      "date": "2026-12-02",
-      "source": "Burnt Orange Nation",
-      "url": "https://sports.yahoo.com/college-football/articles/longhorns-daily-news-texas-dc-111100476.html"
-    },
-    {
-      "id": "07a87fb2e8db",
-      "teamId": "saints",
-      "headline": "Spencer Rattler will start if Shough cannot play",
-      "summary": "Coach Kellen Moore said Monday that Rattler takes over Sunday against Green Bay if Tyler Shough's sore shoulder keeps him out. Rattler has been the backup all season and started eight games for the Saints last year.",
-      "date": "2026-11-30",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/fantasy/football/news/saints-spencer-rattler-will-start-if-shough-cant-play/"
-    },
-    {
-      "id": "1630e01ac57e",
-      "teamId": "iup",
-      "headline": "IUP plays Thursday for a spot in the final four",
-      "summary": "This is the first time an IUP volleyball team has reached the last eight in the country. The Crimson Hawks play Wayne State of Nebraska, which has won thirty-two games and lost three.",
-      "date": "2026-12-02",
-      "source": "IUP Athletics",
-      "url": "https://iupathletics.com/news/2026/12/2/womens-volleyball-iup-volleyball-set-for-historic-elite-eight-matchup-against-wayne-state.aspx"
-    },
-    {
-      "id": "c2a75d1c1765",
-      "teamId": "florida",
-      "headline": "Two Gators win conference awards for the Florida State game",
-      "summary": "J'Vari Flowers caught two Florida State passes on defense, the first two of his career, and was named the Southeastern Conference co-defensive player of the week. Jayden Woods had three sacks in the same game and was named co-defensive lineman of the week.",
-      "date": "2026-11-30",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/college-football/articles/gators-flowers-woods-rewarded-performances-175910499.html"
-    },
-    {
-      "id": "2021d0e2fd6c",
-      "teamId": "texas",
-      "headline": "Texas moves up to fifth and has won six in a row",
-      "summary": "The Longhorns climbed one spot in the coaches poll after beating Texas A&M. They play Georgia on Saturday in Atlanta, the top-ranked team in the country at eleven wins and one loss.",
-      "date": "2026-11-30",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/college-football/articles/longhorns-climb-poll-prep-no-233043320.html"
-    },
-    {
-      "id": "4c09b443c3ee",
-      "teamId": "iup",
-      "headline": "Peyton Belcher had 8 kills in the regional final",
-      "summary": "Peyton came off the bench Sunday against Gannon and hit 8 kills on 19 swings with one error. IUP was losing two sets to none when she went in, and won the match in five.",
-      "date": "2026-11-22",
-      "source": "Gannon Athletics",
-      "url": "https://gannonsports.com/news/2026/11/22/womens-volleyball-volleyball-falls-in-five-set-heartbreaker-to-iup-in-ncaa-atlantic-regional-championship.aspx"
-    },
-    {
-      "id": "b00ada9e6a6f",
-      "teamId": "iup",
-      "headline": "Peyton Belcher had 6 kills against Gannon",
-      "summary": "Peyton was back on the court Saturday night for the first time since October 23. She played three of the four sets and had 6 kills on 23 swings with 3 errors, plus a block at the net.",
-      "date": "2026-11-07",
-      "source": "IUP Athletics",
-      "url": "https://iupathletics.com/sports/womens-volleyball/stats/2026/gannon/boxscore/15045"
-    },
-    {
-      "id": "8f0b7177c9d6",
-      "teamId": "saints",
-      "headline": "Cameron Jordan is the Saints' pick for a sportsmanship award",
-      "summary": "Every team names one player for the Art Rooney Sportsmanship Award, and the Saints named Cameron Jordan. Players around the league vote on the winner, and nobody is allowed to vote for his own teammate.",
-      "date": "2026-11-30",
-      "source": "NewOrleansSaints.com",
-      "url": "https://www.neworleanssaints.com/news/cameron-jordan-saints-nominee-2026-art-rooney-sportsmanship-award"
-    },
-    {
-      "id": "696f968254ce",
-      "teamId": "yankees",
-      "headline": "The Yankees sign a young pitcher from Japan",
-      "summary": "Kosei Hiroike is twenty-two years old and throws as hard as ninety-seven miles an hour. He comes straight from college in Japan, and he is the first Japanese player the Yankees have signed who never played professionally at home.",
-      "date": "2026-11-30",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/mlb/articles/yankees-announce-signing-history-making-003116881.html"
-    },
-    {
-      "id": "96cec3db6177",
-      "teamId": "tulane",
-      "headline": "South Florida beats Tulane 34-24",
-      "summary": "Tulane led 24-17 early in the third quarter on Saturday in Tampa, then did not score again. South Florida went ahead on a field goal and finished it off when Zavier Hamilton caught a Tulane pass and ran it back 62 yards for a touchdown.",
-      "date": "2026-11-28",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401862839"
-    },
-    {
-      "id": "fe334f3400a2",
-      "teamId": "texas",
-      "headline": "Texas wins at Texas A&M and plays for the SEC title",
-      "summary": "Texas beat Texas A&M 16-6 on Friday night in College Station. The win sends the Longhorns to the Southeastern Conference championship game against Georgia next Saturday.",
-      "date": "2026-11-27",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/recap?gameId=401856756"
     },
     {
       "id": "38beb9827c55",
@@ -556,6 +493,60 @@
       "url": "https://iupathletics.com/news/2026/12/1/womens-volleyball-three-crimson-hawks-earn-avca-all-america-honorable-mention-honors.aspx"
     },
     {
+      "id": "a271091e0746",
+      "teamId": "tulane",
+      "headline": "Tulane is keeping Will Hall as its coach",
+      "summary": "Hall will be back for a second season after finishing his first one with six wins and six losses. The school has not announced it, but two reports say the decision is made.",
+      "date": "2026-11-30",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/tulane-reportedly-retains-coach-hall-211755683.html"
+    },
+    {
+      "id": "07a87fb2e8db",
+      "teamId": "saints",
+      "headline": "Spencer Rattler will start if Shough cannot play",
+      "summary": "Coach Kellen Moore said Monday that Rattler takes over Sunday against Green Bay if Tyler Shough's sore shoulder keeps him out. Rattler has been the backup all season and started eight games for the Saints last year.",
+      "date": "2026-11-30",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/fantasy/football/news/saints-spencer-rattler-will-start-if-shough-cant-play/"
+    },
+    {
+      "id": "c2a75d1c1765",
+      "teamId": "florida",
+      "headline": "Two Gators win conference awards for the Florida State game",
+      "summary": "J'Vari Flowers caught two Florida State passes on defense, the first two of his career, and was named the Southeastern Conference co-defensive player of the week. Jayden Woods had three sacks in the same game and was named co-defensive lineman of the week.",
+      "date": "2026-11-30",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/gators-flowers-woods-rewarded-performances-175910499.html"
+    },
+    {
+      "id": "2021d0e2fd6c",
+      "teamId": "texas",
+      "headline": "Texas moves up to fifth and has won six in a row",
+      "summary": "The Longhorns climbed one spot in the coaches poll after beating Texas A&M. They play Georgia on Saturday in Atlanta, the top-ranked team in the country at eleven wins and one loss.",
+      "date": "2026-11-30",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/longhorns-climb-poll-prep-no-233043320.html"
+    },
+    {
+      "id": "8f0b7177c9d6",
+      "teamId": "saints",
+      "headline": "Cameron Jordan is the Saints' pick for a sportsmanship award",
+      "summary": "Every team names one player for the Art Rooney Sportsmanship Award, and the Saints named Cameron Jordan. Players around the league vote on the winner, and nobody is allowed to vote for his own teammate.",
+      "date": "2026-11-30",
+      "source": "NewOrleansSaints.com",
+      "url": "https://www.neworleanssaints.com/news/cameron-jordan-saints-nominee-2026-art-rooney-sportsmanship-award"
+    },
+    {
+      "id": "696f968254ce",
+      "teamId": "yankees",
+      "headline": "The Yankees sign a young pitcher from Japan",
+      "summary": "Kosei Hiroike is twenty-two years old and throws as hard as ninety-seven miles an hour. He comes straight from college in Japan, and he is the first Japanese player the Yankees have signed who never played professionally at home.",
+      "date": "2026-11-30",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/mlb/articles/yankees-announce-signing-history-making-003116881.html"
+    },
+    {
       "id": "247697898339",
       "teamId": "yankees",
       "headline": "The Yankees trade Jose Caballero to Seattle",
@@ -563,15 +554,6 @@
       "date": "2026-11-30",
       "source": "Yahoo Sports",
       "url": "https://sports.yahoo.com/mlb/articles/yankees-trading-jos-caballero-mariners-042100496.html"
-    },
-    {
-      "id": "d34d98f65d90",
-      "teamId": "texas",
-      "headline": "Rasheem Biles is up for a national defense award",
-      "summary": "The Texas linebacker is one of four players left in the running for the Lott IMPACT Trophy, which honors the best defensive player in the country for what he does on the field and off it. He is the first Texas player picked as a finalist since 2020, and the winner is announced December 9.",
-      "date": "2026-11-25",
-      "source": "Texas Athletics",
-      "url": "https://texaslonghorns.com/news/2026/11/25/no-5-6-5-footballs-biles-named-lott-impact-trophy-finalist"
     },
     {
       "id": "5f8f68f0109d",
@@ -590,6 +572,15 @@
       "date": "2026-11-30",
       "source": "WDSU",
       "url": "https://www.wdsu.com/article/new-orleans-saints-tyler-shough-injury-update/74568257"
+    },
+    {
+      "teamId": "tulane",
+      "id": "2ed47e0b91e6",
+      "headline": "Will Hall says Tulane has to win its bowl game",
+      "summary": "The Tulane coach said after the South Florida loss that he is looking forward to the bowl practices and that the Green Wave has to win the game. He said it has been a while since Tulane won one.",
+      "date": "2026-11-29",
+      "source": "Tulane Green Wave On SI",
+      "url": "https://www.si.com/college/tulane/news/tulane-s-hall-speaks-to-loss-to-usf-bowl-possibilities-01m8jm6mrx9v"
     },
     {
       "id": "39de6811ded3",
@@ -646,6 +637,15 @@
       "url": "https://local12.com/sports/bengals/defense-stops-saints-four-times-on-4th-down-leads-bengals-to-19-9-win"
     },
     {
+      "id": "96cec3db6177",
+      "teamId": "tulane",
+      "headline": "South Florida beats Tulane 34-24",
+      "summary": "Tulane led 24-17 early in the third quarter on Saturday in Tampa, then did not score again. South Florida went ahead on a field goal and finished it off when Zavier Hamilton caught a Tulane pass and ran it back 62 yards for a touchdown.",
+      "date": "2026-11-28",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401862839"
+    },
+    {
       "teamId": "florida",
       "id": "7090ce4a7675",
       "headline": "Sumrall sets the plan for Florida's bowl game",
@@ -671,6 +671,15 @@
       "date": "2026-11-28",
       "source": "ESPN",
       "url": "https://www.espn.com/college-football/boxscore/_/gameId/401862839"
+    },
+    {
+      "id": "fe334f3400a2",
+      "teamId": "texas",
+      "headline": "Texas wins at Texas A&M and plays for the SEC title",
+      "summary": "Texas beat Texas A&M 16-6 on Friday night in College Station. The win sends the Longhorns to the Southeastern Conference championship game against Georgia next Saturday.",
+      "date": "2026-11-27",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/recap?gameId=401856756"
     },
     {
       "id": "02b84f0f47fd",
@@ -734,6 +743,15 @@
       "date": "2026-11-26",
       "source": "NewOrleansSaints.com",
       "url": "https://www.neworleanssaints.com/news/injury-report-cincinnati-bengals-vs-new-orleans-saints-2026-nfl-week-12-thursday"
+    },
+    {
+      "id": "d34d98f65d90",
+      "teamId": "texas",
+      "headline": "Rasheem Biles is up for a national defense award",
+      "summary": "The Texas linebacker is one of four players left in the running for the Lott IMPACT Trophy, which honors the best defensive player in the country for what he does on the field and off it. He is the first Texas player picked as a finalist since 2020, and the winner is announced December 9.",
+      "date": "2026-11-25",
+      "source": "Texas Athletics",
+      "url": "https://texaslonghorns.com/news/2026/11/25/no-5-6-5-footballs-biles-named-lott-impact-trophy-finalist"
     },
     {
       "id": "1a52cd196dfb",
@@ -905,6 +923,15 @@
       "date": "2026-11-23",
       "source": "WRUF",
       "url": "https://www.wruf.com/headlines/2026/11/23/jon-sumrall-vernell-brown-iii-ruled-out-vs-florida-state/"
+    },
+    {
+      "id": "4c09b443c3ee",
+      "teamId": "iup",
+      "headline": "Peyton Belcher had 8 kills in the regional final",
+      "summary": "Peyton came off the bench Sunday against Gannon and hit 8 kills on 19 swings with one error. IUP was losing two sets to none when she went in, and won the match in five.",
+      "date": "2026-11-22",
+      "source": "Gannon Athletics",
+      "url": "https://gannonsports.com/news/2026/11/22/womens-volleyball-volleyball-falls-in-five-set-heartbreaker-to-iup-in-ncaa-atlantic-regional-championship.aspx"
     },
     {
       "id": "210e255d55e2",
@@ -1760,6 +1787,15 @@
       "date": "2026-11-08",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/cleveland-browns-vs-new-orleans-saints-2026-nfl-week-9-postgame-quotes"
+    },
+    {
+      "id": "b00ada9e6a6f",
+      "teamId": "iup",
+      "headline": "Peyton Belcher had 6 kills against Gannon",
+      "summary": "Peyton was back on the court Saturday night for the first time since October 23. She played three of the four sets and had 6 kills on 23 swings with 3 errors, plus a block at the net.",
+      "date": "2026-11-07",
+      "source": "IUP Athletics",
+      "url": "https://iupathletics.com/sports/womens-volleyball/stats/2026/gannon/boxscore/15045"
     },
     {
       "id": "d7ec9a510187",
@@ -4469,42 +4505,6 @@
       "date": "2026-09-15",
       "source": "KALB / Associated Press",
       "url": "https://www.kalb.com/2026/09/15/saints-enter-week-2-emboldened-by-their-dramatic-near-comeback-detroit/"
-    },
-    {
-      "id": "14892609081a",
-      "teamId": "tulane",
-      "headline": "Jaylin Lucas honored by the American Conference",
-      "summary": "The conference put Lucas on its weekly honor roll Monday for his 214 yards and a touchdown against South Alabama. He averaged 19.5 yards a carry, a conference record for a player with at least 10 carries in a game.",
-      "date": "2026-09-14",
-      "source": "Crescent City Sports",
-      "url": "https://crescentcitysports.com/tulane-running-back-jaylin-lucas-honored-by-american-conference/"
-    },
-    {
-      "id": "5dce925fdf26",
-      "teamId": "texas",
-      "headline": "Arch Manning is the SEC offensive player of the week",
-      "summary": "The SEC gave Manning the award Monday for bringing Texas back from 20 points down against Ohio State. On the three fourth-quarter drives that won the game he threw for 125 yards and a touchdown and ran for 26 more.",
-      "date": "2026-09-14",
-      "source": "SEC",
-      "url": "https://www.secsports.com/news/2026/09/sec-football-players-of-the-week-sep-14"
-    },
-    {
-      "id": "3448a7d37b6c",
-      "teamId": "yankees",
-      "headline": "Yankees clinch a spot in the playoffs",
-      "summary": "New York beat Minnesota 8-3 on Monday night and is going to the playoffs. The spot was locked up while the game was still going, when Toronto lost to Detroit.",
-      "date": "2026-09-14",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/yankees-clinch-playoff-berth-beat-025843344.html"
-    },
-    {
-      "id": "cdcc73939164",
-      "teamId": "florida",
-      "headline": "Vernell Brown III wins an SEC weekly award",
-      "summary": "The SEC named Brown its co-special teams player of the week on Monday. He returned four punts for 173 yards and two touchdowns against Campbell, the most punt return yards any Florida player has had in a game.",
-      "date": "2026-09-14",
-      "source": "Florida Gators",
-      "url": "https://floridagators.com/news/2026/9/14/football-brown-iii-named-sec-co-special-teams-player-of-the-week"
     }
   ]
 }

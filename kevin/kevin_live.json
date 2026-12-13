@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links and leagues live in kevin.json and are never touched.",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "teams": {
     "saints": {
       "record": "3-9",
@@ -18,7 +18,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play at Carolina this coming Sunday, December 13, at noon our time, on Channel 4. Spencer Rattler should start again at quarterback. Four Saints will not play: quarterback Tyler Shough, who hurt his shoulder at Cincinnati, running back CJ Donaldson, receiver Barion Brown and cornerback Martin Emerson. New Orleans has won three games and lost nine and has lost four in a row. Carolina has won six and lost six. Cornerback Jayden Price and receiver Jalen Cropper were moved up from the practice squad for this game."
+        "note": "The Saints play at Carolina today, Sunday, December 13, at noon our time, on Channel 4. Spencer Rattler should start again at quarterback. Four Saints will not play: quarterback Tyler Shough, who hurt his shoulder at Cincinnati, running back CJ Donaldson, receiver Barion Brown and cornerback Martin Emerson. New Orleans has won three games and lost nine and has lost four in a row. Carolina has won six and lost six. Cornerback Jayden Price and receiver Jalen Cropper were moved up from the practice squad for this game."
       },
       "lastGame": {
         "result": "L",
@@ -39,14 +39,6 @@
           "url": "https://www.neworleanssaints.com/news/saints-roster-moves-week-14-elevations-game-status-panthers-2026"
         },
         {
-          "id": "8a68a0dab2e4",
-          "headline": "Mickey Loomis says Kellen Moore will get more time",
-          "summary": "The man who runs the Saints said Friday that he thinks Kellen Moore is going to be really good and that the team wants to give him time. Loomis said the owner, Gayle Benson, will decide after the season is over.",
-          "date": "2026-12-11",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/saints-gm-mickey-loomis-says-165000444.html"
-        },
-        {
           "id": "e388aca45274",
           "teamId": "saints",
           "headline": "Four Saints will not play Sunday at Carolina",
@@ -54,6 +46,15 @@
           "date": "2026-12-11",
           "source": "New Orleans Saints",
           "url": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-friday"
+        },
+        {
+          "id": "e8ff11aaa129",
+          "teamId": "saints",
+          "headline": "Colby Wooden and Khristian Boyd are starting now",
+          "summary": "Both men began the season as backups on the Saints' defensive line. They have started the last three games side by side, and Sunday at Carolina will be their fourth.",
+          "date": "2026-12-11",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/new-orleans-saints-defensive-linemen-colby-wooden-khristian-boyd-played-their-way-into-starting-lineup"
         }
       ]
     },
@@ -103,13 +104,13 @@
           "url": "https://sports.yahoo.com/college-football/articles/florida-hc-reveals-why-bowl-130004104.html"
         },
         {
-          "id": "7c1644b570ff",
+          "id": "dbffb8de3eeb",
           "teamId": "florida",
-          "headline": "Florida clears the way to rebuild its stadium",
-          "summary": "A group of Florida's trustees approved the money plan on Thursday for a rebuild of the Swamp that will cost about 1.45 billion dollars, and the full board votes Friday. Work is set to start in February, and the Gators will keep playing their home games in Gainesville while it goes on.",
+          "headline": "Lincoln Anderson makes the all-freshman team",
+          "summary": "The Florida freshman was picked for the league's all-freshman team. He is the long snapper, the player who snaps the ball back on punts and field goals.",
           "date": "2026-12-10",
           "source": "Florida Gators",
-          "url": "https://floridagators.com/news/2026/12/10/football-a-committee-of-the-uf-board-of-trustees-approves-financing-plan-for-1-45-billion-renovation-of-ben-hill-griffin-stadium"
+          "url": "https://floridagators.com/news/2026/12/10/football-lincoln-anderson-earns-nod-to-freshman-all-sec-team"
         }
       ]
     },
@@ -229,7 +230,7 @@
       "record": "9-4",
       "nextGame": {
         "label": "Season over",
-        "note": "Brother Martin's season ended Friday night in Alexandria. The Crusaders were ahead by 17 points, but Alexandria scored the next 20 and won 20-17 in overtime. Brother Martin finishes with nine wins and four losses, and won seven of its eight road games. Alexandria now plays Catholic of Baton Rouge for the state title at the Superdome on Saturday, December 12, at noon. Football starts again next fall."
+        "note": "Brother Martin's season ended Friday night in Alexandria. The Crusaders were ahead by 17 points, but Alexandria scored the next 20 and won 20-17 in overtime. Brother Martin finishes with nine wins and four losses, and won seven of its eight road games. Alexandria went on to the state title game at the Superdome on Saturday and lost to Catholic of Baton Rouge 41-34 after leading 21-0. Football starts again next fall."
       },
       "lastGame": {
         "result": "L",
@@ -239,6 +240,15 @@
         "date": "2026-12-04"
       },
       "news": [
+        {
+          "id": "86ed0ad60776",
+          "teamId": "brother-martin",
+          "headline": "The team that beat Brother Martin lost the title game",
+          "summary": "Alexandria, which beat the Crusaders in overtime in the semifinals, led Catholic of Baton Rouge 21-0 on Saturday at the Superdome and lost 41-34. Catholic scored the winning touchdown with three seconds left.",
+          "date": "2026-12-12",
+          "source": "Crescent City Sports",
+          "url": "https://crescentcitysports.com/catholic-high-caps-remarkable-turnaround-with-comeback-victory-over-alexandria-for-state-title/"
+        },
         {
           "id": "1882a7d63ce1",
           "teamId": "brother-martin",
@@ -256,15 +266,6 @@
           "date": "2026-12-02",
           "source": "Gators Wire",
           "url": "https://sports.yahoo.com/college-football/articles/record-setting-5-star-wr-204555129.html"
-        },
-        {
-          "id": "4c64de193656",
-          "teamId": "brother-martin",
-          "headline": "Brother Martin draws Alexandria in the semifinals",
-          "summary": "The state semifinal pairings came out Saturday. Brother Martin is the eighth seed at nine wins and three losses, and plays Friday night at fourth-seeded Alexandria, which has won eleven games and lost one.",
-          "date": "2026-11-28",
-          "source": "BVM Sports",
-          "url": "https://bvmsports.com/2026/11/28/check-out-the-lhsaa-statewide-football-semifinal-pairings/"
         }
       ]
     }
