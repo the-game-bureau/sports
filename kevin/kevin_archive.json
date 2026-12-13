@@ -7,6 +7,42 @@
   },
   "items": [
     {
+      "id": "dbffb8de3eeb",
+      "teamId": "florida",
+      "headline": "Lincoln Anderson makes the all-freshman team",
+      "summary": "The Florida freshman was picked for the league's all-freshman team. He is the long snapper, the player who snaps the ball back on punts and field goals.",
+      "date": "2026-12-10",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/10/football-lincoln-anderson-earns-nod-to-freshman-all-sec-team"
+    },
+    {
+      "id": "e8ff11aaa129",
+      "teamId": "saints",
+      "headline": "Colby Wooden and Khristian Boyd are starting now",
+      "summary": "Both men began the season as backups on the Saints' defensive line. They have started the last three games side by side, and Sunday at Carolina will be their fourth.",
+      "date": "2026-12-11",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/new-orleans-saints-defensive-linemen-colby-wooden-khristian-boyd-played-their-way-into-starting-lineup"
+    },
+    {
+      "id": "e388aca45274",
+      "teamId": "saints",
+      "headline": "Four Saints will not play Sunday at Carolina",
+      "summary": "The Saints' Friday report lists four players out: quarterback Tyler Shough with a hurt shoulder, running back CJ Donaldson with a hurt knee, receiver Barion Brown with a hurt knee and cornerback Martin Emerson with a hurt shin. Kicker Charlie Smyth is listed as questionable with a sore hip.",
+      "date": "2026-12-11",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-friday"
+    },
+    {
+      "id": "1c994bc0ad67",
+      "teamId": "saints",
+      "headline": "Saints move two players up for Sunday",
+      "summary": "The Saints moved cornerback Jayden Price and receiver Jalen Cropper up from the practice squad for Sunday's game at Carolina. Both are allowed to play in this one game and then go back to the practice squad.",
+      "date": "2026-12-12",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/saints-roster-moves-week-14-elevations-game-status-panthers-2026"
+    },
+    {
       "id": "8a68a0dab2e4",
       "headline": "Mickey Loomis says Kellen Moore will get more time",
       "summary": "The man who runs the Saints said Friday that he thinks Kellen Moore is going to be really good and that the team wants to give him time. Loomis said the owner, Gayle Benson, will decide after the season is over.",
@@ -4469,42 +4505,6 @@
       "date": "2026-08-27",
       "source": "Tiger Rag",
       "url": "https://www.tigerrag.com/secs-ban-on-lsus-nfl-commitments-is-illegal-says-their-attorney-tony-clayton/"
-    },
-    {
-      "id": "62d1bab94ea4",
-      "teamId": "saints",
-      "headline": "Saints will rest starters in Friday game at Dallas",
-      "summary": "Coach Kellen Moore said most of the starters will not play in the last preseason game at Dallas on Friday night. They already got their work in during three joint practices with the Cowboys.",
-      "date": "2026-08-26",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/new-orleans-saints-starters-will-sit-out-preseason-finale-against-dallas-2026"
-    },
-    {
-      "id": "4fc3b8048eab",
-      "teamId": "saints",
-      "headline": "Saints add two defensive backs",
-      "summary": "New Orleans signed cornerback Michael Davis and defensive back David Long Jr. on Wednesday. Both are veterans, and the Saints needed help in the secondary after losing cornerback Rejzohn Wright for the season.",
-      "date": "2026-08-26",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/michael-davis-david-long-jr-saints-roster-moves-training-camp-august-26-2026"
-    },
-    {
-      "id": "e59caed649ed",
-      "teamId": "lsu",
-      "headline": "LSU's opener against Clemson is sold out",
-      "summary": "LSU said every ticket is gone for the September 5 game against Clemson at Tiger Stadium. It will be Lane Kiffin's first game as LSU's head coach.",
-      "date": "2026-08-26",
-      "source": "WBRZ",
-      "url": "https://www.wbrz.com/news/lsu-football-season-opener-against-clemson-sold-out/"
-    },
-    {
-      "id": "d5fcfe44ecc8",
-      "teamId": "lsu",
-      "headline": "Whit Weeks and Trey'Dez Green will wear No. 7",
-      "summary": "LSU gave its famous No. 7 jersey to linebacker Whit Weeks and tight end Trey'Dez Green. The number goes to the team's best playmakers, and past winners include Patrick Peterson and Ja'Marr Chase.",
-      "date": "2026-08-26",
-      "source": "LSU Athletics",
-      "url": "https://lsusports.net/news/2026/08/27/footballs-green-whit-weeks-to-wear-no-7-in-2026"
     }
   ]
 }

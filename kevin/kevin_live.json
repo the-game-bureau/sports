@@ -3,7 +3,7 @@
   "updated": "2026-12-13",
   "teams": {
     "saints": {
-      "record": "3-9",
+      "record": "3-10",
       "nextGame": {
         "homeAway": "away",
         "opponent": "Carolina Panthers",
@@ -18,43 +18,40 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play at Carolina today, Sunday, December 13, at noon our time, on Channel 4. Spencer Rattler should start again at quarterback. Four Saints will not play: quarterback Tyler Shough, who hurt his shoulder at Cincinnati, running back CJ Donaldson, receiver Barion Brown and cornerback Martin Emerson. New Orleans has won three games and lost nine and has lost four in a row. Carolina has won six and lost six. Cornerback Jayden Price and receiver Jalen Cropper were moved up from the practice squad for this game."
+        "note": "The Saints played at Carolina today, Sunday, December 13, and lost 52 to 35. Spencer Rattler threw for 327 yards and two touchdowns and ran for two more. Chris Olave caught seven passes for 146 yards and a touchdown. New Orleans has won three games and lost ten and has lost five in a row. The Saints cannot make the playoffs this year. The next game is at Tampa Bay next Sunday, December 20, at noon our time, on Fox 8."
       },
       "lastGame": {
         "result": "L",
-        "teamScore": 20,
-        "opponentScore": 33,
-        "opponent": "Green Bay Packers",
-        "date": "2026-12-06",
-        "utc": "2026-12-06T18:00Z"
+        "teamScore": 35,
+        "opponentScore": 52,
+        "opponent": "Carolina Panthers",
+        "date": "2026-12-13",
+        "utc": "2026-12-13T18:00Z"
       },
       "news": [
         {
-          "id": "1c994bc0ad67",
-          "teamId": "saints",
-          "headline": "Saints move two players up for Sunday",
-          "summary": "The Saints moved cornerback Jayden Price and receiver Jalen Cropper up from the practice squad for Sunday's game at Carolina. Both are allowed to play in this one game and then go back to the practice squad.",
-          "date": "2026-12-12",
+          "id": "7164dec26e22",
+          "headline": "Carolina beats the Saints 52-35",
+          "summary": "The Saints lost at Carolina on Sunday afternoon, 52 to 35. It is their fifth loss in a row, and they can no longer make the playoffs.",
+          "date": "2026-12-13",
           "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/saints-roster-moves-week-14-elevations-game-status-panthers-2026"
+          "url": "https://www.neworleanssaints.com/news/carolina-panthers-vs-new-orleans-saints-2026-week-14-game-recap"
         },
         {
-          "id": "e388aca45274",
-          "teamId": "saints",
-          "headline": "Four Saints will not play Sunday at Carolina",
-          "summary": "The Saints' Friday report lists four players out: quarterback Tyler Shough with a hurt shoulder, running back CJ Donaldson with a hurt knee, receiver Barion Brown with a hurt knee and cornerback Martin Emerson with a hurt shin. Kicker Charlie Smyth is listed as questionable with a sore hip.",
-          "date": "2026-12-11",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-friday"
+          "id": "3fb9e0e6f227",
+          "headline": "Spencer Rattler throws for 327 yards",
+          "summary": "Spencer Rattler completed 24 of his 35 passes for 327 yards, threw two touchdowns and ran for two more, and was intercepted twice. It is the first time he has thrown for 300 yards in a game.",
+          "date": "2026-12-13",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/recap?gameId=401873115"
         },
         {
-          "id": "e8ff11aaa129",
-          "teamId": "saints",
-          "headline": "Colby Wooden and Khristian Boyd are starting now",
-          "summary": "Both men began the season as backups on the Saints' defensive line. They have started the last three games side by side, and Sunday at Carolina will be their fourth.",
-          "date": "2026-12-11",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/new-orleans-saints-defensive-linemen-colby-wooden-khristian-boyd-played-their-way-into-starting-lineup"
+          "id": "1642ca729059",
+          "headline": "Chris Olave catches seven passes for 146 yards",
+          "summary": "Chris Olave had seven catches for 146 yards at Carolina, including a 33-yard touchdown. It was his sixth game this season with more than 100 yards catching the ball.",
+          "date": "2026-12-13",
+          "source": "Fox 8 WVUE",
+          "url": "https://www.fox8live.com/2026/12/13/saints-lose-5th-straight-game-against-panthers-who-won-52-35/"
         }
       ]
     },
@@ -86,8 +83,15 @@
       },
       "news": [
         {
+          "id": "b324b5bec940",
+          "headline": "CJ Hester is the tenth Gator to say he is leaving",
+          "summary": "Freshman cornerback CJ Hester says he will put his name in the transfer portal when it opens on January 4. He is the tenth Florida player this month to say he is leaving the team.",
+          "date": "2026-12-12",
+          "source": "247Sports",
+          "url": "https://247sports.com/college/florida/article/florida-football-gators-cj-hester-plans-enter-transfer-portal-294306390/"
+        },
+        {
           "id": "e87c93b6b9c9",
-          "teamId": "florida",
           "headline": "Receiver TJ Abrams is leaving Florida",
           "summary": "TJ Abrams played in every game this season and caught 12 passes for 193 yards and a touchdown. He is the ninth Florida player to say he is moving to another school.",
           "date": "2026-12-12",
@@ -96,21 +100,11 @@
         },
         {
           "id": "18c3f6e9d4ed",
-          "teamId": "florida",
           "headline": "Sumrall says the bowl game was an easy yes",
           "summary": "Coach Jon Sumrall said playing Nebraska close to home on New Year's Eve was an easy choice for his team. A win would give Florida nine wins in a season for the first time since 2019.",
           "date": "2026-12-11",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/college-football/articles/florida-hc-reveals-why-bowl-130004104.html"
-        },
-        {
-          "id": "dbffb8de3eeb",
-          "teamId": "florida",
-          "headline": "Lincoln Anderson makes the all-freshman team",
-          "summary": "The Florida freshman was picked for the league's all-freshman team. He is the long snapper, the player who snaps the ball back on punts and field goals.",
-          "date": "2026-12-10",
-          "source": "Florida Gators",
-          "url": "https://floridagators.com/news/2026/12/10/football-lincoln-anderson-earns-nod-to-freshman-all-sec-team"
         }
       ]
     },
