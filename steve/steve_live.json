@@ -130,7 +130,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Texas is in the national playoff. The Longhorns are the fifth team of twelve, and they play at home in Austin against Boise State on Saturday, December 19, at half past two in the afternoon on TNT. Texas has won ten games and lost three. Boise State won eleven games and lost two and is the Pac-12 champion. Wake Forest passed Texas for the fourth spot on Sunday, so the Longhorns play this first-round game instead of getting a week off. If Texas wins, it plays Wake Forest in the Rose Bowl on New Year's Day. Arch Manning landed hard on his throwing shoulder in the Georgia game and was seen wearing a sling, but Texas reporters say it is a small problem and he is expected to play."
+        "note": "Texas is in the national playoff. The Longhorns are the fifth team of twelve, and they play at home in Austin against Boise State on Saturday, December 19, at half past two in the afternoon on TNT. Texas has won ten games and lost three. Boise State won eleven games and lost two and is the Pac-12 champion. Wake Forest passed Texas for the fourth spot on Sunday, so the Longhorns play this first-round game instead of getting a week off. If Texas wins, it plays Wake Forest in the Rose Bowl on New Year's Day. Arch Manning landed hard on his throwing shoulder in the Georgia game and was seen wearing a sling. On Monday he said he feels fine, and coach Steve Sarkisian said he looked really good at practice."
       },
       "lastGame": {
         "result": "L",
@@ -141,6 +141,15 @@
         "utc": "2026-12-05T21:00Z"
       },
       "news": [
+        {
+          "id": "0596f95a427b",
+          "teamId": "texas",
+          "headline": "Arch Manning says his shoulder is fine",
+          "summary": "A picture of Manning wearing a sling worried Texas fans last week. On Monday he said he feels good, and coach Steve Sarkisian said he looked really good at practice.",
+          "date": "2026-12-14",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/texas-qb-arch-manning-m-200923272.html"
+        },
         {
           "id": "8c7df19d88d1",
           "teamId": "texas",
@@ -158,15 +167,6 @@
           "date": "2026-12-11",
           "source": "Texas Athletics",
           "url": "https://texassports.com/news/2026/12/11/no-5-football-trio-named-to-walter-camp-first-team-all-americans"
-        },
-        {
-          "id": "53ba65654edb",
-          "teamId": "texas",
-          "headline": "Colin Simmons wins the Lombardi Award",
-          "summary": "The Texas pass rusher was given the Lombardi Award on Wednesday, which goes to the best lineman or linebacker in college football. He is the fifth Texas player to win it, and it is the third award he has won in a week.",
-          "date": "2026-12-09",
-          "source": "Texas Athletics",
-          "url": "https://texaslonghorns.com/news/2026/12/9/no-5-footballs-simmons-wins-2026-lombardi-award"
         }
       ]
     },
@@ -186,7 +186,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play at Tampa Bay on Sunday, December 20, at noon our time, on Channel 8. New Orleans has won three games and lost ten and has lost five in a row. Carolina beat the Saints 52-35 on Sunday, and that loss means New Orleans cannot reach the playoffs this season. Spencer Rattler threw for 327 yards in that game, the most he has ever thrown for, and Chris Olave caught seven passes for 146 yards. Tampa Bay has won five games and lost eight."
+        "note": "The Saints play at Tampa Bay on Sunday, December 20, at noon our time, on Channel 8. New Orleans has won three games and lost ten and has lost five in a row. Carolina beat the Saints 52-35 on Sunday, and that loss means New Orleans cannot reach the playoffs this season. Spencer Rattler threw for 327 yards in that game, the most he has ever thrown for, and Chris Olave caught seven passes for 146 yards. Tampa Bay has won five games and lost eight. Tyler Shough is still hurt and will not play, so Spencer Rattler starts again."
       },
       "lastGame": {
         "result": "L",
@@ -197,6 +197,15 @@
         "utc": "2026-12-13T18:00Z"
       },
       "news": [
+        {
+          "id": "f132a92c6b07",
+          "teamId": "saints",
+          "headline": "Tyler Shough is out, so Rattler starts again",
+          "summary": "Coach Kellen Moore said Monday that quarterback Tyler Shough will not play Sunday at Tampa Bay. Spencer Rattler starts again, and receiver Barion Brown is out too.",
+          "date": "2026-12-14",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-rule-out-tyler-shough-for-week-15"
+        },
         {
           "id": "4f44409afcac",
           "teamId": "saints",
@@ -214,15 +223,6 @@
           "date": "2026-12-13",
           "source": "ESPN",
           "url": "https://www.espn.com/nfl/story/_/id/50775831/cameron-jordan-new-orleans-saints-playoff-drought"
-        },
-        {
-          "id": "1c994bc0ad67",
-          "teamId": "saints",
-          "headline": "Saints move two players up for Sunday",
-          "summary": "The Saints moved cornerback Jayden Price and receiver Jalen Cropper up from the practice squad for Sunday's game at Carolina. Both are allowed to play in this one game and then go back to the practice squad.",
-          "date": "2026-12-12",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/saints-roster-moves-week-14-elevations-game-status-panthers-2026"
         }
       ]
     },
@@ -285,7 +285,7 @@
         "time": "12:35 PM",
         "venue": "Yankee Stadium",
         "city": "Bronx, NY",
-        "note": "Baseball is finished until the spring. The Yankees open the new season at home against Toronto on Thursday, March 25, at twenty-five to one in the afternoon. No channel has been announced yet. Just before the shutdown the Yankees signed Luis Arraez to play second base. One more thing: the owners and the players did not agree on a new deal, so the owners locked the players out just after midnight Wednesday morning. Until the two sides settle it, no team can sign or trade anybody. The two sides met in New York on Thursday for the first time since the lockout started. They did not agree, and they will talk again on December 17. The players turned down the owners' offer of a 154-game season because it came with a limit on team spending."
+        "note": "Baseball is finished until the spring. The Yankees open the new season at home against Toronto on Thursday, March 25, at twenty-five to one in the afternoon. No channel has been announced yet. Just before the shutdown the Yankees signed Luis Arraez to play second base. One more thing: the owners and the players did not agree on a new deal, so the owners locked the players out just after midnight Wednesday morning. Until the two sides settle it, no team can sign or trade anybody. The two sides met in New York on Thursday for the first time since the lockout started. They did not agree, and they will talk again on December 17. The players turned down the owners' offer of a 154-game season because it came with a limit on team spending. On Monday the Yankees traded for two young minor league players from San Francisco; those trades are still allowed."
       },
       "lastGame": {
         "result": "L",
@@ -295,6 +295,15 @@
         "date": "2026-10-07"
       },
       "news": [
+        {
+          "id": "b76abe362f48",
+          "teamId": "yankees",
+          "headline": "Yankees trade for two young players",
+          "summary": "New York got infielder Evan Estevez and pitcher Jose Trevizo from San Francisco on Monday and gave up money it can spend signing players from other countries. Trades for minor league players are still allowed while the big leaguers are shut out.",
+          "date": "2026-12-14",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mlb/articles/yankees-acquire-two-players-giants-144709276.html"
+        },
         {
           "id": "e1ec3bd7a654",
           "teamId": "yankees",
@@ -311,15 +320,6 @@
           "date": "2026-12-10",
           "source": "Yardbarker",
           "url": "https://www.yardbarker.com/mlb/articles/mlb_and_players_union_meet_for_first_time_since_lockout/s1_13549_44696581"
-        },
-        {
-          "id": "c3e5bbf2619b",
-          "teamId": "yankees",
-          "headline": "Other teams pick six Yankees minor leaguers",
-          "summary": "Six players the Yankees had in the minor leagues were taken by other clubs on Wednesday in a yearly draft that is still allowed while baseball is shut down. Pitcher Zach Messinger was the first player picked and goes to Colorado.",
-          "date": "2026-12-09",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mlb/articles/6-york-yankees-players-depart-014954297.html"
         }
       ]
     },

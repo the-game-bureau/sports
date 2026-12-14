@@ -7,6 +7,24 @@
   },
   "items": [
     {
+      "id": "1c994bc0ad67",
+      "teamId": "saints",
+      "headline": "Saints move two players up for Sunday",
+      "summary": "The Saints moved cornerback Jayden Price and receiver Jalen Cropper up from the practice squad for Sunday's game at Carolina. Both are allowed to play in this one game and then go back to the practice squad.",
+      "date": "2026-12-12",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/saints-roster-moves-week-14-elevations-game-status-panthers-2026"
+    },
+    {
+      "id": "bd24dd4eff8e",
+      "teamId": "lsu",
+      "headline": "LSU's kicking game coach will not be back",
+      "summary": "Joe Houston, who coached LSU's kicking and punting teams, is leaving after one season on the job. LSU was one of the worst teams in the country at kicking and returning this year, and nobody has been named to replace him.",
+      "date": "2026-12-10",
+      "source": "Athlon Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/lsus-special-teams-struggles-gave-180003140.html"
+    },
+    {
       "id": "e388aca45274",
       "teamId": "saints",
       "headline": "Four Saints will not play Sunday at Carolina",
@@ -4487,24 +4505,6 @@
       "date": "2026-08-27",
       "source": "Tiger Rag",
       "url": "https://www.tigerrag.com/secs-ban-on-lsus-nfl-commitments-is-illegal-says-their-attorney-tony-clayton/"
-    },
-    {
-      "id": "62d1bab94ea4",
-      "teamId": "saints",
-      "headline": "Saints will rest starters in Friday game at Dallas",
-      "summary": "Coach Kellen Moore said most of the starters will not play in the last preseason game at Dallas on Friday night. They already got their work in during three joint practices with the Cowboys.",
-      "date": "2026-08-26",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/new-orleans-saints-starters-will-sit-out-preseason-finale-against-dallas-2026"
-    },
-    {
-      "id": "4fc3b8048eab",
-      "teamId": "saints",
-      "headline": "Saints add two defensive backs",
-      "summary": "New Orleans signed cornerback Michael Davis and defensive back David Long Jr. on Wednesday. Both are veterans, and the Saints needed help in the secondary after losing cornerback Rejzohn Wright for the season.",
-      "date": "2026-08-26",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/michael-davis-david-long-jr-saints-roster-moves-training-camp-august-26-2026"
     }
   ]
 }

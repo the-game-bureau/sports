@@ -7,6 +7,33 @@
   },
   "items": [
     {
+      "id": "1c994bc0ad67",
+      "teamId": "saints",
+      "headline": "Saints move two players up for Sunday",
+      "summary": "The Saints moved cornerback Jayden Price and receiver Jalen Cropper up from the practice squad for Sunday's game at Carolina. Both are allowed to play in this one game and then go back to the practice squad.",
+      "date": "2026-12-12",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/saints-roster-moves-week-14-elevations-game-status-panthers-2026"
+    },
+    {
+      "id": "53ba65654edb",
+      "teamId": "texas",
+      "headline": "Colin Simmons wins the Lombardi Award",
+      "summary": "The Texas pass rusher was given the Lombardi Award on Wednesday, which goes to the best lineman or linebacker in college football. He is the fifth Texas player to win it, and it is the third award he has won in a week.",
+      "date": "2026-12-09",
+      "source": "Texas Athletics",
+      "url": "https://texaslonghorns.com/news/2026/12/9/no-5-footballs-simmons-wins-2026-lombardi-award"
+    },
+    {
+      "id": "c3e5bbf2619b",
+      "teamId": "yankees",
+      "headline": "Other teams pick six Yankees minor leaguers",
+      "summary": "Six players the Yankees had in the minor leagues were taken by other clubs on Wednesday in a yearly draft that is still allowed while baseball is shut down. Pitcher Zach Messinger was the first player picked and goes to Colorado.",
+      "date": "2026-12-09",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/mlb/articles/6-york-yankees-players-depart-014954297.html"
+    },
+    {
       "id": "e388aca45274",
       "teamId": "saints",
       "headline": "Four Saints will not play Sunday at Carolina",
@@ -4478,33 +4505,6 @@
       "date": "2026-09-15",
       "source": "Sports Illustrated",
       "url": "https://www.si.com/college/tulane/news/hall-prepares-for-kansas-state-speaks-to-injury-concern-01m2k774rgg5"
-    },
-    {
-      "id": "ba740716e925",
-      "teamId": "florida",
-      "headline": "Aaron Philo makes his first SEC start Saturday",
-      "summary": "Philo has thrown for 517 yards and five touchdowns in Florida's two wins and has completed more than 76 percent of his passes. Saturday at Auburn is his first road start and his first game against an SEC team.",
-      "date": "2026-09-15",
-      "source": "Sports Illustrated",
-      "url": "https://www.si.com/college/florida/football/qb-philo-ready-first-test-gators-open-sec-play-auburn-01m2maee915f"
-    },
-    {
-      "id": "0ae5f0974e4f",
-      "teamId": "florida",
-      "headline": "Sumrall goes to Auburn, where his family has ties",
-      "summary": "Coach Jon Sumrall grew up in Alabama and his wife went to Auburn, so he was asked about family cheering against him Saturday. He said Florida pays his mortgage, and the Gators are going for their first 3-0 start since 2019.",
-      "date": "2026-09-15",
-      "source": "WCJB",
-      "url": "https://www.wcjb.com/2026/09/15/sumrall-sounds-off-auburn-family-history-ahead-matchup-plains/"
-    },
-    {
-      "id": "cd55108b3864",
-      "teamId": "texas",
-      "headline": "Arch Manning apologizes to a TV reporter",
-      "summary": "A fake video made by a computer showed Texas coach Steve Sarkisian slapping ESPN reporter Holly Rowe, and Manning laughed about it when he was asked at Monday's news conference. He apologized on Tuesday and said there is nothing funny about it, and Rowe said she accepts his apology.",
-      "date": "2026-09-15",
-      "source": "KSAT / Associated Press",
-      "url": "https://www.ksat.com/sports/2026/09/15/texas-qb-arch-manning-apologizes-to-espn-reporter-holly-rowe-for-laughing-about-fake-video-of-slap/"
     }
   ]
 }
