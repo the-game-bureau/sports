@@ -1,34 +1,52 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links and leagues live in kevin.json and are never touched.",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "teams": {
     "saints": {
-      "record": "3-9",
+      "record": "3-10",
       "nextGame": {
         "homeAway": "away",
-        "opponent": "Carolina Panthers",
-        "date": "2026-12-13",
-        "utc": "2026-12-13T18:00Z",
+        "opponent": "Tampa Bay Buccaneers",
+        "date": "2026-12-20",
+        "utc": "2026-12-20T18:00Z",
         "time": "12:00 PM",
-        "venue": "Bank of America Stadium",
-        "city": "Charlotte, NC",
+        "venue": "Raymond James Stadium",
+        "city": "Tampa, FL",
         "tv": {
-          "name": "WWL 4 (CBS)",
-          "logo": "",
+          "name": "Fox 8 (WVUE)",
+          "logo": "images/fox8.png",
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play at Carolina today, Sunday, December 13, at noon our time, on Channel 4. Spencer Rattler should start again at quarterback. Four Saints will not play: quarterback Tyler Shough, who hurt his shoulder at Cincinnati, running back CJ Donaldson, receiver Barion Brown and cornerback Martin Emerson. New Orleans has won three games and lost nine and has lost four in a row. Carolina has won six and lost six. Cornerback Jayden Price and receiver Jalen Cropper were moved up from the practice squad for this game."
+        "note": "The Saints play at Tampa Bay on Sunday, December 20, at noon our time, on Channel 8. New Orleans has won three games and lost ten and has lost five in a row. Carolina beat the Saints 52-35 on Sunday, and that loss means New Orleans cannot reach the playoffs this season. Spencer Rattler threw for 327 yards in that game, the most he has ever thrown for, and Chris Olave caught seven passes for 146 yards. Tampa Bay has won five games and lost eight."
       },
       "lastGame": {
         "result": "L",
-        "teamScore": 20,
-        "opponentScore": 33,
-        "opponent": "Green Bay Packers",
-        "date": "2026-12-06",
-        "utc": "2026-12-06T18:00Z"
+        "teamScore": 35,
+        "opponentScore": 52,
+        "opponent": "Carolina Panthers",
+        "date": "2026-12-13",
+        "utc": "2026-12-13T18:00Z"
       },
       "news": [
+        {
+          "id": "4f44409afcac",
+          "teamId": "saints",
+          "headline": "Carolina beats the Saints 52-35",
+          "summary": "The Saints lost Sunday in Charlotte, and that loss means they cannot make the playoffs this season. Spencer Rattler threw for 327 yards and two touchdowns and ran for two more, the best day of his career, but Carolina scored seven touchdowns.",
+          "date": "2026-12-13",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/spencer-rattler-s-career-day-not-enough-as-saints-fall-to-panthers-are-eliminated-from-playoffs"
+        },
+        {
+          "id": "8cc64d628a7b",
+          "teamId": "saints",
+          "headline": "Cameron Jordan says the Saints let the city down",
+          "summary": "Cameron Jordan, who has played for the Saints since 2011, sat at his locker after Sunday's loss and said it feels like the team failed New Orleans. He is 37, he has four games left, and in the spring he will be free to sign with any team.",
+          "date": "2026-12-13",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50775831/cameron-jordan-new-orleans-saints-playoff-drought"
+        },
         {
           "id": "1c994bc0ad67",
           "teamId": "saints",
@@ -37,24 +55,6 @@
           "date": "2026-12-12",
           "source": "New Orleans Saints",
           "url": "https://www.neworleanssaints.com/news/saints-roster-moves-week-14-elevations-game-status-panthers-2026"
-        },
-        {
-          "id": "e388aca45274",
-          "teamId": "saints",
-          "headline": "Four Saints will not play Sunday at Carolina",
-          "summary": "The Saints' Friday report lists four players out: quarterback Tyler Shough with a hurt shoulder, running back CJ Donaldson with a hurt knee, receiver Barion Brown with a hurt knee and cornerback Martin Emerson with a hurt shin. Kicker Charlie Smyth is listed as questionable with a sore hip.",
-          "date": "2026-12-11",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-friday"
-        },
-        {
-          "id": "e8ff11aaa129",
-          "teamId": "saints",
-          "headline": "Colby Wooden and Khristian Boyd are starting now",
-          "summary": "Both men began the season as backups on the Saints' defensive line. They have started the last three games side by side, and Sunday at Carolina will be their fourth.",
-          "date": "2026-12-11",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/new-orleans-saints-defensive-linemen-colby-wooden-khristian-boyd-played-their-way-into-starting-lineup"
         }
       ]
     },
@@ -230,7 +230,7 @@
       "record": "9-4",
       "nextGame": {
         "label": "Season over",
-        "note": "Brother Martin's season ended Friday night in Alexandria. The Crusaders were ahead by 17 points, but Alexandria scored the next 20 and won 20-17 in overtime. Brother Martin finishes with nine wins and four losses, and won seven of its eight road games. Alexandria went on to the state title game at the Superdome on Saturday and lost to Catholic of Baton Rouge 41-34 after leading 21-0. Football starts again next fall."
+        "note": "Brother Martin's season ended on Friday, December 4, in Alexandria. The Crusaders were ahead by 17 points, but Alexandria scored the next 20 and won 20-17 in overtime. Brother Martin finishes with nine wins and four losses, and won seven of its eight road games. Alexandria went on to the state title game at the Superdome on Saturday, December 12, and lost to Catholic of Baton Rouge 41-34 after leading 21-0. Football starts again next fall."
       },
       "lastGame": {
         "result": "L",

@@ -2,10 +2,28 @@
   "meta": {
     "title": "Older Stories",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "note": "Stories that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "e388aca45274",
+      "teamId": "saints",
+      "headline": "Four Saints will not play Sunday at Carolina",
+      "summary": "The Saints' Friday report lists four players out: quarterback Tyler Shough with a hurt shoulder, running back CJ Donaldson with a hurt knee, receiver Barion Brown with a hurt knee and cornerback Martin Emerson with a hurt shin. Kicker Charlie Smyth is listed as questionable with a sore hip.",
+      "date": "2026-12-11",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-friday"
+    },
+    {
+      "id": "e8ff11aaa129",
+      "teamId": "saints",
+      "headline": "Colby Wooden and Khristian Boyd are starting now",
+      "summary": "Both men began the season as backups on the Saints' defensive line. They have started the last three games side by side, and Sunday at Carolina will be their fourth.",
+      "date": "2026-12-11",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/new-orleans-saints-defensive-linemen-colby-wooden-khristian-boyd-played-their-way-into-starting-lineup"
+    },
     {
       "id": "8a68a0dab2e4",
       "headline": "Mickey Loomis says Kellen Moore will get more time",
@@ -4487,24 +4505,6 @@
       "date": "2026-08-20",
       "source": "Yahoo Sports",
       "url": "https://sports.yahoo.com/articles/five-florida-football-players-named-161554829.html"
-    },
-    {
-      "id": "5e7920fd5089",
-      "teamId": "tulane",
-      "headline": "Tulane linebacker makes national comeback list",
-      "summary": "Dickson Agu hurt his knee in September and missed the rest of last season. He is now one of 94 players named to the watch list for college football's Comeback Player of the Year award.",
-      "date": "2026-08-20",
-      "source": "Tulane Athletics",
-      "url": "https://tulanegreenwave.com/news/2026/8/20/footballs-dickson-agu-named-to-college-football-comeback-player-of-the-year-preseason-watch-list"
-    },
-    {
-      "id": "3a6331fb4bf4",
-      "teamId": "florida",
-      "headline": "LJ McCray up for national comeback award",
-      "summary": "McCray broke his foot early last year and played only four snaps all season. He is back healthy and on the watch list for college football's Comeback Player of the Year award.",
-      "date": "2026-08-20",
-      "source": "Florida Gators",
-      "url": "https://floridagators.com/news/2026/8/20/mccray-named-to-2026-college-football-comeback-player-of-the-year-watch-list"
     }
   ]
 }
