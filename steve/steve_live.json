@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in steve.json and are never touched.",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "teams": {
     "tulane": {
       "record": "6-6",
@@ -198,6 +198,15 @@
       },
       "news": [
         {
+          "id": "039b3e6f493c",
+          "teamId": "saints",
+          "headline": "Cameron Jordan is up for a sportsmanship award",
+          "summary": "The NFL picked Cameron Jordan on Monday as one of eight finalists for its sportsmanship award. The other players in the league vote for the winner, and the winner gets $25,000 to give to a charity he picks.",
+          "date": "2026-12-14",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/cameron-jordan-named-one-of-eight-finalists-for-art-rooney-sportsmanship-award"
+        },
+        {
           "id": "f132a92c6b07",
           "teamId": "saints",
           "headline": "Tyler Shough is out, so Rattler starts again",
@@ -214,15 +223,6 @@
           "date": "2026-12-13",
           "source": "New Orleans Saints",
           "url": "https://www.neworleanssaints.com/news/spencer-rattler-s-career-day-not-enough-as-saints-fall-to-panthers-are-eliminated-from-playoffs"
-        },
-        {
-          "id": "8cc64d628a7b",
-          "teamId": "saints",
-          "headline": "Cameron Jordan says the Saints let the city down",
-          "summary": "Cameron Jordan, who has played for the Saints since 2011, sat at his locker after Sunday's loss and said it feels like the team failed New Orleans. He is 37, he has four games left, and in the spring he will be free to sign with any team.",
-          "date": "2026-12-13",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50775831/cameron-jordan-new-orleans-saints-playoff-drought"
         }
       ]
     },

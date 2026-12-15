@@ -2,10 +2,19 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "The Game Bureau",
-    "updated": "2026-12-14",
+    "updated": "2026-12-15",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "8cc64d628a7b",
+      "teamId": "saints",
+      "headline": "Cameron Jordan says the Saints let the city down",
+      "summary": "Cameron Jordan, who has played for the Saints since 2011, sat at his locker after Sunday's loss and said it feels like the team failed New Orleans. He is 37, he has four games left, and in the spring he will be free to sign with any team.",
+      "date": "2026-12-13",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50775831/cameron-jordan-new-orleans-saints-playoff-drought"
+    },
     {
       "id": "1c994bc0ad67",
       "teamId": "saints",
@@ -4496,15 +4505,6 @@
       "date": "2026-08-27",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/several-saints-prepare-to-make-a-final-case-for-roster-spots-in-the-preseason-finale"
-    },
-    {
-      "id": "203bad50b5f6",
-      "teamId": "lsu",
-      "headline": "Players add the SEC commissioner to their lawsuit",
-      "summary": "The two former pro players who want to join LSU have now named SEC commissioner Greg Sankey in their court case. A judge in Baton Rouge hears the case Monday.",
-      "date": "2026-08-27",
-      "source": "Tiger Rag",
-      "url": "https://www.tigerrag.com/secs-ban-on-lsus-nfl-commitments-is-illegal-says-their-attorney-tony-clayton/"
     }
   ]
 }

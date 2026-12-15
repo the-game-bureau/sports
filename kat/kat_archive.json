@@ -2,10 +2,19 @@
   "meta": {
     "title": "Older Stories",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-14",
+    "updated": "2026-12-15",
     "note": "Stories that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "8cc64d628a7b",
+      "teamId": "saints",
+      "headline": "Cameron Jordan says the Saints let the city down",
+      "summary": "Cameron Jordan, who has played for the Saints since 2011, sat at his locker after Sunday's loss and said it feels like the team failed New Orleans. He is 37, he has four games left, and in the spring he will be free to sign with any team.",
+      "date": "2026-12-13",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50775831/cameron-jordan-new-orleans-saints-playoff-drought"
+    },
     {
       "id": "1c994bc0ad67",
       "teamId": "saints",
@@ -4496,15 +4505,6 @@
       "date": "2026-08-21",
       "source": "Sports Illustrated",
       "url": "https://www.si.com/college/lsu/football/lsu-tigers-land-surprise-commitment-from-notre-dame-transfer"
-    },
-    {
-      "id": "4e8597f6faf2",
-      "teamId": "lsu",
-      "headline": "Lamar Brown returns to practice after leg injury",
-      "summary": "The five-star signee missed Thursday's practice with a leg injury but returned Friday with no signs of trouble. LSU holds a closed scrimmage in Tiger Stadium on Saturday.",
-      "date": "2026-08-21",
-      "source": "Louisiana Sports",
-      "url": "https://www.louisianasports.net/2026/08/21/lsu-fall-camp-report-august-21/lsu-sports/"
     }
   ]
 }
