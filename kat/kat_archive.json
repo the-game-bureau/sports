@@ -7,6 +7,24 @@
   },
   "items": [
     {
+      "id": "4f44409afcac",
+      "teamId": "saints",
+      "headline": "Carolina beats the Saints 52-35",
+      "summary": "The Saints lost Sunday in Charlotte, and that loss means they cannot make the playoffs this season. Spencer Rattler threw for 327 yards and two touchdowns and ran for two more, the best day of his career, but Carolina scored seven touchdowns.",
+      "date": "2026-12-13",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/spencer-rattler-s-career-day-not-enough-as-saints-fall-to-panthers-are-eliminated-from-playoffs"
+    },
+    {
+      "id": "30361f048d8b",
+      "teamId": "lsu",
+      "headline": "Deuce Geralds is named the best freshman in the SEC",
+      "summary": "The writers who cover the league picked the LSU defensive lineman on Thursday. He started all twelve games, made 38 tackles and had six sacks, the most by any first-year player in the country, and he is the first LSU player given the honor since 1995.",
+      "date": "2026-12-10",
+      "source": "LSU Athletics",
+      "url": "https://lsusports.net/news/2026/12/10/six-football-tigers-among-ap-all-sec-teams-geralds-top-freshman"
+    },
+    {
       "id": "8cc64d628a7b",
       "teamId": "saints",
       "headline": "Cameron Jordan says the Saints let the city down",
@@ -4487,24 +4505,6 @@
       "date": "2026-08-21",
       "source": "Crescent City Sports",
       "url": "https://crescentcitysports.com/tulanes-tchienchou-named-to-2026-chuck-bednarik-award-watch-list/"
-    },
-    {
-      "id": "915bc1d10da3",
-      "teamId": "saints",
-      "headline": "NFL fines Saints $500,000 for practice fights",
-      "summary": "The Saints and Cowboys were each fined after multiple fights broke out during their joint practice in Oxnard on Tuesday. It is one of the largest fines the NFL has issued for a joint practice.",
-      "date": "2026-08-21",
-      "source": "NFL.com",
-      "url": "https://www.nfl.com/news/nfl-fines-cowboys-saints-500k-each-for-unsportsmanlike-behavior-at-joint-practice"
-    },
-    {
-      "id": "db1418b3f2d7",
-      "teamId": "lsu",
-      "headline": "LSU adds Notre Dame pass rusher",
-      "summary": "Defensive end Junior Tuihalamaka picked LSU on Friday after a Louisiana court ruling gave him one more year to play. He appeared in 54 games at Notre Dame, including the national championship game.",
-      "date": "2026-08-21",
-      "source": "Sports Illustrated",
-      "url": "https://www.si.com/college/lsu/football/lsu-tigers-land-surprise-commitment-from-notre-dame-transfer"
     }
   ]
 }

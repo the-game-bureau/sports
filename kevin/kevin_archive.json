@@ -7,6 +7,24 @@
   },
   "items": [
     {
+      "id": "4f44409afcac",
+      "teamId": "saints",
+      "headline": "Carolina beats the Saints 52-35",
+      "summary": "The Saints lost Sunday in Charlotte, and that loss means they cannot make the playoffs this season. Spencer Rattler threw for 327 yards and two touchdowns and ran for two more, the best day of his career, but Carolina scored seven touchdowns.",
+      "date": "2026-12-13",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/spencer-rattler-s-career-day-not-enough-as-saints-fall-to-panthers-are-eliminated-from-playoffs"
+    },
+    {
+      "id": "30361f048d8b",
+      "teamId": "lsu",
+      "headline": "Deuce Geralds is named the best freshman in the SEC",
+      "summary": "The writers who cover the league picked the LSU defensive lineman on Thursday. He started all twelve games, made 38 tackles and had six sacks, the most by any first-year player in the country, and he is the first LSU player given the honor since 1995.",
+      "date": "2026-12-10",
+      "source": "LSU Athletics",
+      "url": "https://lsusports.net/news/2026/12/10/six-football-tigers-among-ap-all-sec-teams-geralds-top-freshman"
+    },
+    {
       "id": "8cc64d628a7b",
       "teamId": "saints",
       "headline": "Cameron Jordan says the Saints let the city down",
@@ -4487,24 +4505,6 @@
       "date": "2026-08-27",
       "source": "CBS Sports",
       "url": "https://www.cbssports.com/college-football/news/texas-judge-sec-former-pro-athletes/"
-    },
-    {
-      "id": "544844f2b051",
-      "teamId": "lsu",
-      "headline": "SEC will suspend coaches who sign pro players",
-      "summary": "A school that adds a former pro player now loses its head coach for half a season and pays a large fine. The 15 other SEC schools voted for the penalties and LSU did not vote.",
-      "date": "2026-08-27",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/49734134/sources-sec-suspend-head-coaches-add-pro-players"
-    },
-    {
-      "id": "b9682dcfdbdb",
-      "teamId": "saints",
-      "headline": "Three kickers still fighting for the Saints job",
-      "summary": "Tanner Brown made all eight of his field goal tries at Wednesday's practice, while Charlie Smyth and Daniel Carlson each missed one. Coach Kellen Moore says he wants to see them kick in Friday's game at Dallas before he picks one.",
-      "date": "2026-08-27",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/several-saints-prepare-to-make-a-final-case-for-roster-spots-in-the-preseason-finale"
     }
   ]
 }

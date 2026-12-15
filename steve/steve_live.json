@@ -198,6 +198,15 @@
       },
       "news": [
         {
+          "id": "9edf1cb986f8",
+          "teamId": "saints",
+          "headline": "Three Saints are near the top in Pro Bowl voting",
+          "summary": "Fans have Chase Young fourth among all defensive ends and Carl Granderson seventh, the team said Tuesday. Barion Brown is ninth among kick returners. Fan voting closes on December 25.",
+          "date": "2026-12-15",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/chase-young-carl-granderson-barion-brown-rankings-2027-pro-bowl-voting-second-return"
+        },
+        {
           "id": "039b3e6f493c",
           "teamId": "saints",
           "headline": "Cameron Jordan is up for a sportsmanship award",
@@ -214,15 +223,6 @@
           "date": "2026-12-14",
           "source": "NBC Sports",
           "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-rule-out-tyler-shough-for-week-15"
-        },
-        {
-          "id": "4f44409afcac",
-          "teamId": "saints",
-          "headline": "Carolina beats the Saints 52-35",
-          "summary": "The Saints lost Sunday in Charlotte, and that loss means they cannot make the playoffs this season. Spencer Rattler threw for 327 yards and two touchdowns and ran for two more, the best day of his career, but Carolina scored seven touchdowns.",
-          "date": "2026-12-13",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/spencer-rattler-s-career-day-not-enough-as-saints-fall-to-panthers-are-eliminated-from-playoffs"
         }
       ]
     },
@@ -247,6 +247,15 @@
       },
       "news": [
         {
+          "id": "8dfa2538ae82",
+          "teamId": "iup",
+          "headline": "Four IUP players honored for their schoolwork",
+          "summary": "Ellie Rauch, Charlotte Potvin, Jessica Neiman and Delaney Concannon were picked Tuesday for an academic all-district team that honors good grades and good play. Each of the four has a grade average above 3.8.",
+          "date": "2026-12-15",
+          "source": "IUP Athletics",
+          "url": "https://iupathletics.com/news/2026/12/15/womens-volleyball-four-iup-volleyball-standouts-earn-csc-academic-all-district-honors.aspx"
+        },
+        {
           "id": "04b25db28118",
           "teamId": "iup",
           "headline": "Peyton Belcher finishes the season with 34 kills",
@@ -260,15 +269,6 @@
           "teamId": "iup",
           "headline": "Peyton Belcher had 2 kills in the Elite Eight",
           "summary": "Peyton came off the bench Thursday afternoon in Kansas City and had 2 kills on 6 swings with no errors, plus a dig. She played one of the three sets.",
-          "date": "2026-12-03",
-          "source": "Wayne State Athletics box score",
-          "url": "https://wscwildcats.com/boxscore.aspx?id=6576"
-        },
-        {
-          "id": "5ec841658dc5",
-          "teamId": "iup",
-          "headline": "Wayne State ends IUP's season in the Elite Eight",
-          "summary": "IUP lost in three sets Thursday afternoon in Kansas City, 25-21, 25-20 and 25-23. Jessica Neiman had 13 kills, and the Crimson Hawks finish the year with twenty-six wins and seven losses.",
           "date": "2026-12-03",
           "source": "Wayne State Athletics box score",
           "url": "https://wscwildcats.com/boxscore.aspx?id=6576"

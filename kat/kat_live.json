@@ -30,6 +30,15 @@
       },
       "news": [
         {
+          "id": "9edf1cb986f8",
+          "teamId": "saints",
+          "headline": "Three Saints are near the top in Pro Bowl voting",
+          "summary": "Fans have Chase Young fourth among all defensive ends and Carl Granderson seventh, the team said Tuesday. Barion Brown is ninth among kick returners. Fan voting closes on December 25.",
+          "date": "2026-12-15",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/chase-young-carl-granderson-barion-brown-rankings-2027-pro-bowl-voting-second-return"
+        },
+        {
           "id": "039b3e6f493c",
           "teamId": "saints",
           "headline": "Cameron Jordan is up for a sportsmanship award",
@@ -46,15 +55,6 @@
           "date": "2026-12-14",
           "source": "NBC Sports",
           "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-rule-out-tyler-shough-for-week-15"
-        },
-        {
-          "id": "4f44409afcac",
-          "teamId": "saints",
-          "headline": "Carolina beats the Saints 52-35",
-          "summary": "The Saints lost Sunday in Charlotte, and that loss means they cannot make the playoffs this season. Spencer Rattler threw for 327 yards and two touchdowns and ran for two more, the best day of his career, but Carolina scored seven touchdowns.",
-          "date": "2026-12-13",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/spencer-rattler-s-career-day-not-enough-as-saints-fall-to-panthers-are-eliminated-from-playoffs"
         }
       ]
     },
@@ -142,6 +142,15 @@
       },
       "news": [
         {
+          "id": "9e68a79c7330",
+          "teamId": "lsu",
+          "headline": "Backup quarterback Landen Clark is leaving LSU",
+          "summary": "Clark said Monday he is transferring after one season at LSU. He played in nine games behind Sam Leavitt and ran for four touchdowns.",
+          "date": "2026-12-14",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/college/lsu/football/lsu-qb-landen-clark-announces-transfer-portal-decision"
+        },
+        {
           "id": "78458c16995b",
           "teamId": "lsu",
           "headline": "Trey'Dez Green is leaving LSU for the NFL",
@@ -158,15 +167,6 @@
           "date": "2026-12-11",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/college-football/articles/charlie-weis-jr-leaves-lsu-111918727.html"
-        },
-        {
-          "id": "30361f048d8b",
-          "teamId": "lsu",
-          "headline": "Deuce Geralds is named the best freshman in the SEC",
-          "summary": "The writers who cover the league picked the LSU defensive lineman on Thursday. He started all twelve games, made 38 tackles and had six sacks, the most by any first-year player in the country, and he is the first LSU player given the honor since 1995.",
-          "date": "2026-12-10",
-          "source": "LSU Athletics",
-          "url": "https://lsusports.net/news/2026/12/10/six-football-tigers-among-ap-all-sec-teams-geralds-top-freshman"
         }
       ]
     },
