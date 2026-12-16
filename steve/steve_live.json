@@ -86,6 +86,15 @@
       },
       "news": [
         {
+          "id": "78cc5b359bbf",
+          "teamId": "florida",
+          "headline": "Florida's schedule for next season is out",
+          "summary": "The conference gave out the dates on Wednesday. Florida opens at home against South Alabama on August 28, plays Georgia in Tampa on October 30, and finishes at home against Florida State on November 27.",
+          "date": "2026-12-16",
+          "source": "Southeastern Conference",
+          "url": "https://www.secsports.com/news/2026/12/sec-releases-2027-football-schedule"
+        },
+        {
           "id": "36821b944d24",
           "teamId": "florida",
           "headline": "Jadan Baugh makes a national All-America team",
@@ -102,15 +111,6 @@
           "date": "2026-12-12",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/college-football/articles/florida-wr-tj-abrams-plans-193033624.html"
-        },
-        {
-          "id": "18c3f6e9d4ed",
-          "teamId": "florida",
-          "headline": "Sumrall says the bowl game was an easy yes",
-          "summary": "Coach Jon Sumrall said playing Nebraska close to home on New Year's Eve was an easy choice for his team. A win would give Florida nine wins in a season for the first time since 2019.",
-          "date": "2026-12-11",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/florida-hc-reveals-why-bowl-130004104.html"
         }
       ]
     },
@@ -142,6 +142,15 @@
       },
       "news": [
         {
+          "id": "96dd1467fa7a",
+          "teamId": "texas",
+          "headline": "Texas's schedule for next season is out",
+          "summary": "The conference gave out the dates on Wednesday. Texas opens at home against New Mexico State on August 28, hosts Michigan on September 4, and plays Oklahoma in Dallas on October 9.",
+          "date": "2026-12-16",
+          "source": "Southeastern Conference",
+          "url": "https://www.secsports.com/news/2026/12/sec-releases-2027-football-schedule"
+        },
+        {
           "id": "0596f95a427b",
           "teamId": "texas",
           "headline": "Arch Manning says his shoulder is fine",
@@ -158,15 +167,6 @@
           "date": "2026-12-11",
           "source": "Texas Athletics",
           "url": "https://texassports.com/news/2026/12/11/no-5-footballs-mcdonald-wins-2026-paycom-jim-thorpe-award"
-        },
-        {
-          "id": "6c6d51829b3d",
-          "teamId": "texas",
-          "headline": "Three Longhorns make a national All-America team",
-          "summary": "Three Texas players were put on the Walter Camp first team All-America squad on Friday. Pass rusher Colin Simmons was one of them.",
-          "date": "2026-12-11",
-          "source": "Texas Athletics",
-          "url": "https://texassports.com/news/2026/12/11/no-5-football-trio-named-to-walter-camp-first-team-all-americans"
         }
       ]
     },
@@ -198,6 +198,15 @@
       },
       "news": [
         {
+          "id": "ab8dcbffc00c",
+          "teamId": "saints",
+          "headline": "Saints add running back Jaydon Blue to the practice squad",
+          "summary": "New Orleans signed Jaydon Blue on Wednesday and put him on the practice squad. Dallas drafted him in 2025, and he played in four games for Philadelphia this season.",
+          "date": "2026-12-16",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/saints-sign-former-cowboys-rb-120000694.html"
+        },
+        {
           "id": "9edf1cb986f8",
           "teamId": "saints",
           "headline": "Three Saints are near the top in Pro Bowl voting",
@@ -214,15 +223,6 @@
           "date": "2026-12-14",
           "source": "New Orleans Saints",
           "url": "https://www.neworleanssaints.com/news/cameron-jordan-named-one-of-eight-finalists-for-art-rooney-sportsmanship-award"
-        },
-        {
-          "id": "f132a92c6b07",
-          "teamId": "saints",
-          "headline": "Tyler Shough is out, so Rattler starts again",
-          "summary": "Coach Kellen Moore said Monday that quarterback Tyler Shough will not play Sunday at Tampa Bay. Spencer Rattler starts again, and receiver Barion Brown is out too.",
-          "date": "2026-12-14",
-          "source": "NBC Sports",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-rule-out-tyler-shough-for-week-15"
         }
       ]
     },
@@ -296,6 +296,15 @@
       },
       "news": [
         {
+          "id": "db34058c69b5",
+          "teamId": "yankees",
+          "headline": "Yankees sign pitcher Eli Morgan to a minor league deal",
+          "summary": "The Yankees signed the 30-year-old relief pitcher on Wednesday and sent him to their top minor league team in Scranton. No team can sign a big league player during the shutdown, but minor league deals are still allowed.",
+          "date": "2026-12-16",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mlb/articles/yankees-sign-ex-guardians-reliever-194315802.html"
+        },
+        {
           "id": "b76abe362f48",
           "teamId": "yankees",
           "headline": "Yankees trade for two young players",
@@ -312,14 +321,6 @@
           "date": "2026-12-11",
           "source": "CBS Sports",
           "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/"
-        },
-        {
-          "id": "3f22d5708c7b",
-          "headline": "Baseball owners and players meet for the first time",
-          "summary": "The two sides sat down in New York on Thursday, eight days after the owners locked the players out. They still do not agree on putting a limit on what teams can spend, and they will talk again on December 17.",
-          "date": "2026-12-10",
-          "source": "Yardbarker",
-          "url": "https://www.yardbarker.com/mlb/articles/mlb_and_players_union_meet_for_first_time_since_lockout/s1_13549_44696581"
         }
       ]
     },

@@ -7,6 +7,42 @@
   },
   "items": [
     {
+      "id": "f132a92c6b07",
+      "teamId": "saints",
+      "headline": "Tyler Shough is out, so Rattler starts again",
+      "summary": "Coach Kellen Moore said Monday that quarterback Tyler Shough will not play Sunday at Tampa Bay. Spencer Rattler starts again, and receiver Barion Brown is out too.",
+      "date": "2026-12-14",
+      "source": "NBC Sports",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-rule-out-tyler-shough-for-week-15"
+    },
+    {
+      "id": "18c3f6e9d4ed",
+      "teamId": "florida",
+      "headline": "Sumrall says the bowl game was an easy yes",
+      "summary": "Coach Jon Sumrall said playing Nebraska close to home on New Year's Eve was an easy choice for his team. A win would give Florida nine wins in a season for the first time since 2019.",
+      "date": "2026-12-11",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/florida-hc-reveals-why-bowl-130004104.html"
+    },
+    {
+      "id": "6c6d51829b3d",
+      "teamId": "texas",
+      "headline": "Three Longhorns make a national All-America team",
+      "summary": "Three Texas players were put on the Walter Camp first team All-America squad on Friday. Pass rusher Colin Simmons was one of them.",
+      "date": "2026-12-11",
+      "source": "Texas Athletics",
+      "url": "https://texassports.com/news/2026/12/11/no-5-football-trio-named-to-walter-camp-first-team-all-americans"
+    },
+    {
+      "id": "3f22d5708c7b",
+      "headline": "Baseball owners and players meet for the first time",
+      "summary": "The two sides sat down in New York on Thursday, eight days after the owners locked the players out. They still do not agree on putting a limit on what teams can spend, and they will talk again on December 17.",
+      "date": "2026-12-10",
+      "source": "Yardbarker",
+      "url": "https://www.yardbarker.com/mlb/articles/mlb_and_players_union_meet_for_first_time_since_lockout/s1_13549_44696581",
+      "teamId": "yankees"
+    },
+    {
       "id": "dbffb8de3eeb",
       "teamId": "florida",
       "headline": "Lincoln Anderson makes the all-freshman team",
@@ -4469,42 +4505,6 @@
       "date": "2026-09-17",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/injury-report-baltimore-ravens-vs-new-orleans-saints-2026-nfl-week-2-thursday"
-    },
-    {
-      "id": "d2e56917eb4a",
-      "teamId": "florida",
-      "headline": "Florida will wait on Eric Singleton for Saturday",
-      "summary": "Florida listed receiver Eric Singleton as questionable on Wednesday for the game at Auburn, the school he played for last season. He hurt his ankle on September 5 and will dress and try to play, and lineman Emmanuel Oyebadejo is questionable too.",
-      "date": "2026-09-16",
-      "source": "The Independent Florida Alligator",
-      "url": "https://www.alligator.org/article/2026/09/florida-injury-report-auburn"
-    },
-    {
-      "id": "aa19a36b8c7e",
-      "teamId": "yankees",
-      "headline": "Clarke Schmidt pitches for the first time in 14 months",
-      "summary": "The Yankees brought the pitcher back Wednesday, about 14 months after elbow surgery. He came into the game at Minnesota in the seventh inning and struck out two, and infielder Oswaldo Cabrera was dropped from the roster to make room.",
-      "date": "2026-09-16",
-      "source": "MLB.com",
-      "url": "https://www.mlb.com/news/clarke-schmidt-activated-oswaldo-cabrera-designated-for-assignment"
-    },
-    {
-      "id": "cdc70c471a37",
-      "teamId": "yankees",
-      "headline": "Yankees lose in 13 innings at Minnesota",
-      "summary": "New York led three different times Wednesday and could not hold any of them, and the Twins won 5-4 on a single by Victor Caratini in the 13th inning. Anthony Volpe had two hits and two runs batted in, and the Yankees are now 88-64.",
-      "date": "2026-09-16",
-      "source": "Bronx Pinstripes",
-      "url": "https://bronxpinstripes.com/articles/2026-09-16-yankees-vs-twins-recap"
-    },
-    {
-      "id": "54f545901971",
-      "teamId": "yankees",
-      "headline": "Aaron Judge comes out of Wednesday's game early",
-      "summary": "The Yankees pinch-hit for Judge in the sixth inning at Minnesota because his lower right leg was tight. He struck out in both of his at-bats, and he has been back in the lineup for about a week after a broken rib.",
-      "date": "2026-09-16",
-      "source": "Associated Press",
-      "url": "https://lethbridgeherald.com/sports/national-sports/2026/09/16/yankees-pull-aaron-judge-for-a-pinch-hitter-in-the-6th-against-twins-because-of-lower-leg-tightness/"
     }
   ]
 }

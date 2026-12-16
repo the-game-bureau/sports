@@ -7,6 +7,33 @@
   },
   "items": [
     {
+      "id": "f132a92c6b07",
+      "teamId": "saints",
+      "headline": "Tyler Shough is out, so Rattler starts again",
+      "summary": "Coach Kellen Moore said Monday that quarterback Tyler Shough will not play Sunday at Tampa Bay. Spencer Rattler starts again, and receiver Barion Brown is out too.",
+      "date": "2026-12-14",
+      "source": "NBC Sports",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-rule-out-tyler-shough-for-week-15"
+    },
+    {
+      "id": "18c3f6e9d4ed",
+      "teamId": "florida",
+      "headline": "Sumrall says the bowl game was an easy yes",
+      "summary": "Coach Jon Sumrall said playing Nebraska close to home on New Year's Eve was an easy choice for his team. A win would give Florida nine wins in a season for the first time since 2019.",
+      "date": "2026-12-11",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/florida-hc-reveals-why-bowl-130004104.html"
+    },
+    {
+      "id": "9e68a79c7330",
+      "teamId": "lsu",
+      "headline": "Backup quarterback Landen Clark is leaving LSU",
+      "summary": "Clark said Monday he is transferring after one season at LSU. He played in nine games behind Sam Leavitt and ran for four touchdowns.",
+      "date": "2026-12-14",
+      "source": "Sports Illustrated",
+      "url": "https://www.si.com/college/lsu/football/lsu-qb-landen-clark-announces-transfer-portal-decision"
+    },
+    {
       "id": "78458c16995b",
       "teamId": "lsu",
       "headline": "Trey'Dez Green is leaving LSU for the NFL",
@@ -4478,33 +4505,6 @@
       "date": "2026-08-22",
       "source": "Louisiana Sports",
       "url": "https://www.louisianasports.net/2026/08/22/lsu-scrimmage-report-leavitt-shines-durham-explodes/lsu-sports/"
-    },
-    {
-      "id": "a093c92b231d",
-      "teamId": "lsu",
-      "headline": "Clemson lineman suspended before LSU opener",
-      "summary": "Clemson defensive tackle Vic Burley was arrested early Saturday and charged with disorderly conduct. Coach Dabo Swinney suspended him from the team, and LSU opens against Clemson on September 5.",
-      "date": "2026-08-22",
-      "source": "Louisiana Sports",
-      "url": "https://www.louisianasports.net/2026/08/22/clemson-dt-arrested-and-suspended/lsu-sports/"
-    },
-    {
-      "id": "ea986e02b664",
-      "teamId": "saints",
-      "headline": "Three Saints hurt in loss to Rams",
-      "summary": "Running back Devin Neal hurt a hamstring and tight end Moliki Matavao hurt a knee in the first half. Lineman Torricelli Simpkins left the game with a concussion.",
-      "date": "2026-08-22",
-      "source": "Louisiana Sports",
-      "url": "https://www.louisianasports.net/2026/08/22/rams-shut-out-saints-in-second-preseason-game/saints-football/"
-    },
-    {
-      "id": "610d46216cdd",
-      "teamId": "saints",
-      "headline": "Rams shut out Saints 34-0",
-      "summary": "The Saints did not score in Saturday's preseason game at Los Angeles. They gave the ball away three times, were called for 12 penalties, and missed their only field goal try.",
-      "date": "2026-08-22",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/2026-nfl-preseason-week-2-los-angeles-rams-vs-new-orleans-saints-game-recap"
     }
   ]
 }

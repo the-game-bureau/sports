@@ -30,6 +30,15 @@
       },
       "news": [
         {
+          "id": "ab8dcbffc00c",
+          "teamId": "saints",
+          "headline": "Saints add running back Jaydon Blue to the practice squad",
+          "summary": "New Orleans signed Jaydon Blue on Wednesday and put him on the practice squad. Dallas drafted him in 2025, and he played in four games for Philadelphia this season.",
+          "date": "2026-12-16",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/saints-sign-former-cowboys-rb-120000694.html"
+        },
+        {
           "id": "9edf1cb986f8",
           "teamId": "saints",
           "headline": "Three Saints are near the top in Pro Bowl voting",
@@ -46,15 +55,6 @@
           "date": "2026-12-14",
           "source": "New Orleans Saints",
           "url": "https://www.neworleanssaints.com/news/cameron-jordan-named-one-of-eight-finalists-for-art-rooney-sportsmanship-award"
-        },
-        {
-          "id": "f132a92c6b07",
-          "teamId": "saints",
-          "headline": "Tyler Shough is out, so Rattler starts again",
-          "summary": "Coach Kellen Moore said Monday that quarterback Tyler Shough will not play Sunday at Tampa Bay. Spencer Rattler starts again, and receiver Barion Brown is out too.",
-          "date": "2026-12-14",
-          "source": "NBC Sports",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-rule-out-tyler-shough-for-week-15"
         }
       ]
     },
@@ -86,6 +86,15 @@
       },
       "news": [
         {
+          "id": "78cc5b359bbf",
+          "teamId": "florida",
+          "headline": "Florida's schedule for next season is out",
+          "summary": "The conference gave out the dates on Wednesday. Florida opens at home against South Alabama on August 28, plays Georgia in Tampa on October 30, and finishes at home against Florida State on November 27.",
+          "date": "2026-12-16",
+          "source": "Southeastern Conference",
+          "url": "https://www.secsports.com/news/2026/12/sec-releases-2027-football-schedule"
+        },
+        {
           "id": "36821b944d24",
           "teamId": "florida",
           "headline": "Jadan Baugh makes a national All-America team",
@@ -102,15 +111,6 @@
           "date": "2026-12-12",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/college-football/articles/florida-wr-tj-abrams-plans-193033624.html"
-        },
-        {
-          "id": "18c3f6e9d4ed",
-          "teamId": "florida",
-          "headline": "Sumrall says the bowl game was an easy yes",
-          "summary": "Coach Jon Sumrall said playing Nebraska close to home on New Year's Eve was an easy choice for his team. A win would give Florida nine wins in a season for the first time since 2019.",
-          "date": "2026-12-11",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/florida-hc-reveals-why-bowl-130004104.html"
         }
       ]
     },
@@ -142,6 +142,15 @@
       },
       "news": [
         {
+          "id": "85c55b33b542",
+          "teamId": "lsu",
+          "headline": "LSU's schedule for next season is out",
+          "summary": "The conference gave out the dates on Wednesday. LSU opens at home against Northwestern State on August 28, plays Houston in Houston on September 4, and goes to Florida on October 2.",
+          "date": "2026-12-16",
+          "source": "LSU Athletics",
+          "url": "https://lsusports.net/news/2026/12/16/sec-announces-playing-dates-for-2027-football-schedule/"
+        },
+        {
           "id": "5ab2b154b7db",
           "teamId": "lsu",
           "headline": "Two LSU players make another All-America team",
@@ -158,15 +167,6 @@
           "date": "2026-12-15",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/college-football/articles/lsu-rb-harlem-berry-enter-214343435.html"
-        },
-        {
-          "id": "9e68a79c7330",
-          "teamId": "lsu",
-          "headline": "Backup quarterback Landen Clark is leaving LSU",
-          "summary": "Clark said Monday he is transferring after one season at LSU. He played in nine games behind Sam Leavitt and ran for four touchdowns.",
-          "date": "2026-12-14",
-          "source": "Sports Illustrated",
-          "url": "https://www.si.com/college/lsu/football/lsu-qb-landen-clark-announces-transfer-portal-decision"
         }
       ]
     },

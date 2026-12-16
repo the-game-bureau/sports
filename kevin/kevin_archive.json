@@ -7,6 +7,33 @@
   },
   "items": [
     {
+      "id": "f132a92c6b07",
+      "teamId": "saints",
+      "headline": "Tyler Shough is out, so Rattler starts again",
+      "summary": "Coach Kellen Moore said Monday that quarterback Tyler Shough will not play Sunday at Tampa Bay. Spencer Rattler starts again, and receiver Barion Brown is out too.",
+      "date": "2026-12-14",
+      "source": "NBC Sports",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-rule-out-tyler-shough-for-week-15"
+    },
+    {
+      "id": "18c3f6e9d4ed",
+      "teamId": "florida",
+      "headline": "Sumrall says the bowl game was an easy yes",
+      "summary": "Coach Jon Sumrall said playing Nebraska close to home on New Year's Eve was an easy choice for his team. A win would give Florida nine wins in a season for the first time since 2019.",
+      "date": "2026-12-11",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/florida-hc-reveals-why-bowl-130004104.html"
+    },
+    {
+      "id": "9e68a79c7330",
+      "teamId": "lsu",
+      "headline": "Backup quarterback Landen Clark is leaving LSU",
+      "summary": "Clark said Monday he is transferring after one season at LSU. He played in nine games behind Sam Leavitt and ran for four touchdowns.",
+      "date": "2026-12-14",
+      "source": "Sports Illustrated",
+      "url": "https://www.si.com/college/lsu/football/lsu-qb-landen-clark-announces-transfer-portal-decision"
+    },
+    {
       "id": "78458c16995b",
       "teamId": "lsu",
       "headline": "Trey'Dez Green is leaving LSU for the NFL",
@@ -4478,33 +4505,6 @@
       "date": "2026-08-29",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/new-orleans-saints-clean-up-play-in-preseason-finale-prepare-for-roster-cut-sunday"
-    },
-    {
-      "id": "56119d52ac6b",
-      "teamId": "saints",
-      "headline": "Saints let go of 10 players before Sunday's deadline",
-      "summary": "The Saints released 10 players late Saturday, including receivers Bub Means and Ronnie Bell. The team has to be down to 53 players by 5 p.m. Sunday, so more cuts are still coming.",
-      "date": "2026-08-29",
-      "source": "Fox 8 New Orleans",
-      "url": "https://www.fox8live.com/2026/08/30/saints-waive-10-players-ahead-roster-cutdown-deadline/"
-    },
-    {
-      "id": "b74a17b5ff0c",
-      "teamId": "florida",
-      "headline": "Sumrall says Florida will not add former pro players",
-      "summary": "Coach Jon Sumrall said Friday that his roster is full and he is not signing anyone who has played pro football. He said that once a player goes pro, that ship has sailed.",
-      "date": "2026-08-28",
-      "source": "Saturday Down South",
-      "url": "https://www.saturdaydownsouth.com/news/college-football/jon-sumrall-says-florida-not-looking-to-add-any-ex-pros-to-2026-roster/"
-    },
-    {
-      "id": "87cd6f88ee95",
-      "teamId": "lsu",
-      "headline": "Louisiana judge blocks the SEC from punishing LSU",
-      "summary": "A judge signed an order Friday that stops the SEC from fining schools or suspending coaches who play former pro players. Two players who left NFL camps plan to join LSU.",
-      "date": "2026-08-28",
-      "source": "WBRZ",
-      "url": "https://www.wbrz.com/news/report-sec-commissioner-greg-sankey-can-t-sanction-teams-using-players-with-nfl-ties-judge-rules"
     }
   ]
 }
