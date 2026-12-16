@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links and leagues live in kevin.json and are never touched.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "teams": {
     "saints": {
       "record": "3-10",
@@ -74,7 +74,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Florida has its bowl game. The Gators play Nebraska in the ReliaQuest Bowl in Tampa, Florida, on Thursday, December 31, at eleven o'clock in the morning on ESPN. Florida won eight games and lost four and has won its last three. Nebraska won seven and lost five. Quarterback Aaron Philo has been cleared to practice, and coach Jon Sumrall says he expects Philo to start. If Florida wins, it will have nine wins in a season for the first time since 2019."
+        "note": "Florida has its bowl game. The Gators play Nebraska in the ReliaQuest Bowl in Tampa, Florida, on Thursday, December 31, at eleven o'clock in the morning on ESPN. Florida won eight games and lost four and has won its last three. Nebraska won seven and lost five. Quarterback Aaron Philo has been cleared to practice, and coach Jon Sumrall says he expects Philo to start. If Florida wins, it will have nine wins in a season for the first time since 2019. Running back Jadan Baugh was picked on Monday for a national All-America team."
       },
       "lastGame": {
         "result": "W",
@@ -85,6 +85,15 @@
         "utc": "2026-11-27T20:30Z"
       },
       "news": [
+        {
+          "id": "36821b944d24",
+          "teamId": "florida",
+          "headline": "Jadan Baugh makes a national All-America team",
+          "summary": "The Associated Press put the Florida running back on its third team on Monday. He ran for 1,057 yards this season and scored 17 touchdowns on the ground, more than anyone else in the league.",
+          "date": "2026-12-14",
+          "source": "Florida Gators",
+          "url": "https://floridagators.com/news/2026/12/14/football-baugh-tabbed-ap-third-team-all-american"
+        },
         {
           "id": "e87c93b6b9c9",
           "teamId": "florida",
@@ -102,15 +111,6 @@
           "date": "2026-12-11",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/college-football/articles/florida-hc-reveals-why-bowl-130004104.html"
-        },
-        {
-          "id": "dbffb8de3eeb",
-          "teamId": "florida",
-          "headline": "Lincoln Anderson makes the all-freshman team",
-          "summary": "The Florida freshman was picked for the league's all-freshman team. He is the long snapper, the player who snaps the ball back on punts and field goals.",
-          "date": "2026-12-10",
-          "source": "Florida Gators",
-          "url": "https://floridagators.com/news/2026/12/10/football-lincoln-anderson-earns-nod-to-freshman-all-sec-team"
         }
       ]
     },
@@ -130,7 +130,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "LSU has its bowl game. The Tigers play Iowa State in the Liberty Bowl in Memphis, Tennessee, on Saturday, January 2, at half past six in the evening on Channel 26. LSU won seven games and lost five, and Iowa State won six and lost six. It is Lane Kiffin's first bowl game as LSU's coach and the first time LSU has played in this bowl since 1985. Charlie Weis Jr., who ran LSU's offense this season, is leaving to take the same job at Alabama. Tight end Trey'Dez Green is going to the NFL and is expected to sit this game out."
+        "note": "LSU has its bowl game. The Tigers play Iowa State in the Liberty Bowl in Memphis, Tennessee, on Saturday, January 2, at half past six in the evening on Channel 26. LSU won seven games and lost five, and Iowa State won six and lost six. It is Lane Kiffin's first bowl game as LSU's coach and the first time LSU has played in this bowl since 1985. Charlie Weis Jr., who ran LSU's offense this season, is leaving to take the same job at Alabama. Tight end Trey'Dez Green is going to the NFL and is expected to sit this game out. Running back Harlem Berry said Tuesday that he is leaving to look for another school."
       },
       "lastGame": {
         "result": "W",
@@ -142,6 +142,24 @@
       },
       "news": [
         {
+          "id": "5ab2b154b7db",
+          "teamId": "lsu",
+          "headline": "Two LSU players make another All-America team",
+          "summary": "Pass rusher Princewill Umanmielen and safety Ty Benefield were picked Tuesday for the football writers' second team. Umanmielen led the Tigers with nine and a half sacks, and Benefield led them with three interceptions.",
+          "date": "2026-12-15",
+          "source": "LSU Athletics",
+          "url": "https://lsusports.net/news/2026/12/15/two-tigers-earn-fwaa-all-america-honors"
+        },
+        {
+          "id": "9272a0810a1a",
+          "teamId": "lsu",
+          "headline": "Running back Harlem Berry is leaving LSU",
+          "summary": "Berry said Tuesday he is going to look for another school after two years with the Tigers. He ran for 202 yards this season, when he fell behind two other running backs on the team.",
+          "date": "2026-12-15",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/lsu-rb-harlem-berry-enter-214343435.html"
+        },
+        {
           "id": "9e68a79c7330",
           "teamId": "lsu",
           "headline": "Backup quarterback Landen Clark is leaving LSU",
@@ -149,24 +167,6 @@
           "date": "2026-12-14",
           "source": "Sports Illustrated",
           "url": "https://www.si.com/college/lsu/football/lsu-qb-landen-clark-announces-transfer-portal-decision"
-        },
-        {
-          "id": "78458c16995b",
-          "teamId": "lsu",
-          "headline": "Trey'Dez Green is leaving LSU for the NFL",
-          "summary": "Green said Friday he will go to the NFL instead of playing another year at LSU. He caught 47 passes for 569 yards and four touchdowns in eight games this season, and he is expected to sit out the Liberty Bowl.",
-          "date": "2026-12-11",
-          "source": "Pro Football Rumors",
-          "url": "https://www.profootballrumors.com/2026/12/lsu-te-treydez-green-declares-for-draft"
-        },
-        {
-          "id": "741cb9bc29ab",
-          "teamId": "lsu",
-          "headline": "Alabama hires LSU's offensive coach away",
-          "summary": "Charlie Weis Jr., who ran LSU's offense this season, is leaving to take the same job at Alabama after one year in Baton Rouge. Lane Kiffin now has to find someone new to run the offense.",
-          "date": "2026-12-11",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/charlie-weis-jr-leaves-lsu-111918727.html"
         }
       ]
     },

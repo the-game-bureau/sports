@@ -2,10 +2,37 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "The Game Bureau",
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "78458c16995b",
+      "teamId": "lsu",
+      "headline": "Trey'Dez Green is leaving LSU for the NFL",
+      "summary": "Green said Friday he will go to the NFL instead of playing another year at LSU. He caught 47 passes for 569 yards and four touchdowns in eight games this season, and he is expected to sit out the Liberty Bowl.",
+      "date": "2026-12-11",
+      "source": "Pro Football Rumors",
+      "url": "https://www.profootballrumors.com/2026/12/lsu-te-treydez-green-declares-for-draft"
+    },
+    {
+      "id": "741cb9bc29ab",
+      "teamId": "lsu",
+      "headline": "Alabama hires LSU's offensive coach away",
+      "summary": "Charlie Weis Jr., who ran LSU's offense this season, is leaving to take the same job at Alabama after one year in Baton Rouge. Lane Kiffin now has to find someone new to run the offense.",
+      "date": "2026-12-11",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/charlie-weis-jr-leaves-lsu-111918727.html"
+    },
+    {
+      "id": "dbffb8de3eeb",
+      "teamId": "florida",
+      "headline": "Lincoln Anderson makes the all-freshman team",
+      "summary": "The Florida freshman was picked for the league's all-freshman team. He is the long snapper, the player who snaps the ball back on punts and field goals.",
+      "date": "2026-12-10",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/10/football-lincoln-anderson-earns-nod-to-freshman-all-sec-team"
+    },
     {
       "id": "4f44409afcac",
       "teamId": "saints",
@@ -4478,33 +4505,6 @@
       "date": "2026-08-28",
       "source": "WBRZ",
       "url": "https://www.wbrz.com/news/report-sec-commissioner-greg-sankey-can-t-sanction-teams-using-players-with-nfl-ties-judge-rules"
-    },
-    {
-      "id": "0358e97f18e2",
-      "teamId": "saints",
-      "headline": "Saints beat Cowboys 27-24 on a last-minute kick",
-      "summary": "Daniel Carlson made a 53-yard field goal with under a minute left Friday night in Arlington. All three kickers competing for the job kicked in the game, which closed out the preseason.",
-      "date": "2026-08-28",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/recap?gameId=401874048"
-    },
-    {
-      "id": "d64e78e94363",
-      "teamId": "tulane",
-      "headline": "Tulane practices on grass to get ready for Duke",
-      "summary": "The Green Wave held their last tune-up practice Friday at the Saints facility so they could work on a real grass field. Duke's stadium has grass, and Tulane opens there on September 5.",
-      "date": "2026-08-28",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/tulane-football-ends-mock-week-180057689.html"
-    },
-    {
-      "id": "4fb24a9f8f82",
-      "teamId": "lsu",
-      "headline": "Judge puts the SEC's new player rule on hold",
-      "summary": "A judge in Texas ruled Thursday that the SEC cannot enforce its new ban on former pro players joining college teams. LSU has two former pro players who want to play there this season.",
-      "date": "2026-08-27",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/texas-judge-sec-former-pro-athletes/"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in steve.json and are never touched.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "teams": {
     "tulane": {
       "record": "6-6",
@@ -74,7 +74,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Florida has its bowl game. The Gators play Nebraska in the ReliaQuest Bowl in Tampa, Florida, on Thursday, December 31, at eleven o'clock in the morning on ESPN. Florida won eight games and lost four and has won its last three. Nebraska won seven and lost five. Quarterback Aaron Philo has been cleared to practice, and coach Jon Sumrall says he expects Philo to start. If Florida wins, it will have nine wins in a season for the first time since 2019."
+        "note": "Florida has its bowl game. The Gators play Nebraska in the ReliaQuest Bowl in Tampa, Florida, on Thursday, December 31, at eleven o'clock in the morning on ESPN. Florida won eight games and lost four and has won its last three. Nebraska won seven and lost five. Quarterback Aaron Philo has been cleared to practice, and coach Jon Sumrall says he expects Philo to start. If Florida wins, it will have nine wins in a season for the first time since 2019. Running back Jadan Baugh was picked on Monday for a national All-America team."
       },
       "lastGame": {
         "result": "W",
@@ -85,6 +85,15 @@
         "utc": "2026-11-27T20:30Z"
       },
       "news": [
+        {
+          "id": "36821b944d24",
+          "teamId": "florida",
+          "headline": "Jadan Baugh makes a national All-America team",
+          "summary": "The Associated Press put the Florida running back on its third team on Monday. He ran for 1,057 yards this season and scored 17 touchdowns on the ground, more than anyone else in the league.",
+          "date": "2026-12-14",
+          "source": "Florida Gators",
+          "url": "https://floridagators.com/news/2026/12/14/football-baugh-tabbed-ap-third-team-all-american"
+        },
         {
           "id": "e87c93b6b9c9",
           "teamId": "florida",
@@ -102,15 +111,6 @@
           "date": "2026-12-11",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/college-football/articles/florida-hc-reveals-why-bowl-130004104.html"
-        },
-        {
-          "id": "dbffb8de3eeb",
-          "teamId": "florida",
-          "headline": "Lincoln Anderson makes the all-freshman team",
-          "summary": "The Florida freshman was picked for the league's all-freshman team. He is the long snapper, the player who snaps the ball back on punts and field goals.",
-          "date": "2026-12-10",
-          "source": "Florida Gators",
-          "url": "https://floridagators.com/news/2026/12/10/football-lincoln-anderson-earns-nod-to-freshman-all-sec-team"
         }
       ]
     },

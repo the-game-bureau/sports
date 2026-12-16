@@ -2,10 +2,19 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "dbffb8de3eeb",
+      "teamId": "florida",
+      "headline": "Lincoln Anderson makes the all-freshman team",
+      "summary": "The Florida freshman was picked for the league's all-freshman team. He is the long snapper, the player who snaps the ball back on punts and field goals.",
+      "date": "2026-12-10",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/10/football-lincoln-anderson-earns-nod-to-freshman-all-sec-team"
+    },
     {
       "id": "4f44409afcac",
       "teamId": "saints",
@@ -4496,15 +4505,6 @@
       "date": "2026-09-16",
       "source": "Associated Press",
       "url": "https://lethbridgeherald.com/sports/national-sports/2026/09/16/yankees-pull-aaron-judge-for-a-pinch-hitter-in-the-6th-against-twins-because-of-lower-leg-tightness/"
-    },
-    {
-      "id": "2a6b30f73010",
-      "teamId": "saints",
-      "headline": "Alvin Kamara takes a full practice on Wednesday",
-      "summary": "Kamara did all of Wednesday's practice for the first time since he hurt his knee in August. Cameron Jordan was back on the field too and did part of the work, three days before the Saints play at Baltimore.",
-      "date": "2026-09-16",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/injury-report-baltimore-ravens-vs-new-orleans-saints-2026-nfl-week-2-wednesday"
     }
   ]
 }
