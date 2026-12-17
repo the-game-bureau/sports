@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links and leagues live in kevin.json and are never touched.",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "teams": {
     "saints": {
       "record": "3-10",
@@ -18,7 +18,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play at Tampa Bay on Sunday, December 20, at noon our time, on Channel 8. New Orleans has won three games and lost ten and has lost five in a row. Carolina beat the Saints 52-35 on Sunday, and that loss means New Orleans cannot reach the playoffs this season. Spencer Rattler threw for 327 yards in that game, the most he has ever thrown for, and Chris Olave caught seven passes for 146 yards. Tampa Bay has won five games and lost eight. Tyler Shough is still hurt and will not play, so Spencer Rattler starts again."
+        "note": "The Saints play at Tampa Bay on Sunday, December 20, at noon our time, on Channel 8. New Orleans has won three games and lost ten and has lost five in a row. Carolina beat the Saints 52-35 on Sunday, and that loss means New Orleans cannot reach the playoffs this season. Spencer Rattler threw for 327 yards in that game, the most he has ever thrown for, and Chris Olave caught seven passes for 146 yards. Tampa Bay has won five games and lost eight. Tyler Shough is still hurt and will not play, so Spencer Rattler starts again. Receiver Barion Brown hurt his knee and will not play either."
       },
       "lastGame": {
         "result": "L",
@@ -29,6 +29,15 @@
         "utc": "2026-12-13T18:00Z"
       },
       "news": [
+        {
+          "id": "ef5c682ef8a2",
+          "teamId": "saints",
+          "headline": "Pete Werner misses practice with a sore hamstring",
+          "summary": "The starting linebacker hurt his hamstring at Carolina on Sunday and did not practice Wednesday. The other starting linebacker, Kaden Elliss, has a sore hamstring too and did only part of practice.",
+          "date": "2026-12-16",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-wednesday"
+        },
         {
           "id": "ab8dcbffc00c",
           "teamId": "saints",
@@ -46,15 +55,6 @@
           "date": "2026-12-15",
           "source": "New Orleans Saints",
           "url": "https://www.neworleanssaints.com/news/chase-young-carl-granderson-barion-brown-rankings-2027-pro-bowl-voting-second-return"
-        },
-        {
-          "id": "039b3e6f493c",
-          "teamId": "saints",
-          "headline": "Cameron Jordan is up for a sportsmanship award",
-          "summary": "The NFL picked Cameron Jordan on Monday as one of eight finalists for its sportsmanship award. The other players in the league vote for the winner, and the winner gets $25,000 to give to a charity he picks.",
-          "date": "2026-12-14",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/cameron-jordan-named-one-of-eight-finalists-for-art-rooney-sportsmanship-award"
         }
       ]
     },
@@ -130,7 +130,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "LSU has its bowl game. The Tigers play Iowa State in the Liberty Bowl in Memphis, Tennessee, on Saturday, January 2, at half past six in the evening on Channel 26. LSU won seven games and lost five, and Iowa State won six and lost six. It is Lane Kiffin's first bowl game as LSU's coach and the first time LSU has played in this bowl since 1985. Charlie Weis Jr., who ran LSU's offense this season, is leaving to take the same job at Alabama. Tight end Trey'Dez Green is going to the NFL and is expected to sit this game out. Running back Harlem Berry said Tuesday that he is leaving to look for another school."
+        "note": "LSU has its bowl game. The Tigers play Iowa State in the Liberty Bowl in Memphis, Tennessee, on Saturday, January 2, at half past six in the evening on Channel 26. LSU won seven games and lost five, and Iowa State won six and lost six. It is Lane Kiffin's first bowl game as LSU's coach and the first time LSU has played in this bowl since 1985. Charlie Weis Jr., who ran LSU's offense this season, is leaving to take the same job at Alabama. Tight end Trey'Dez Green is going to the NFL and is expected to sit this game out. Running back Harlem Berry said Tuesday that he is leaving to look for another school. Quarterback Sam Leavitt practiced on Tuesday and is expected to play."
       },
       "lastGame": {
         "result": "W",
@@ -141,6 +141,15 @@
         "utc": "2026-11-28T17:45Z"
       },
       "news": [
+        {
+          "id": "12c362932591",
+          "teamId": "lsu",
+          "headline": "Sam Leavitt is practicing for the bowl game",
+          "summary": "LSU said quarterback Sam Leavitt took part in the team's first bowl practice on Tuesday. He is expected to play against Iowa State in Memphis on January 2.",
+          "date": "2026-12-16",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/lsu-qb-sam-leavitt-expected-005353925.html"
+        },
         {
           "id": "85c55b33b542",
           "teamId": "lsu",
@@ -158,15 +167,6 @@
           "date": "2026-12-15",
           "source": "LSU Athletics",
           "url": "https://lsusports.net/news/2026/12/15/two-tigers-earn-fwaa-all-america-honors"
-        },
-        {
-          "id": "9272a0810a1a",
-          "teamId": "lsu",
-          "headline": "Running back Harlem Berry is leaving LSU",
-          "summary": "Berry said Tuesday he is going to look for another school after two years with the Tigers. He ran for 202 yards this season, when he fell behind two other running backs on the team.",
-          "date": "2026-12-15",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/lsu-rb-harlem-berry-enter-214343435.html"
         }
       ]
     },

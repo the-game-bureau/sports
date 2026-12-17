@@ -2,10 +2,19 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-16",
+    "updated": "2026-12-17",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "039b3e6f493c",
+      "teamId": "saints",
+      "headline": "Cameron Jordan is up for a sportsmanship award",
+      "summary": "The NFL picked Cameron Jordan on Monday as one of eight finalists for its sportsmanship award. The other players in the league vote for the winner, and the winner gets $25,000 to give to a charity he picks.",
+      "date": "2026-12-14",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/cameron-jordan-named-one-of-eight-finalists-for-art-rooney-sportsmanship-award"
+    },
     {
       "id": "f132a92c6b07",
       "teamId": "saints",
@@ -4496,15 +4505,6 @@
       "date": "2026-09-17",
       "source": "Canal Street Chronicles",
       "url": "https://www.canalstreetchronicles.com/new-orleans-saints-news/114908/saints-sign-long-snapper-scott-daly-to-practice-squad"
-    },
-    {
-      "id": "102701879e20",
-      "teamId": "saints",
-      "headline": "Chris Olave turns up on the injury report",
-      "summary": "Receiver Chris Olave and pass rusher Chase Young were added to Thursday's injury report, Olave with a hamstring and Young with a calf, and both did part of practice. Alvin Kamara did all of practice for a second day in a row, three days before the Saints play at Baltimore.",
-      "date": "2026-09-17",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/injury-report-baltimore-ravens-vs-new-orleans-saints-2026-nfl-week-2-thursday"
     }
   ]
 }

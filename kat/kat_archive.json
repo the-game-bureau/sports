@@ -2,10 +2,28 @@
   "meta": {
     "title": "Older Stories",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-16",
+    "updated": "2026-12-17",
     "note": "Stories that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "9272a0810a1a",
+      "teamId": "lsu",
+      "headline": "Running back Harlem Berry is leaving LSU",
+      "summary": "Berry said Tuesday he is going to look for another school after two years with the Tigers. He ran for 202 yards this season, when he fell behind two other running backs on the team.",
+      "date": "2026-12-15",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/lsu-rb-harlem-berry-enter-214343435.html"
+    },
+    {
+      "id": "039b3e6f493c",
+      "teamId": "saints",
+      "headline": "Cameron Jordan is up for a sportsmanship award",
+      "summary": "The NFL picked Cameron Jordan on Monday as one of eight finalists for its sportsmanship award. The other players in the league vote for the winner, and the winner gets $25,000 to give to a charity he picks.",
+      "date": "2026-12-14",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/cameron-jordan-named-one-of-eight-finalists-for-art-rooney-sportsmanship-award"
+    },
     {
       "id": "f132a92c6b07",
       "teamId": "saints",
@@ -4487,24 +4505,6 @@
       "date": "2026-08-23",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/morning-break-takeaways-from-saints-rams-christen-miller-makes-early-impact-new-orleans-news-headlines-8-23-2026"
-    },
-    {
-      "id": "0ed2ee917188",
-      "teamId": "tulane",
-      "headline": "Two quarterbacks lead the way in last scrimmage",
-      "summary": "Kadin Semonza and Zeon Chriss-Gremillion took most of the first-team snaps in Tulane's final scrimmage on Saturday at Yulman Stadium. Coach Will Hall said he will name his starting quarterback on Monday.",
-      "date": "2026-08-22",
-      "source": "Sports Illustrated",
-      "url": "https://www.si.com/college/tulane/news/tulane-s-energetic-scrimmage-brings-looming-qb-announcement-01m0n3kr0f67"
-    },
-    {
-      "id": "76168a2794c1",
-      "teamId": "lsu",
-      "headline": "Durham breaks two long runs in LSU scrimmage",
-      "summary": "Running back Caden Durham ripped off two runs of more than 70 yards in LSU's last scrimmage on Saturday in Tiger Stadium. Kicker Scott Starzyk made three field goals from beyond 50 yards, the longest from 58.",
-      "date": "2026-08-22",
-      "source": "Louisiana Sports",
-      "url": "https://www.louisianasports.net/2026/08/22/lsu-scrimmage-report-leavitt-shines-durham-explodes/lsu-sports/"
     }
   ]
 }

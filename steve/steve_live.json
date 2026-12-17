@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in steve.json and are never touched.",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "teams": {
     "tulane": {
       "record": "6-6",
@@ -186,7 +186,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play at Tampa Bay on Sunday, December 20, at noon our time, on Channel 8. New Orleans has won three games and lost ten and has lost five in a row. Carolina beat the Saints 52-35 on Sunday, and that loss means New Orleans cannot reach the playoffs this season. Spencer Rattler threw for 327 yards in that game, the most he has ever thrown for, and Chris Olave caught seven passes for 146 yards. Tampa Bay has won five games and lost eight. Tyler Shough is still hurt and will not play, so Spencer Rattler starts again."
+        "note": "The Saints play at Tampa Bay on Sunday, December 20, at noon our time, on Channel 8. New Orleans has won three games and lost ten and has lost five in a row. Carolina beat the Saints 52-35 on Sunday, and that loss means New Orleans cannot reach the playoffs this season. Spencer Rattler threw for 327 yards in that game, the most he has ever thrown for, and Chris Olave caught seven passes for 146 yards. Tampa Bay has won five games and lost eight. Tyler Shough is still hurt and will not play, so Spencer Rattler starts again. Receiver Barion Brown hurt his knee and will not play either."
       },
       "lastGame": {
         "result": "L",
@@ -197,6 +197,15 @@
         "utc": "2026-12-13T18:00Z"
       },
       "news": [
+        {
+          "id": "ef5c682ef8a2",
+          "teamId": "saints",
+          "headline": "Pete Werner misses practice with a sore hamstring",
+          "summary": "The starting linebacker hurt his hamstring at Carolina on Sunday and did not practice Wednesday. The other starting linebacker, Kaden Elliss, has a sore hamstring too and did only part of practice.",
+          "date": "2026-12-16",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-wednesday"
+        },
         {
           "id": "ab8dcbffc00c",
           "teamId": "saints",
@@ -214,15 +223,6 @@
           "date": "2026-12-15",
           "source": "New Orleans Saints",
           "url": "https://www.neworleanssaints.com/news/chase-young-carl-granderson-barion-brown-rankings-2027-pro-bowl-voting-second-return"
-        },
-        {
-          "id": "039b3e6f493c",
-          "teamId": "saints",
-          "headline": "Cameron Jordan is up for a sportsmanship award",
-          "summary": "The NFL picked Cameron Jordan on Monday as one of eight finalists for its sportsmanship award. The other players in the league vote for the winner, and the winner gets $25,000 to give to a charity he picks.",
-          "date": "2026-12-14",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/cameron-jordan-named-one-of-eight-finalists-for-art-rooney-sportsmanship-award"
         }
       ]
     },
@@ -247,15 +247,6 @@
       },
       "news": [
         {
-          "id": "8dfa2538ae82",
-          "teamId": "iup",
-          "headline": "Four IUP players honored for their schoolwork",
-          "summary": "Ellie Rauch, Charlotte Potvin, Jessica Neiman and Delaney Concannon were picked Tuesday for an academic all-district team that honors good grades and good play. Each of the four has a grade average above 3.8.",
-          "date": "2026-12-15",
-          "source": "IUP Athletics",
-          "url": "https://iupathletics.com/news/2026/12/15/womens-volleyball-four-iup-volleyball-standouts-earn-csc-academic-all-district-honors.aspx"
-        },
-        {
           "id": "04b25db28118",
           "teamId": "iup",
           "headline": "Peyton Belcher finishes the season with 34 kills",
@@ -272,6 +263,15 @@
           "date": "2026-12-03",
           "source": "Wayne State Athletics box score",
           "url": "https://wscwildcats.com/boxscore.aspx?id=6576"
+        },
+        {
+          "id": "8dfa2538ae82",
+          "teamId": "iup",
+          "headline": "Four IUP players honored for their schoolwork",
+          "summary": "Ellie Rauch, Charlotte Potvin, Jessica Neiman and Delaney Concannon were picked Tuesday for an academic all-district team that honors good grades and good play. Each of the four has a grade average above 3.8.",
+          "date": "2026-12-15",
+          "source": "IUP Athletics",
+          "url": "https://iupathletics.com/news/2026/12/15/womens-volleyball-four-iup-volleyball-standouts-earn-csc-academic-all-district-honors.aspx"
         }
       ]
     },
