@@ -7,6 +7,24 @@
   },
   "items": [
     {
+      "id": "9edf1cb986f8",
+      "teamId": "saints",
+      "headline": "Three Saints are near the top in Pro Bowl voting",
+      "summary": "Fans have Chase Young fourth among all defensive ends and Carl Granderson seventh, the team said Tuesday. Barion Brown is ninth among kick returners. Fan voting closes on December 25.",
+      "date": "2026-12-15",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/chase-young-carl-granderson-barion-brown-rankings-2027-pro-bowl-voting-second-return"
+    },
+    {
+      "id": "5ab2b154b7db",
+      "teamId": "lsu",
+      "headline": "Two LSU players make another All-America team",
+      "summary": "Pass rusher Princewill Umanmielen and safety Ty Benefield were picked Tuesday for the football writers' second team. Umanmielen led the Tigers with nine and a half sacks, and Benefield led them with three interceptions.",
+      "date": "2026-12-15",
+      "source": "LSU Athletics",
+      "url": "https://lsusports.net/news/2026/12/15/two-tigers-earn-fwaa-all-america-honors"
+    },
+    {
       "id": "9272a0810a1a",
       "teamId": "lsu",
       "headline": "Running back Harlem Berry is leaving LSU",
@@ -4487,24 +4505,6 @@
       "date": "2026-08-24",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/daniel-carlson-zamir-white-saints-roster-moves-training-camp-august-24-2026"
-    },
-    {
-      "id": "5080a5bc4775",
-      "teamId": "lsu",
-      "headline": "Browns cut tight end who plans to join LSU",
-      "summary": "Cleveland waived Dae'Quan Wright, who has agreed to play for LSU this season if he clears waivers. He played for coach Lane Kiffin at Ole Miss and won another year of college eligibility in court.",
-      "date": "2026-08-23",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/49705433/agents-daequan-wright-waived-browns-set-join-lsu"
-    },
-    {
-      "id": "a67cc0da76af",
-      "teamId": "saints",
-      "headline": "Rookie Christen Miller stands out in loss to Rams",
-      "summary": "The second-round pick made three run stops on only eight run-defense snaps in his first preseason game. He was one of the few bright spots in a 34-0 loss.",
-      "date": "2026-08-23",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/morning-break-takeaways-from-saints-rams-christen-miller-makes-early-impact-new-orleans-news-headlines-8-23-2026"
     }
   ]
 }

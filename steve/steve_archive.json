@@ -7,6 +7,33 @@
   },
   "items": [
     {
+      "id": "9edf1cb986f8",
+      "teamId": "saints",
+      "headline": "Three Saints are near the top in Pro Bowl voting",
+      "summary": "Fans have Chase Young fourth among all defensive ends and Carl Granderson seventh, the team said Tuesday. Barion Brown is ninth among kick returners. Fan voting closes on December 25.",
+      "date": "2026-12-15",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/chase-young-carl-granderson-barion-brown-rankings-2027-pro-bowl-voting-second-return"
+    },
+    {
+      "id": "8c7df19d88d1",
+      "teamId": "texas",
+      "headline": "Jelani McDonald wins the Jim Thorpe Award",
+      "summary": "The Texas safety was named the best defensive back in the country on Friday night. He is the fourth Longhorn to win the award, more than any other school has had.",
+      "date": "2026-12-11",
+      "source": "Texas Athletics",
+      "url": "https://texassports.com/news/2026/12/11/no-5-footballs-mcdonald-wins-2026-paycom-jim-thorpe-award"
+    },
+    {
+      "id": "e1ec3bd7a654",
+      "teamId": "yankees",
+      "headline": "Players say no to a shorter season",
+      "summary": "The owners offered to cut the season from 162 games to 154 and make the first playoff round longer, but only if the players accepted a limit on what teams can spend. The players said no, so the shutdown goes on.",
+      "date": "2026-12-11",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/"
+    },
+    {
       "id": "039b3e6f493c",
       "teamId": "saints",
       "headline": "Cameron Jordan is up for a sportsmanship award",
@@ -4478,33 +4505,6 @@
       "date": "2026-09-17",
       "source": "Associated Press",
       "url": "https://www.wral.com/news/ap/15a8c-back-to-no-1-and-back-to-the-field-for-arch-manning-and-texas-longhorns-against-utsa/"
-    },
-    {
-      "id": "c6d04aa4d3fa",
-      "teamId": "saints",
-      "headline": "Alvin Kamara says he will play Sunday",
-      "summary": "Kamara hurt his knee in August and was told it would take about six weeks. He practiced in full two days in a row and said Thursday that he feels good and is playing at Baltimore.",
-      "date": "2026-09-17",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/running-back-alvin-kamara-ready-to-make-season-debut-for-new-orleans-saints"
-    },
-    {
-      "id": "46ac50bfc5c8",
-      "teamId": "yankees",
-      "headline": "Aaron Judge says his leg is nothing serious",
-      "summary": "Judge said the tightness in his lower right leg is a small thing that comes with getting back up to speed, and he does not expect to need any tests. He came out of Wednesday's game at Minnesota in the sixth inning as a precaution.",
-      "date": "2026-09-17",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/yankees-news-aaron-judge-expects-090000439.html"
-    },
-    {
-      "id": "4e900be37d60",
-      "teamId": "saints",
-      "headline": "Saints sign a new man to snap on kicks",
-      "summary": "Zach Wood, who snaps the ball on field goals and punts, strained his calf and is expected to be out about a month. The Saints tried out three snappers Thursday and signed Scott Daly, who has played 76 games for Detroit and Chicago.",
-      "date": "2026-09-17",
-      "source": "Canal Street Chronicles",
-      "url": "https://www.canalstreetchronicles.com/new-orleans-saints-news/114908/saints-sign-long-snapper-scott-daly-to-practice-squad"
     }
   ]
 }

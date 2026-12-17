@@ -130,7 +130,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Texas is in the national playoff. The Longhorns are the fifth team of twelve, and they play at home in Austin against Boise State on Saturday, December 19, at half past two in the afternoon on TNT. Texas has won ten games and lost three. Boise State won eleven games and lost two and is the Pac-12 champion. Wake Forest passed Texas for the fourth spot on Sunday, so the Longhorns play this first-round game instead of getting a week off. If Texas wins, it plays Wake Forest in the Rose Bowl on New Year's Day. Arch Manning landed hard on his throwing shoulder in the Georgia game and was seen wearing a sling. On Monday he said he feels fine, and coach Steve Sarkisian said he looked really good at practice."
+        "note": "Texas is in the national playoff. The Longhorns are the fifth team of twelve, and they play at home in Austin against Boise State on Saturday, December 19, at half past two in the afternoon on TNT. Texas has won ten games and lost three. Boise State won eleven games and lost two and is the Pac-12 champion. Wake Forest passed Texas for the fourth spot on Sunday, so the Longhorns play this first-round game instead of getting a week off. If Texas wins, it plays Wake Forest in the Rose Bowl on New Year's Day. Arch Manning landed hard on his throwing shoulder in the Georgia game and was seen wearing a sling. On Monday he said he feels fine, and coach Steve Sarkisian said he looked really good at practice. Texas said Wednesday night that six players will not play on Saturday, including running back Hollywood Smothers. Arch Manning is not on that list."
       },
       "lastGame": {
         "result": "L",
@@ -141,6 +141,15 @@
         "utc": "2026-12-05T21:00Z"
       },
       "news": [
+        {
+          "id": "14bb79d11552",
+          "teamId": "texas",
+          "headline": "Texas rules out six players for Saturday",
+          "summary": "Texas said Wednesday night that six players will not play against Boise State, including running back Hollywood Smothers. Arch Manning is not on the list, so the quarterback is set to play.",
+          "date": "2026-12-16",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/college/texas/football/6-texas-players-ruled-out-for-cfp-first-round-vs-boise-state"
+        },
         {
           "id": "96dd1467fa7a",
           "teamId": "texas",
@@ -158,15 +167,6 @@
           "date": "2026-12-14",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/college-football/articles/texas-qb-arch-manning-m-200923272.html"
-        },
-        {
-          "id": "8c7df19d88d1",
-          "teamId": "texas",
-          "headline": "Jelani McDonald wins the Jim Thorpe Award",
-          "summary": "The Texas safety was named the best defensive back in the country on Friday night. He is the fourth Longhorn to win the award, more than any other school has had.",
-          "date": "2026-12-11",
-          "source": "Texas Athletics",
-          "url": "https://texassports.com/news/2026/12/11/no-5-footballs-mcdonald-wins-2026-paycom-jim-thorpe-award"
         }
       ]
     },
@@ -186,7 +186,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play at Tampa Bay on Sunday, December 20, at noon our time, on Channel 8. New Orleans has won three games and lost ten and has lost five in a row. Carolina beat the Saints 52-35 on Sunday, and that loss means New Orleans cannot reach the playoffs this season. Spencer Rattler threw for 327 yards in that game, the most he has ever thrown for, and Chris Olave caught seven passes for 146 yards. Tampa Bay has won five games and lost eight. Tyler Shough is still hurt and will not play, so Spencer Rattler starts again. Receiver Barion Brown hurt his knee and will not play either."
+        "note": "The Saints play at Tampa Bay on Sunday, December 20, at noon our time, on Channel 8. New Orleans has won three games and lost ten and has lost five in a row. Carolina beat the Saints 52-35 on Sunday, and that loss means New Orleans cannot reach the playoffs this season. Spencer Rattler threw for 327 yards in that game, the most he has ever thrown for, and Chris Olave caught seven passes for 146 yards. Tampa Bay has won five games and lost eight. Tyler Shough is still hurt and will not play, so Spencer Rattler starts again. Receiver Barion Brown hurt his knee and will not play either. Alvin Kamara did not practice Wednesday or Thursday. Tampa Bay's leading runner, Bucky Irving, has been away from his team all week and did not practice either."
       },
       "lastGame": {
         "result": "L",
@@ -197,6 +197,15 @@
         "utc": "2026-12-13T18:00Z"
       },
       "news": [
+        {
+          "id": "e172c32131b6",
+          "teamId": "saints",
+          "headline": "Alvin Kamara sits out practice again Thursday",
+          "summary": "Alvin Kamara did not practice Wednesday or Thursday. The Saints put him down for rest and an illness, and he was one of seven players who sat out Thursday.",
+          "date": "2026-12-17",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-thursday"
+        },
         {
           "id": "ef5c682ef8a2",
           "teamId": "saints",
@@ -214,15 +223,6 @@
           "date": "2026-12-16",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/nfl/articles/saints-sign-former-cowboys-rb-120000694.html"
-        },
-        {
-          "id": "9edf1cb986f8",
-          "teamId": "saints",
-          "headline": "Three Saints are near the top in Pro Bowl voting",
-          "summary": "Fans have Chase Young fourth among all defensive ends and Carl Granderson seventh, the team said Tuesday. Barion Brown is ninth among kick returners. Fan voting closes on December 25.",
-          "date": "2026-12-15",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/chase-young-carl-granderson-barion-brown-rankings-2027-pro-bowl-voting-second-return"
         }
       ]
     },
@@ -285,7 +285,7 @@
         "time": "12:35 PM",
         "venue": "Yankee Stadium",
         "city": "Bronx, NY",
-        "note": "Baseball is finished until the spring. The Yankees open the new season at home against Toronto on Thursday, March 25, at twenty-five to one in the afternoon. No channel has been announced yet. Just before the shutdown the Yankees signed Luis Arraez to play second base. One more thing: the owners and the players did not agree on a new deal, so the owners locked the players out just after midnight Wednesday morning. Until the two sides settle it, no team can sign or trade anybody. The two sides met in New York on Thursday for the first time since the lockout started. They did not agree, and they will talk again on December 17. The players turned down the owners' offer of a 154-game season because it came with a limit on team spending. On Monday the Yankees traded for two young minor league players from San Francisco; those trades are still allowed."
+        "note": "Baseball is finished until the spring. The Yankees open the new season at home against Toronto on Thursday, March 25, at twenty-five to one in the afternoon. No channel has been announced yet. Just before the shutdown the Yankees signed Luis Arraez to play second base. One more thing: the owners and the players did not agree on a new deal, so the owners locked the players out just after midnight Wednesday morning. Until the two sides settle it, no team can sign or trade anybody from the big leagues. They met again on Thursday and talked about sports betting and trades, but not about the limit on team spending that is keeping them apart. That was their last meeting of the year, and they will not sit down together again until January. The players had already turned down the owners' offer of a 154-game season because it came with a spending limit. On Monday the Yankees traded for two young minor league players from San Francisco; those trades are still allowed."
       },
       "lastGame": {
         "result": "L",
@@ -295,6 +295,15 @@
         "date": "2026-10-07"
       },
       "news": [
+        {
+          "id": "4bed2d58dbbd",
+          "teamId": "yankees",
+          "headline": "Baseball talks end for the year with no deal",
+          "summary": "The owners and the players met again on Thursday and talked about sports betting and trades, but not about the limit on team spending that is keeping them apart. It was their last meeting of the year, and they will not sit down together again until January.",
+          "date": "2026-12-17",
+          "source": "Associated Press",
+          "url": "https://sports.yahoo.com/mlb/articles/mlb-union-talk-again-no-201942685.html"
+        },
         {
           "id": "db34058c69b5",
           "teamId": "yankees",
@@ -312,15 +321,6 @@
           "date": "2026-12-14",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/mlb/articles/yankees-acquire-two-players-giants-144709276.html"
-        },
-        {
-          "id": "e1ec3bd7a654",
-          "teamId": "yankees",
-          "headline": "Players say no to a shorter season",
-          "summary": "The owners offered to cut the season from 162 games to 154 and make the first playoff round longer, but only if the players accepted a limit on what teams can spend. The players said no, so the shutdown goes on.",
-          "date": "2026-12-11",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/"
         }
       ]
     },

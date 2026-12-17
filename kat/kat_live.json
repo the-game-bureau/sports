@@ -18,7 +18,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play at Tampa Bay on Sunday, December 20, at noon our time, on Channel 8. New Orleans has won three games and lost ten and has lost five in a row. Carolina beat the Saints 52-35 on Sunday, and that loss means New Orleans cannot reach the playoffs this season. Spencer Rattler threw for 327 yards in that game, the most he has ever thrown for, and Chris Olave caught seven passes for 146 yards. Tampa Bay has won five games and lost eight. Tyler Shough is still hurt and will not play, so Spencer Rattler starts again. Receiver Barion Brown hurt his knee and will not play either."
+        "note": "The Saints play at Tampa Bay on Sunday, December 20, at noon our time, on Channel 8. New Orleans has won three games and lost ten and has lost five in a row. Carolina beat the Saints 52-35 on Sunday, and that loss means New Orleans cannot reach the playoffs this season. Spencer Rattler threw for 327 yards in that game, the most he has ever thrown for, and Chris Olave caught seven passes for 146 yards. Tampa Bay has won five games and lost eight. Tyler Shough is still hurt and will not play, so Spencer Rattler starts again. Receiver Barion Brown hurt his knee and will not play either. Alvin Kamara did not practice Wednesday or Thursday. Tampa Bay's leading runner, Bucky Irving, has been away from his team all week and did not practice either."
       },
       "lastGame": {
         "result": "L",
@@ -29,6 +29,15 @@
         "utc": "2026-12-13T18:00Z"
       },
       "news": [
+        {
+          "id": "e172c32131b6",
+          "teamId": "saints",
+          "headline": "Alvin Kamara sits out practice again Thursday",
+          "summary": "Alvin Kamara did not practice Wednesday or Thursday. The Saints put him down for rest and an illness, and he was one of seven players who sat out Thursday.",
+          "date": "2026-12-17",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-thursday"
+        },
         {
           "id": "ef5c682ef8a2",
           "teamId": "saints",
@@ -46,15 +55,6 @@
           "date": "2026-12-16",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/nfl/articles/saints-sign-former-cowboys-rb-120000694.html"
-        },
-        {
-          "id": "9edf1cb986f8",
-          "teamId": "saints",
-          "headline": "Three Saints are near the top in Pro Bowl voting",
-          "summary": "Fans have Chase Young fourth among all defensive ends and Carl Granderson seventh, the team said Tuesday. Barion Brown is ninth among kick returners. Fan voting closes on December 25.",
-          "date": "2026-12-15",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/chase-young-carl-granderson-barion-brown-rankings-2027-pro-bowl-voting-second-return"
         }
       ]
     },
@@ -130,7 +130,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "LSU has its bowl game. The Tigers play Iowa State in the Liberty Bowl in Memphis, Tennessee, on Saturday, January 2, at half past six in the evening on Channel 26. LSU won seven games and lost five, and Iowa State won six and lost six. It is Lane Kiffin's first bowl game as LSU's coach and the first time LSU has played in this bowl since 1985. Charlie Weis Jr., who ran LSU's offense this season, is leaving to take the same job at Alabama. Tight end Trey'Dez Green is going to the NFL and is expected to sit this game out. Running back Harlem Berry said Tuesday that he is leaving to look for another school. Quarterback Sam Leavitt practiced on Tuesday and is expected to play."
+        "note": "LSU has its bowl game. The Tigers play Iowa State in the Liberty Bowl in Memphis, Tennessee, on Saturday, January 2, at half past six in the evening on Channel 26. LSU won seven games and lost five, and Iowa State won six and lost six. It is Lane Kiffin's first bowl game as LSU's coach and the first time LSU has played in this bowl since 1985. Charlie Weis Jr., who ran LSU's offense this season, is leaving to take the same job at Alabama. Tight end Trey'Dez Green is going to the NFL and is expected to sit this game out. Running back Harlem Berry said Tuesday that he is leaving to look for another school. Quarterback Sam Leavitt practiced on Tuesday and is expected to play. Lane Kiffin hired Daniel Da Prato on Wednesday to coach LSU's kicking teams."
       },
       "lastGame": {
         "result": "W",
@@ -141,6 +141,15 @@
         "utc": "2026-11-28T17:45Z"
       },
       "news": [
+        {
+          "id": "536ed1eeee41",
+          "teamId": "lsu",
+          "headline": "LSU hires Daniel Da Prato to coach special teams",
+          "summary": "LSU said Wednesday that Daniel Da Prato will run its kicking and punting teams. He had the same job at Minnesota this season and has been a special teams coach for thirteen years.",
+          "date": "2026-12-16",
+          "source": "LSU Athletics",
+          "url": "https://lsusports.net/news/2026/12/16/daniel-da-prato-named-footballs-special-teams-coordinator"
+        },
         {
           "id": "12c362932591",
           "teamId": "lsu",
@@ -158,15 +167,6 @@
           "date": "2026-12-16",
           "source": "LSU Athletics",
           "url": "https://lsusports.net/news/2026/12/16/sec-announces-playing-dates-for-2027-football-schedule/"
-        },
-        {
-          "id": "5ab2b154b7db",
-          "teamId": "lsu",
-          "headline": "Two LSU players make another All-America team",
-          "summary": "Pass rusher Princewill Umanmielen and safety Ty Benefield were picked Tuesday for the football writers' second team. Umanmielen led the Tigers with nine and a half sacks, and Benefield led them with three interceptions.",
-          "date": "2026-12-15",
-          "source": "LSU Athletics",
-          "url": "https://lsusports.net/news/2026/12/15/two-tigers-earn-fwaa-all-america-honors"
         }
       ]
     },
