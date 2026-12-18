@@ -7,6 +7,24 @@
   },
   "items": [
     {
+      "id": "36821b944d24",
+      "teamId": "florida",
+      "headline": "Jadan Baugh makes a national All-America team",
+      "summary": "The Associated Press put the Florida running back on its third team on Monday. He ran for 1,057 yards this season and scored 17 touchdowns on the ground, more than anyone else in the league.",
+      "date": "2026-12-14",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/14/football-baugh-tabbed-ap-third-team-all-american"
+    },
+    {
+      "id": "ef5c682ef8a2",
+      "teamId": "saints",
+      "headline": "Pete Werner misses practice with a sore hamstring",
+      "summary": "The starting linebacker hurt his hamstring at Carolina on Sunday and did not practice Wednesday. The other starting linebacker, Kaden Elliss, has a sore hamstring too and did only part of practice.",
+      "date": "2026-12-16",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-wednesday"
+    },
+    {
       "id": "e87c93b6b9c9",
       "teamId": "florida",
       "headline": "Receiver TJ Abrams is leaving Florida",
@@ -4487,24 +4505,6 @@
       "date": "2026-09-18",
       "source": "Yahoo Sports",
       "url": "https://sports.yahoo.com/articles/yankees-ride-five-run-first-043933215.html"
-    },
-    {
-      "id": "d2222d2fd13a",
-      "teamId": "saints",
-      "headline": "Zach Wood goes on injured reserve",
-      "summary": "The Saints put Zach Wood, who snaps the ball on field goals and punts, on injured reserve Friday with a hurt calf. They also moved running back CJ Donaldson up from the practice squad to the main roster.",
-      "date": "2026-09-18",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/cj-donaldson-scott-daly-saints-roster-moves-transaction-alert-september-18-2026"
-    },
-    {
-      "id": "96ba5e40e427",
-      "teamId": "texas",
-      "headline": "Derrek Cooper is back for Texas, Nick Townsend is not",
-      "summary": "Coach Steve Sarkisian said Thursday that running back Derrek Cooper will play Saturday against UTSA. Cooper sprained his ankle in the opener and sat out the Ohio State game, and tight end Nick Townsend, who hurt his knee in that game, is not expected to play.",
-      "date": "2026-09-17",
-      "source": "Saturday Down South",
-      "url": "https://www.saturdaydownsouth.com/news/college-football/steve-sarkisian-provides-injury-updates-for-nick-townsend-derrek-cooper/"
     }
   ]
 }

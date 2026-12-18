@@ -7,6 +7,24 @@
   },
   "items": [
     {
+      "id": "36821b944d24",
+      "teamId": "florida",
+      "headline": "Jadan Baugh makes a national All-America team",
+      "summary": "The Associated Press put the Florida running back on its third team on Monday. He ran for 1,057 yards this season and scored 17 touchdowns on the ground, more than anyone else in the league.",
+      "date": "2026-12-14",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/14/football-baugh-tabbed-ap-third-team-all-american"
+    },
+    {
+      "id": "ef5c682ef8a2",
+      "teamId": "saints",
+      "headline": "Pete Werner misses practice with a sore hamstring",
+      "summary": "The starting linebacker hurt his hamstring at Carolina on Sunday and did not practice Wednesday. The other starting linebacker, Kaden Elliss, has a sore hamstring too and did only part of practice.",
+      "date": "2026-12-16",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-wednesday"
+    },
+    {
       "id": "85c55b33b542",
       "teamId": "lsu",
       "headline": "LSU's schedule for next season is out",
@@ -4487,24 +4505,6 @@
       "date": "2026-08-31",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/kicker-daniel-carlson-made-most-of-limited-preseason-time-with-new-orleans-saints"
-    },
-    {
-      "id": "db576a7ea482",
-      "teamId": "saints",
-      "headline": "Saints claim two linemen off waivers",
-      "summary": "New Orleans added defensive tackle Colby Wooden from the Colts and offensive tackle Mason Murphy from the Bears on Monday. Both had been let go by their old teams in the league-wide cuts on Sunday.",
-      "date": "2026-08-31",
-      "source": "Crescent City Sports",
-      "url": "https://crescentcitysports.com/saints-claim-two-off-waivers-recently-released-players-join-new-teams/"
-    },
-    {
-      "id": "46e2e171a0ca",
-      "teamId": "saints",
-      "headline": "Saints sign 12 players to the practice squad",
-      "summary": "New Orleans filled its 12-spot practice squad on Monday, one day after cutting down to 53 players. Running back Zamir White and kicker Charlie Smyth are both back after being let go on Sunday.",
-      "date": "2026-08-31",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/new-orleans-saints-2026-practice-squad-announced-roster-moves-transactions-2026-nfl-season"
     }
   ]
 }

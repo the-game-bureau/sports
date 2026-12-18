@@ -18,7 +18,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play at Tampa Bay on Sunday, December 20, at noon our time, on Channel 8. New Orleans has won three games and lost ten and has lost five in a row. Carolina beat the Saints 52-35 on Sunday, and that loss means New Orleans cannot reach the playoffs this season. Spencer Rattler threw for 327 yards in that game, the most he has ever thrown for, and Chris Olave caught seven passes for 146 yards. Tampa Bay has won five games and lost eight. Tyler Shough is still hurt and will not play, so Spencer Rattler starts again. Receiver Barion Brown hurt his knee and will not play either. Alvin Kamara did not practice Wednesday or Thursday. Tampa Bay's leading runner, Bucky Irving, has been away from his team all week and did not practice either."
+        "note": "The Saints play at Tampa Bay on Sunday, December 20, at noon our time, on Channel 8. New Orleans has won three games and lost ten and has lost five in a row. Carolina beat the Saints 52-35 last Sunday, and that loss means New Orleans cannot reach the playoffs this season. Spencer Rattler threw for 327 yards in that game, the most he has ever thrown for, and Chris Olave caught seven passes for 146 yards. Tampa Bay has won five games and lost eight. The Saints said Friday that four players will not play: Tyler Shough, Barion Brown, Pete Werner and Martin Emerson. Spencer Rattler starts at quarterback again. Alvin Kamara sat out practice Wednesday and Thursday with an illness, then practiced all the way through on Friday, so he is set to play. Tampa Bay will be without its leading runner, Bucky Irving, and its safety Antoine Winfield."
       },
       "lastGame": {
         "result": "L",
@@ -30,6 +30,15 @@
       },
       "news": [
         {
+          "id": "7a7bb4227df6",
+          "teamId": "saints",
+          "headline": "Four Saints are out for Sunday's game",
+          "summary": "The Saints said Friday that Pete Werner, Tyler Shough, Barion Brown and Martin Emerson will not play at Tampa Bay. Alvin Kamara practiced all the way through on Friday after two days off and is set to play.",
+          "date": "2026-12-18",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-friday"
+        },
+        {
           "id": "e172c32131b6",
           "teamId": "saints",
           "headline": "Alvin Kamara sits out practice again Thursday",
@@ -37,15 +46,6 @@
           "date": "2026-12-17",
           "source": "New Orleans Saints",
           "url": "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-thursday"
-        },
-        {
-          "id": "ef5c682ef8a2",
-          "teamId": "saints",
-          "headline": "Pete Werner misses practice with a sore hamstring",
-          "summary": "The starting linebacker hurt his hamstring at Carolina on Sunday and did not practice Wednesday. The other starting linebacker, Kaden Elliss, has a sore hamstring too and did only part of practice.",
-          "date": "2026-12-16",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-wednesday"
         },
         {
           "id": "ab8dcbffc00c",
@@ -74,7 +74,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Florida has its bowl game. The Gators play Nebraska in the ReliaQuest Bowl in Tampa, Florida, on Thursday, December 31, at eleven o'clock in the morning on ESPN. Florida won eight games and lost four and has won its last three. Nebraska won seven and lost five. Quarterback Aaron Philo has been cleared to practice, and coach Jon Sumrall says he expects Philo to start. If Florida wins, it will have nine wins in a season for the first time since 2019. Running back Jadan Baugh was picked on Monday for a national All-America team. On Thursday the country's coaches picked him for one of their All-America teams too."
+        "note": "Florida has its bowl game. The Gators play Nebraska in the ReliaQuest Bowl in Tampa, Florida, on Thursday, December 31, at eleven o'clock in the morning on ESPN. Florida won eight games and lost four and has won its last three. Nebraska won seven and lost five. Quarterback Aaron Philo has been cleared to practice, and coach Jon Sumrall says he expects Philo to start. If Florida wins, it will have nine wins in a season for the first time since 2019. Running back Jadan Baugh was picked on Monday for a national All-America team. On Thursday the country's coaches picked him for one of their All-America teams too. The football writers also picked coach Jon Sumrall on Thursday as one of five finalists for the award for the best first-year head coach in the country."
       },
       "lastGame": {
         "result": "W",
@@ -85,6 +85,15 @@
         "utc": "2026-11-27T20:30Z"
       },
       "news": [
+        {
+          "id": "0e93f51dc96b",
+          "teamId": "florida",
+          "headline": "Jon Sumrall is a finalist for a coaching award",
+          "summary": "Football writers picked Florida's coach Thursday as one of five finalists for the award for the best first-year head coach in the country. Florida won four more games this season than last, the biggest jump in the league.",
+          "date": "2026-12-17",
+          "source": "Florida Gators",
+          "url": "https://floridagators.com/news/2026/12/17/football-jon-sumrall-named-fwaa-steve-spurrier-first-year-coach-of-the-year-award"
+        },
         {
           "id": "87b7300a4fa6",
           "teamId": "florida",
@@ -102,15 +111,6 @@
           "date": "2026-12-16",
           "source": "Southeastern Conference",
           "url": "https://www.secsports.com/news/2026/12/sec-releases-2027-football-schedule"
-        },
-        {
-          "id": "36821b944d24",
-          "teamId": "florida",
-          "headline": "Jadan Baugh makes a national All-America team",
-          "summary": "The Associated Press put the Florida running back on its third team on Monday. He ran for 1,057 yards this season and scored 17 touchdowns on the ground, more than anyone else in the league.",
-          "date": "2026-12-14",
-          "source": "Florida Gators",
-          "url": "https://floridagators.com/news/2026/12/14/football-baugh-tabbed-ap-third-team-all-american"
         }
       ]
     },

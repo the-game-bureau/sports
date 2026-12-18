@@ -7,6 +7,24 @@
   },
   "items": [
     {
+      "id": "36821b944d24",
+      "teamId": "florida",
+      "headline": "Jadan Baugh makes a national All-America team",
+      "summary": "The Associated Press put the Florida running back on its third team on Monday. He ran for 1,057 yards this season and scored 17 touchdowns on the ground, more than anyone else in the league.",
+      "date": "2026-12-14",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/14/football-baugh-tabbed-ap-third-team-all-american"
+    },
+    {
+      "id": "ef5c682ef8a2",
+      "teamId": "saints",
+      "headline": "Pete Werner misses practice with a sore hamstring",
+      "summary": "The starting linebacker hurt his hamstring at Carolina on Sunday and did not practice Wednesday. The other starting linebacker, Kaden Elliss, has a sore hamstring too and did only part of practice.",
+      "date": "2026-12-16",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-wednesday"
+    },
+    {
       "id": "85c55b33b542",
       "teamId": "lsu",
       "headline": "LSU's schedule for next season is out",
@@ -4487,24 +4505,6 @@
       "date": "2026-08-24",
       "source": "ESPN",
       "url": "https://www.espn.com/college-football/story/_/id/49712471/transfer-aaron-philo-start-quarterback-florida"
-    },
-    {
-      "id": "d103a3e79d71",
-      "teamId": "lsu",
-      "headline": "Zxavian Harris joins LSU after Saints cut him",
-      "summary": "Harris is a 6-foot-8 defensive tackle who started every game for Ole Miss last season. The Saints let him go on Aug. 8, and now he will play for Lane Kiffin at LSU.",
-      "date": "2026-08-24",
-      "source": "Louisiana Sports",
-      "url": "https://www.louisianasports.net/2026/08/24/former-saints-dl-zxavian-harris-commits-to-lsu/lsu-sports/"
-    },
-    {
-      "id": "e22dfc882707",
-      "teamId": "lsu",
-      "headline": "SEC says pro players should not return to college",
-      "summary": "A judge let some players who had signed pro contracts come back to school, and LSU has picked up three of them. On Monday night the SEC said players who turn pro should not be allowed to play college football again.",
-      "date": "2026-08-24",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/49716985/pro-athletes-not-return-college-competition"
     }
   ]
 }
