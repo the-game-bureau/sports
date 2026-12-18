@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links and leagues live in kevin.json and are never touched.",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "teams": {
     "saints": {
       "record": "3-10",
@@ -74,7 +74,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Florida has its bowl game. The Gators play Nebraska in the ReliaQuest Bowl in Tampa, Florida, on Thursday, December 31, at eleven o'clock in the morning on ESPN. Florida won eight games and lost four and has won its last three. Nebraska won seven and lost five. Quarterback Aaron Philo has been cleared to practice, and coach Jon Sumrall says he expects Philo to start. If Florida wins, it will have nine wins in a season for the first time since 2019. Running back Jadan Baugh was picked on Monday for a national All-America team."
+        "note": "Florida has its bowl game. The Gators play Nebraska in the ReliaQuest Bowl in Tampa, Florida, on Thursday, December 31, at eleven o'clock in the morning on ESPN. Florida won eight games and lost four and has won its last three. Nebraska won seven and lost five. Quarterback Aaron Philo has been cleared to practice, and coach Jon Sumrall says he expects Philo to start. If Florida wins, it will have nine wins in a season for the first time since 2019. Running back Jadan Baugh was picked on Monday for a national All-America team. On Thursday the country's coaches picked him for one of their All-America teams too."
       },
       "lastGame": {
         "result": "W",
@@ -85,6 +85,15 @@
         "utc": "2026-11-27T20:30Z"
       },
       "news": [
+        {
+          "id": "87b7300a4fa6",
+          "teamId": "florida",
+          "headline": "Coaches pick Jadan Baugh for an All-America team",
+          "summary": "Football coaches around the country picked Florida running back Jadan Baugh for an All-America team on Thursday. It is his second All-America honor this month.",
+          "date": "2026-12-17",
+          "source": "Florida Gators",
+          "url": "https://floridagators.com/news/2026/12/17/football-baugh-named-afca-fbs-coaches-second-team-all-american"
+        },
         {
           "id": "78cc5b359bbf",
           "teamId": "florida",
@@ -102,15 +111,6 @@
           "date": "2026-12-14",
           "source": "Florida Gators",
           "url": "https://floridagators.com/news/2026/12/14/football-baugh-tabbed-ap-third-team-all-american"
-        },
-        {
-          "id": "e87c93b6b9c9",
-          "teamId": "florida",
-          "headline": "Receiver TJ Abrams is leaving Florida",
-          "summary": "TJ Abrams played in every game this season and caught 12 passes for 193 yards and a touchdown. He is the ninth Florida player to say he is moving to another school.",
-          "date": "2026-12-12",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/florida-wr-tj-abrams-plans-193033624.html"
         }
       ]
     },
@@ -130,7 +130,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "LSU has its bowl game. The Tigers play Iowa State in the Liberty Bowl in Memphis, Tennessee, on Saturday, January 2, at half past six in the evening on Channel 26. LSU won seven games and lost five, and Iowa State won six and lost six. It is Lane Kiffin's first bowl game as LSU's coach and the first time LSU has played in this bowl since 1985. Charlie Weis Jr., who ran LSU's offense this season, is leaving to take the same job at Alabama. Tight end Trey'Dez Green is going to the NFL and is expected to sit this game out. Running back Harlem Berry said Tuesday that he is leaving to look for another school. Quarterback Sam Leavitt practiced on Tuesday and is expected to play. Lane Kiffin hired Daniel Da Prato on Wednesday to coach LSU's kicking teams."
+        "note": "LSU has its bowl game. The Tigers play Iowa State in the Liberty Bowl in Memphis, Tennessee, on Saturday, January 2, at half past six in the evening on Channel 26. LSU won seven games and lost five, and Iowa State won six and lost six. It is Lane Kiffin's first bowl game as LSU's coach and the first time LSU has played in this bowl since 1985. Charlie Weis Jr., who ran LSU's offense this season, is leaving to take the same job at Alabama. Tight end Trey'Dez Green is going to the NFL and is expected to sit this game out. Running back Harlem Berry said Tuesday that he is leaving to look for another school. Quarterback Sam Leavitt practiced on Tuesday and is expected to play. Lane Kiffin hired Daniel Da Prato on Wednesday to coach LSU's kicking teams. Five LSU football players picked up their college degrees on Thursday."
       },
       "lastGame": {
         "result": "W",
@@ -141,6 +141,15 @@
         "utc": "2026-11-28T17:45Z"
       },
       "news": [
+        {
+          "id": "fd572946095e",
+          "teamId": "lsu",
+          "headline": "Five LSU football players get their degrees",
+          "summary": "Four players from this year's team picked up their diplomas on Thursday at LSU's fall graduation. So did Kendell Beckwith, who starred at linebacker for LSU ten years ago and came back to finish his degree.",
+          "date": "2026-12-17",
+          "source": "LSU Athletics",
+          "url": "https://lsusports.net/news/2026/12/17/football-graduates-five-in-winter-ceremony"
+        },
         {
           "id": "536ed1eeee41",
           "teamId": "lsu",
@@ -158,15 +167,6 @@
           "date": "2026-12-16",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/college-football/articles/lsu-qb-sam-leavitt-expected-005353925.html"
-        },
-        {
-          "id": "85c55b33b542",
-          "teamId": "lsu",
-          "headline": "LSU's schedule for next season is out",
-          "summary": "The conference gave out the dates on Wednesday. LSU opens at home against Northwestern State on August 28, plays Houston in Houston on September 4, and goes to Florida on October 2.",
-          "date": "2026-12-16",
-          "source": "LSU Athletics",
-          "url": "https://lsusports.net/news/2026/12/16/sec-announces-playing-dates-for-2027-football-schedule/"
         }
       ]
     },

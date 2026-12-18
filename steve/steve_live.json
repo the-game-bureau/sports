@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in steve.json and are never touched.",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "teams": {
     "tulane": {
       "record": "6-6",
@@ -74,7 +74,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Florida has its bowl game. The Gators play Nebraska in the ReliaQuest Bowl in Tampa, Florida, on Thursday, December 31, at eleven o'clock in the morning on ESPN. Florida won eight games and lost four and has won its last three. Nebraska won seven and lost five. Quarterback Aaron Philo has been cleared to practice, and coach Jon Sumrall says he expects Philo to start. If Florida wins, it will have nine wins in a season for the first time since 2019. Running back Jadan Baugh was picked on Monday for a national All-America team."
+        "note": "Florida has its bowl game. The Gators play Nebraska in the ReliaQuest Bowl in Tampa, Florida, on Thursday, December 31, at eleven o'clock in the morning on ESPN. Florida won eight games and lost four and has won its last three. Nebraska won seven and lost five. Quarterback Aaron Philo has been cleared to practice, and coach Jon Sumrall says he expects Philo to start. If Florida wins, it will have nine wins in a season for the first time since 2019. Running back Jadan Baugh was picked on Monday for a national All-America team. On Thursday the country's coaches picked him for one of their All-America teams too."
       },
       "lastGame": {
         "result": "W",
@@ -85,6 +85,15 @@
         "utc": "2026-11-27T20:30Z"
       },
       "news": [
+        {
+          "id": "87b7300a4fa6",
+          "teamId": "florida",
+          "headline": "Coaches pick Jadan Baugh for an All-America team",
+          "summary": "Football coaches around the country picked Florida running back Jadan Baugh for an All-America team on Thursday. It is his second All-America honor this month.",
+          "date": "2026-12-17",
+          "source": "Florida Gators",
+          "url": "https://floridagators.com/news/2026/12/17/football-baugh-named-afca-fbs-coaches-second-team-all-american"
+        },
         {
           "id": "78cc5b359bbf",
           "teamId": "florida",
@@ -102,15 +111,6 @@
           "date": "2026-12-14",
           "source": "Florida Gators",
           "url": "https://floridagators.com/news/2026/12/14/football-baugh-tabbed-ap-third-team-all-american"
-        },
-        {
-          "id": "e87c93b6b9c9",
-          "teamId": "florida",
-          "headline": "Receiver TJ Abrams is leaving Florida",
-          "summary": "TJ Abrams played in every game this season and caught 12 passes for 193 yards and a touchdown. He is the ninth Florida player to say he is moving to another school.",
-          "date": "2026-12-12",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/florida-wr-tj-abrams-plans-193033624.html"
         }
       ]
     },

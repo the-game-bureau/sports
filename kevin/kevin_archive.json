@@ -2,10 +2,28 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "The Game Bureau",
-    "updated": "2026-12-17",
+    "updated": "2026-12-18",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "85c55b33b542",
+      "teamId": "lsu",
+      "headline": "LSU's schedule for next season is out",
+      "summary": "The conference gave out the dates on Wednesday. LSU opens at home against Northwestern State on August 28, plays Houston in Houston on September 4, and goes to Florida on October 2.",
+      "date": "2026-12-16",
+      "source": "LSU Athletics",
+      "url": "https://lsusports.net/news/2026/12/16/sec-announces-playing-dates-for-2027-football-schedule/"
+    },
+    {
+      "id": "e87c93b6b9c9",
+      "teamId": "florida",
+      "headline": "Receiver TJ Abrams is leaving Florida",
+      "summary": "TJ Abrams played in every game this season and caught 12 passes for 193 yards and a touchdown. He is the ninth Florida player to say he is moving to another school.",
+      "date": "2026-12-12",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/florida-wr-tj-abrams-plans-193033624.html"
+    },
     {
       "id": "9edf1cb986f8",
       "teamId": "saints",
@@ -4487,24 +4505,6 @@
       "date": "2026-08-31",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/new-orleans-saints-2026-practice-squad-announced-roster-moves-transactions-2026-nfl-season"
-    },
-    {
-      "id": "7e8f31d20915",
-      "teamId": "lsu",
-      "headline": "Tampa Bay cuts Jack Pyburn, who could return to LSU",
-      "summary": "The Buccaneers waived the linebacker on Sunday after he had four sacks in the preseason. If no other pro team picks him up, he is free to play for LSU again.",
-      "date": "2026-08-30",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucs-waive-lb-jack-pyburn-paving-way-for-lsu-return"
-    },
-    {
-      "id": "b00d2587d9aa",
-      "teamId": "saints",
-      "headline": "Saints set their 53-man roster for the season",
-      "summary": "New Orleans got down to the 53 players the league allows on Sunday. The team let go of 19 players and put five more on injured reserve.",
-      "date": "2026-08-30",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/new-orleans-saints-53-man-roster-cut-transactions-august-30-2026-nfl-season"
     }
   ]
 }

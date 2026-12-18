@@ -2,10 +2,19 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-17",
+    "updated": "2026-12-18",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "e87c93b6b9c9",
+      "teamId": "florida",
+      "headline": "Receiver TJ Abrams is leaving Florida",
+      "summary": "TJ Abrams played in every game this season and caught 12 passes for 193 yards and a touchdown. He is the ninth Florida player to say he is moving to another school.",
+      "date": "2026-12-12",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/florida-wr-tj-abrams-plans-193033624.html"
+    },
     {
       "id": "9edf1cb986f8",
       "teamId": "saints",
@@ -4496,15 +4505,6 @@
       "date": "2026-09-17",
       "source": "Saturday Down South",
       "url": "https://www.saturdaydownsouth.com/news/college-football/steve-sarkisian-provides-injury-updates-for-nick-townsend-derrek-cooper/"
-    },
-    {
-      "id": "8dd0dcf20e25",
-      "teamId": "texas",
-      "headline": "Texas is the No. 1 team in the country",
-      "summary": "The Longhorns moved to the top of the Associated Press poll after beating Ohio State. They play UTSA at home Saturday night in Austin.",
-      "date": "2026-09-17",
-      "source": "Associated Press",
-      "url": "https://www.wral.com/news/ap/15a8c-back-to-no-1-and-back-to-the-field-for-arch-manning-and-texas-longhorns-against-utsa/"
     }
   ]
 }

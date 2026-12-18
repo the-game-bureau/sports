@@ -2,10 +2,28 @@
   "meta": {
     "title": "Older Stories",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-17",
+    "updated": "2026-12-18",
     "note": "Stories that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "85c55b33b542",
+      "teamId": "lsu",
+      "headline": "LSU's schedule for next season is out",
+      "summary": "The conference gave out the dates on Wednesday. LSU opens at home against Northwestern State on August 28, plays Houston in Houston on September 4, and goes to Florida on October 2.",
+      "date": "2026-12-16",
+      "source": "LSU Athletics",
+      "url": "https://lsusports.net/news/2026/12/16/sec-announces-playing-dates-for-2027-football-schedule/"
+    },
+    {
+      "id": "e87c93b6b9c9",
+      "teamId": "florida",
+      "headline": "Receiver TJ Abrams is leaving Florida",
+      "summary": "TJ Abrams played in every game this season and caught 12 passes for 193 yards and a touchdown. He is the ninth Florida player to say he is moving to another school.",
+      "date": "2026-12-12",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/florida-wr-tj-abrams-plans-193033624.html"
+    },
     {
       "id": "9edf1cb986f8",
       "teamId": "saints",
@@ -4487,24 +4505,6 @@
       "date": "2026-08-24",
       "source": "ESPN",
       "url": "https://www.espn.com/college-football/story/_/id/49716985/pro-athletes-not-return-college-competition"
-    },
-    {
-      "id": "5b5d1c377ca6",
-      "teamId": "saints",
-      "headline": "Saints sign kicker Daniel Carlson",
-      "summary": "New Orleans signed kicker Daniel Carlson on Monday. He has been an All-Pro twice and made 22 of his 27 field goal tries last season.",
-      "date": "2026-08-24",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/daniel-carlson-zamir-white-saints-roster-moves-training-camp-august-24-2026"
-    },
-    {
-      "id": "120f6213a13a",
-      "teamId": "saints",
-      "headline": "Saints trade for running back Zamir White",
-      "summary": "The Saints got running back Zamir White from San Francisco and sent linebacker Deion Jones the other way. They needed help in the backfield with Alvin Kamara and Devin Neal both hurt.",
-      "date": "2026-08-24",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/daniel-carlson-zamir-white-saints-roster-moves-training-camp-august-24-2026"
     }
   ]
 }
