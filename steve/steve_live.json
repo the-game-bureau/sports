@@ -186,7 +186,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play at Tampa Bay on Sunday, December 20, at noon our time, on Channel 8. New Orleans has won three games and lost ten and has lost five in a row. Carolina beat the Saints 52-35 last Sunday, and that loss means New Orleans cannot reach the playoffs this season. Spencer Rattler threw for 327 yards in that game, the most he has ever thrown for, and Chris Olave caught seven passes for 146 yards. Tampa Bay has won five games and lost eight. The Saints said Friday that four players will not play: Tyler Shough, Barion Brown, Pete Werner and Martin Emerson. Spencer Rattler starts at quarterback again. Alvin Kamara sat out practice Wednesday and Thursday with an illness, then practiced all the way through on Friday, so he is set to play. Tampa Bay will be without its leading runner, Bucky Irving, and its safety Antoine Winfield."
+        "note": "The Saints play at Tampa Bay on Sunday, December 20, at noon our time, on Channel 8. New Orleans has won three games and lost ten and has lost five in a row. Carolina beat the Saints 52-35 last Sunday, and that loss means New Orleans cannot reach the playoffs this season. Spencer Rattler threw for 327 yards in that game, the most he has ever thrown for, and Chris Olave caught seven passes for 146 yards. Tampa Bay has won five games and lost eight. The Saints said Friday that four players will not play: Tyler Shough, Barion Brown, Pete Werner and Martin Emerson. Spencer Rattler starts at quarterback again. Alvin Kamara sat out practice Wednesday and Thursday with an illness, then practiced all the way through on Friday, so he is set to play. Tampa Bay will be without its leading runner, Bucky Irving, and its safety Antoine Winfield. On Saturday the Saints moved running back Zamir White and receiver Jalen Cropper up from the practice squad, so both can play."
       },
       "lastGame": {
         "result": "L",
@@ -197,6 +197,15 @@
         "utc": "2026-12-13T18:00Z"
       },
       "news": [
+        {
+          "id": "efa082a1235c",
+          "teamId": "saints",
+          "headline": "Saints call up two players for Sunday",
+          "summary": "New Orleans moved running back Zamir White and receiver Jalen Cropper up from the practice squad on Saturday. Both are now able to play at Tampa Bay on Sunday.",
+          "date": "2026-12-19",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/zamir-white-jalen-cropper-elevated-194507642.html"
+        },
         {
           "id": "7a7bb4227df6",
           "teamId": "saints",
@@ -214,15 +223,6 @@
           "date": "2026-12-17",
           "source": "New Orleans Saints",
           "url": "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-thursday"
-        },
-        {
-          "id": "ab8dcbffc00c",
-          "teamId": "saints",
-          "headline": "Saints add running back Jaydon Blue to the practice squad",
-          "summary": "New Orleans signed Jaydon Blue on Wednesday and put him on the practice squad. Dallas drafted him in 2025, and he played in four games for Philadelphia this season.",
-          "date": "2026-12-16",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/saints-sign-former-cowboys-rb-120000694.html"
         }
       ]
     },
@@ -230,12 +230,12 @@
       "record": "26-7",
       "nextGame": {
         "label": "Season over",
-        "note": "IUP's season ended on Thursday, December 3, in Kansas City. Wayne State College of Nebraska won in three sets, 25-21, 25-20 and 25-23, in front of 714 people at Municipal Auditorium. It was the first time an IUP volleyball team ever played in the last eight in the country, and the Crimson Hawks finish with twenty-six wins and seven losses. Volleyball starts again next fall. Every IUP volleyball game is free on the PSAC Sports Digital Network app — tap the link here on game day and look for the match.",
+        "note": "IUP's season ended on Thursday, December 3, in Kansas City. Wayne State College of Nebraska won in three sets, 25-21, 25-20 and 25-23, in front of 714 people at Municipal Auditorium. It was the first time an IUP volleyball team ever played in the last eight in the country, and the Crimson Hawks finish with twenty-six wins and seven losses. Volleyball starts again next fall. Every IUP volleyball game is carried on the PSAC Sports Digital Network app. Tap the link here on game day and look for the match.",
         "tv": {
           "name": "PSAC Sports Digital Network app",
           "logo": "",
           "url": "https://psacsportsdigitalnetwork.com/iupathletics/",
-          "note": "Every IUP volleyball game is free on this app. Tap here on game day to open it and look for the match. You can also search PSAC on a phone, an Apple TV or a Fire TV."
+          "note": "This is where all of IUP's volleyball games are shown. Tap here on game day to open it and look for the match. The app is also on a phone, an Apple TV, a Fire TV and a Roku — search for PSAC Sports Digital Network."
         }
       },
       "lastGame": {

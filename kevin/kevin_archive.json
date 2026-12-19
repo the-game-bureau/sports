@@ -7,6 +7,15 @@
   },
   "items": [
     {
+      "id": "ab8dcbffc00c",
+      "teamId": "saints",
+      "headline": "Saints add running back Jaydon Blue to the practice squad",
+      "summary": "New Orleans signed Jaydon Blue on Wednesday and put him on the practice squad. Dallas drafted him in 2025, and he played in four games for Philadelphia this season.",
+      "date": "2026-12-16",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/saints-sign-former-cowboys-rb-120000694.html"
+    },
+    {
       "id": "12c362932591",
       "teamId": "lsu",
       "headline": "Sam Leavitt is practicing for the bowl game",
@@ -4496,15 +4505,6 @@
       "date": "2026-08-31",
       "source": "LSU Athletics",
       "url": "https://lsusports.net/news/2026/08/31/lsu-college-football-hall-of-famer-jerry-stovall-passes-away-85"
-    },
-    {
-      "id": "14796ff6dd0a",
-      "teamId": "lsu",
-      "headline": "Kiffin waits on a court ruling before setting his roster",
-      "summary": "Two players who had been in the NFL are practicing with LSU but cannot be on the game roster yet. A judge hears the case Thursday, and LSU has to turn in its roster Friday, one day before it plays Clemson.",
-      "date": "2026-08-31",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/lsus-lane-kiffin-awaits-courtroom-decision-before-following-secs-orders-were-focused-on-clemson/"
     }
   ]
 }

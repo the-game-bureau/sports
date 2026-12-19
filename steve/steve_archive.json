@@ -7,6 +7,15 @@
   },
   "items": [
     {
+      "id": "ab8dcbffc00c",
+      "teamId": "saints",
+      "headline": "Saints add running back Jaydon Blue to the practice squad",
+      "summary": "New Orleans signed Jaydon Blue on Wednesday and put him on the practice squad. Dallas drafted him in 2025, and he played in four games for Philadelphia this season.",
+      "date": "2026-12-16",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/saints-sign-former-cowboys-rb-120000694.html"
+    },
+    {
       "id": "36821b944d24",
       "teamId": "florida",
       "headline": "Jadan Baugh makes a national All-America team",
@@ -4496,15 +4505,6 @@
       "date": "2026-09-18",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/injury-report-baltimore-ravens-vs-new-orleans-saints-2026-nfl-week-2-friday"
-    },
-    {
-      "id": "700345621fb2",
-      "teamId": "yankees",
-      "headline": "Yankees score five in the first and beat Arizona",
-      "summary": "New York scored five runs in the first inning Friday night and won 9-2 at Arizona. Ben Rice hit his 39th home run of the year, and the Yankees are now 89-64.",
-      "date": "2026-09-18",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/yankees-ride-five-run-first-043933215.html"
     }
   ]
 }
