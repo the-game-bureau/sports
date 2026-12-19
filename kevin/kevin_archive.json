@@ -2,10 +2,19 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "The Game Bureau",
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "12c362932591",
+      "teamId": "lsu",
+      "headline": "Sam Leavitt is practicing for the bowl game",
+      "summary": "LSU said quarterback Sam Leavitt took part in the team's first bowl practice on Tuesday. He is expected to play against Iowa State in Memphis on January 2.",
+      "date": "2026-12-16",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/lsu-qb-sam-leavitt-expected-005353925.html"
+    },
     {
       "id": "36821b944d24",
       "teamId": "florida",
@@ -4496,15 +4505,6 @@
       "date": "2026-08-31",
       "source": "CBS Sports",
       "url": "https://www.cbssports.com/college-football/news/lsus-lane-kiffin-awaits-courtroom-decision-before-following-secs-orders-were-focused-on-clemson/"
-    },
-    {
-      "id": "3301700a0a14",
-      "teamId": "saints",
-      "headline": "Daniel Carlson will be the Saints kicker",
-      "summary": "The Saints kept Carlson for the job after he signed only days before the last preseason game. He kicked the 53-yard field goal that beat Dallas, and coach Kellen Moore said Carlson will do a great job.",
-      "date": "2026-08-31",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/kicker-daniel-carlson-made-most-of-limited-preseason-time-with-new-orleans-saints"
     }
   ]
 }

@@ -2,10 +2,19 @@
   "meta": {
     "title": "Older Stories",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "note": "Stories that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "12c362932591",
+      "teamId": "lsu",
+      "headline": "Sam Leavitt is practicing for the bowl game",
+      "summary": "LSU said quarterback Sam Leavitt took part in the team's first bowl practice on Tuesday. He is expected to play against Iowa State in Memphis on January 2.",
+      "date": "2026-12-16",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/lsu-qb-sam-leavitt-expected-005353925.html"
+    },
     {
       "id": "36821b944d24",
       "teamId": "florida",
@@ -4496,15 +4505,6 @@
       "date": "2026-08-24",
       "source": "Underdog Dynasty",
       "url": "https://www.underdogdynasty.com/american-conference/45080/report-tulane-names-zeon-chriss-gremillion-starting-quarterback-2026"
-    },
-    {
-      "id": "57eb154ff883",
-      "teamId": "florida",
-      "headline": "Aaron Philo will start at quarterback for Florida",
-      "summary": "Coach Jon Sumrall named Philo his starting quarterback on Monday. Philo transferred in from Georgia Tech and beat out Tramell Jones Jr. for the job.",
-      "date": "2026-08-24",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/49712471/transfer-aaron-philo-start-quarterback-florida"
     }
   ]
 }

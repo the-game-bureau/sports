@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links and leagues live in kevin.json and are never touched.",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "teams": {
     "saints": {
       "record": "3-10",
@@ -130,7 +130,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "LSU has its bowl game. The Tigers play Iowa State in the Liberty Bowl in Memphis, Tennessee, on Saturday, January 2, at half past six in the evening on Channel 26. LSU won seven games and lost five, and Iowa State won six and lost six. It is Lane Kiffin's first bowl game as LSU's coach and the first time LSU has played in this bowl since 1985. Charlie Weis Jr., who ran LSU's offense this season, is leaving to take the same job at Alabama. Tight end Trey'Dez Green is going to the NFL and is expected to sit this game out. Running back Harlem Berry said Tuesday that he is leaving to look for another school. Quarterback Sam Leavitt practiced on Tuesday and is expected to play. Lane Kiffin hired Daniel Da Prato on Wednesday to coach LSU's kicking teams. Five LSU football players picked up their college degrees on Thursday."
+        "note": "LSU has its bowl game. The Tigers play Iowa State in the Liberty Bowl in Memphis, Tennessee, on Saturday, January 2, at half past six in the evening on Channel 26. LSU won seven games and lost five, and Iowa State won six and lost six. It is Lane Kiffin's first bowl game as LSU's coach and the first time LSU has played in this bowl since 1985. Charlie Weis Jr., who ran LSU's offense this season, is leaving to take the same job at Alabama. Tight end Trey'Dez Green is going to the NFL and is expected to sit this game out. Running back Harlem Berry said Tuesday that he is leaving to look for another school. Quarterback Sam Leavitt practiced on Tuesday and is expected to play. Lane Kiffin hired Daniel Da Prato on Wednesday to coach LSU's kicking teams. Five LSU football players picked up their college degrees on Thursday. Lane Kiffin said Thursday that Joe Judge and Joe Cox will both run the offense next season. Linebacker Whit Weeks is sitting out the bowl game to get ready for the pros."
       },
       "lastGame": {
         "result": "W",
@@ -141,6 +141,15 @@
         "utc": "2026-11-28T17:45Z"
       },
       "news": [
+        {
+          "id": "8bae6f63b50a",
+          "teamId": "lsu",
+          "headline": "Lane Kiffin names two coaches to run LSU's offense",
+          "summary": "Lane Kiffin said Thursday that Joe Judge and Joe Cox will both run LSU's offense next season. He also said linebacker Whit Weeks will sit out the bowl game to get ready for the pros.",
+          "date": "2026-12-17",
+          "source": "WAFB",
+          "url": "https://www.wafb.com/2026/12/17/lane-kiffin-speak-amid-coaching-departures-transfer-news-liberty-bowl-opt-outs/"
+        },
         {
           "id": "fd572946095e",
           "teamId": "lsu",
@@ -158,15 +167,6 @@
           "date": "2026-12-16",
           "source": "LSU Athletics",
           "url": "https://lsusports.net/news/2026/12/16/daniel-da-prato-named-footballs-special-teams-coordinator"
-        },
-        {
-          "id": "12c362932591",
-          "teamId": "lsu",
-          "headline": "Sam Leavitt is practicing for the bowl game",
-          "summary": "LSU said quarterback Sam Leavitt took part in the team's first bowl practice on Tuesday. He is expected to play against Iowa State in Memphis on January 2.",
-          "date": "2026-12-16",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/lsu-qb-sam-leavitt-expected-005353925.html"
         }
       ]
     },
