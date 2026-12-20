@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in steve.json and are never touched.",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "teams": {
     "tulane": {
       "record": "6-6",
@@ -18,7 +18,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Tulane has its bowl game. The Green Wave plays Wyoming in the New Mexico Bowl on Christmas Eve, Thursday, December 24, at half past one in the afternoon on ESPN. The game is in Albuquerque, New Mexico. Tulane won six games and lost six this season, and Wyoming won seven and lost five. This is the first time Tulane has played in this bowl. Will Hall is coming back as the coach next season. Eleven Wyoming players have said they are transferring and will not play in this game."
+        "note": "Tulane has its bowl game. The Green Wave plays Wyoming in the New Mexico Bowl on Christmas Eve, Thursday, December 24, at half past one in the afternoon on ESPN. The game is in Albuquerque, New Mexico. Tulane won six games and lost six this season, and Wyoming won seven and lost five. This is the first time Tulane has played in this bowl. Will Hall is coming back as the coach next season. Fifteen Wyoming players have said they are transferring, and their coach says none of them will play in this game. Four or five Tulane players have said they are transferring too, and Will Hall has not said whether they will play."
       },
       "lastGame": {
         "result": "L",
@@ -29,6 +29,15 @@
         "utc": "2026-11-28T20:30Z"
       },
       "news": [
+        {
+          "id": "701ca4e27d5f",
+          "teamId": "tulane",
+          "headline": "Some Tulane players are leaving before the bowl game",
+          "summary": "Four or five Tulane players have said they are transferring to other schools, among them pass rusher Warren Roberts Jr. Coach Will Hall has not said whether any of them will play on Christmas Eve.",
+          "date": "2026-12-19",
+          "source": "Albuquerque Journal",
+          "url": "https://www.abqjournal.com/sports/portal-activity-seems-to-favor-tulane/3184155"
+        },
         {
           "id": "43a517ff744c",
           "teamId": "tulane",
@@ -46,15 +55,6 @@
           "date": "2026-12-06",
           "source": "WDSU",
           "url": "https://www.wdsu.com/article/tulane-to-face-wyoming-in-the-new-mexico-bowl/74624253"
-        },
-        {
-          "id": "5cfe0b5ae2c0",
-          "teamId": "tulane",
-          "headline": "Tulane quarterback Kadin Semonza is leaving",
-          "summary": "Kadin Semonza, who started four games for Tulane this season, is leaving to find another school. He threw for 804 yards and four touchdowns before he lost the starting job.",
-          "date": "2026-12-03",
-          "source": "RotoWire",
-          "url": "https://www.rotowire.com/cfootball/headlines/kadin-semonza-news-leaving-green-wave-242629"
         }
       ]
     },
@@ -115,32 +115,50 @@
       ]
     },
     "texas": {
-      "record": "10-3",
+      "record": "11-3",
       "nextGame": {
-        "homeAway": "home",
-        "opponent": "Boise State Broncos",
-        "date": "2026-12-19",
-        "utc": "2026-12-19T20:30Z",
-        "time": "2:30 PM",
-        "venue": "DKR-Texas Memorial Stadium",
-        "city": "Austin, TX",
+        "homeAway": "neutral",
+        "opponent": "Wake Forest Demon Deacons",
+        "date": "2027-01-01",
+        "utc": "2027-01-02T01:00Z",
+        "time": "7:00 PM",
+        "venue": "Rose Bowl",
+        "city": "Pasadena, CA",
         "tv": {
-          "name": "TNT",
-          "logo": "",
+          "name": "ESPN",
+          "logo": "images/espn.webp",
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Texas is in the national playoff. The Longhorns are the fifth team of twelve, and they play at home in Austin against Boise State on Saturday, December 19, at half past two in the afternoon on TNT. Texas has won ten games and lost three. Boise State won eleven games and lost two and is the Pac-12 champion. Wake Forest passed Texas for the fourth spot on Sunday, so the Longhorns play this first-round game instead of getting a week off. If Texas wins, it plays Wake Forest in the Rose Bowl on New Year's Day. Arch Manning landed hard on his throwing shoulder in the Georgia game and was seen wearing a sling. On Monday he said he feels fine, and coach Steve Sarkisian said he looked really good at practice. Texas said Wednesday night that six players will not play on Saturday, including running back Hollywood Smothers. Arch Manning is not on that list."
+        "note": "Texas won its playoff game. The Longhorns beat Boise State 44-18 on Saturday at home in Austin in front of 101,150 people. Next they play Wake Forest in the Rose Bowl in Pasadena, California, on New Year's Day, Friday, January 1, at seven o'clock in the evening on ESPN. Texas has won eleven games and lost three. Wake Forest has won twelve and lost one, the most wins that school has ever had, and it had last week off. This is Wake Forest's first Rose Bowl. Arch Manning threw for 248 yards and three touchdowns against Boise State, and all three went to Ryan Wingo. Derrek Cooper ran for 143 yards. The winner of the Rose Bowl plays again for a place in the national title game."
       },
       "lastGame": {
-        "result": "L",
-        "teamScore": 17,
-        "opponentScore": 34,
-        "opponent": "Georgia Bulldogs",
-        "date": "2026-12-05",
-        "utc": "2026-12-05T21:00Z"
+        "result": "W",
+        "teamScore": 44,
+        "opponentScore": 18,
+        "opponent": "Boise State Broncos",
+        "date": "2026-12-19",
+        "utc": "2026-12-19T20:30Z"
       },
       "news": [
+        {
+          "id": "c2e0871ffd92",
+          "teamId": "texas",
+          "headline": "Texas beats Boise State 44-18 in the playoff",
+          "summary": "Texas won its first playoff game on Saturday at home in Austin in front of 101,150 people. The Longhorns now play Wake Forest in the Rose Bowl on New Year's Day.",
+          "date": "2026-12-19",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401874297"
+        },
+        {
+          "id": "a2602a955f88",
+          "teamId": "texas",
+          "headline": "Arch Manning throws three touchdowns to Ryan Wingo",
+          "summary": "Arch Manning completed 22 of his 31 passes for 248 yards and three touchdowns against Boise State, and all three went to Ryan Wingo. Wingo caught seven passes for 105 yards, and Derrek Cooper ran for 143 yards.",
+          "date": "2026-12-19",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-wingo-lead-texas-first-round-cfp-win-boise-st"
+        },
         {
           "id": "14bb79d11552",
           "teamId": "texas",
@@ -149,24 +167,6 @@
           "date": "2026-12-16",
           "source": "Sports Illustrated",
           "url": "https://www.si.com/college/texas/football/6-texas-players-ruled-out-for-cfp-first-round-vs-boise-state"
-        },
-        {
-          "id": "96dd1467fa7a",
-          "teamId": "texas",
-          "headline": "Texas's schedule for next season is out",
-          "summary": "The conference gave out the dates on Wednesday. Texas opens at home against New Mexico State on August 28, hosts Michigan on September 4, and plays Oklahoma in Dallas on October 9.",
-          "date": "2026-12-16",
-          "source": "Southeastern Conference",
-          "url": "https://www.secsports.com/news/2026/12/sec-releases-2027-football-schedule"
-        },
-        {
-          "id": "0596f95a427b",
-          "teamId": "texas",
-          "headline": "Arch Manning says his shoulder is fine",
-          "summary": "A picture of Manning wearing a sling worried Texas fans last week. On Monday he said he feels good, and coach Steve Sarkisian said he looked really good at practice.",
-          "date": "2026-12-14",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/texas-qb-arch-manning-m-200923272.html"
         }
       ]
     },
@@ -285,7 +285,7 @@
         "time": "12:35 PM",
         "venue": "Yankee Stadium",
         "city": "Bronx, NY",
-        "note": "Baseball is finished until the spring. The Yankees open the new season at home against Toronto on Thursday, March 25, at twenty-five to one in the afternoon. No channel has been announced yet. Just before the shutdown the Yankees signed Luis Arraez to play second base. One more thing: the owners and the players did not agree on a new deal, so the owners locked the players out just after midnight Wednesday morning. Until the two sides settle it, no team can sign or trade anybody from the big leagues. They met again on Thursday and talked about sports betting and trades, but not about the limit on team spending that is keeping them apart. That was their last meeting of the year, and they will not sit down together again until January. The players had already turned down the owners' offer of a 154-game season because it came with a spending limit. On Monday the Yankees traded for two young minor league players from San Francisco; those trades are still allowed."
+        "note": "Baseball is finished until the spring. The Yankees open the new season at home against Toronto on Thursday, March 25, at twenty-five to one in the afternoon. No channel has been announced yet. Just before the shutdown the Yankees signed Luis Arraez to play second base. One more thing: the owners and the players did not agree on a new deal, so the owners locked the players out just after midnight Wednesday morning. Until the two sides settle it, no team can sign or trade anybody from the big leagues. They met again on Thursday and talked about sports betting and trades, but not about the limit on team spending that is keeping them apart. That was their last meeting of the year, and they will not sit down together again until January. The players had already turned down the owners' offer of a 154-game season because it came with a spending limit. On Monday the Yankees traded for two young minor league players from San Francisco; those trades are still allowed. The Yankees had also been talking to Shoki Oda, an eighteen-year-old pitcher in Japan. He said on Friday that he will play for the Yomiuri Giants at home instead, because the lockout meant no team here could sign him."
       },
       "lastGame": {
         "result": "L",
@@ -295,6 +295,15 @@
         "date": "2026-10-07"
       },
       "news": [
+        {
+          "id": "80d5a98e7170",
+          "teamId": "yankees",
+          "headline": "A pitcher the Yankees wanted will stay in Japan",
+          "summary": "Shoki Oda is an eighteen-year-old pitcher in Japan, and the Yankees were one of the teams talking to him. He said on Friday that he will play for the Yomiuri Giants at home instead, because the lockout meant no team here could sign him.",
+          "date": "2026-12-18",
+          "source": "Nippon.com",
+          "url": "https://www.nippon.com/en/articles/-/59198"
+        },
         {
           "id": "4bed2d58dbbd",
           "teamId": "yankees",
@@ -312,15 +321,6 @@
           "date": "2026-12-16",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/mlb/articles/yankees-sign-ex-guardians-reliever-194315802.html"
-        },
-        {
-          "id": "b76abe362f48",
-          "teamId": "yankees",
-          "headline": "Yankees trade for two young players",
-          "summary": "New York got infielder Evan Estevez and pitcher Jose Trevizo from San Francisco on Monday and gave up money it can spend signing players from other countries. Trades for minor league players are still allowed while the big leaguers are shut out.",
-          "date": "2026-12-14",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mlb/articles/yankees-acquire-two-players-giants-144709276.html"
         }
       ]
     },
@@ -334,7 +334,7 @@
       "record": "4-7",
       "nextGame": {
         "label": "Season over",
-        "note": "Warren Easton's season ended on November 13 up in Shreveport, where Evangel won 52-14 in the first round of the playoffs. The Eagles finished with four wins and seven losses. Football starts again next fall."
+        "note": "Warren Easton's season ended on November 13 up in Shreveport, where Evangel won 52-14 in the first round of the playoffs. The Eagles finished with four wins and seven losses. Warren Easton has a new coach: the school hired John-Paul Pierce on Friday, December 18. He is twenty-six and ran the offense at St. Augustine for the last three seasons. He takes over from Jerry Phillips, who coached the Eagles for eleven seasons. Football starts again next fall."
       },
       "lastGame": {
         "result": "L",
@@ -344,6 +344,15 @@
         "date": "2026-11-13"
       },
       "news": [
+        {
+          "id": "2c0231b45862",
+          "teamId": "warren-easton",
+          "headline": "Warren Easton hires John-Paul Pierce as head coach",
+          "summary": "Warren Easton hired John-Paul Pierce on Friday to coach its football team. He is twenty-six years old and ran the offense at St. Augustine for the last three seasons, where the team scored more than 44 points a game this year.",
+          "date": "2026-12-18",
+          "source": "Crescent City Sports",
+          "url": "https://crescentcitysports.com/warren-easton-hires-john-paul-pierce-as-new-head-football-coach/"
+        },
         {
           "id": "a3a4bd59bb98",
           "teamId": "warren-easton",
@@ -361,15 +370,6 @@
           "date": "2026-11-08",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/articles/heres-where-school-set-2026-201936486.html"
-        },
-        {
-          "id": "99e4596ad7af",
-          "teamId": "warren-easton",
-          "headline": "Bonnabel beats Warren Easton 29-28",
-          "summary": "The Eagles lost by one point at home Thursday night in the last game of their regular season. Warren Easton finishes the year 4-6, and the state playoff pairings are not out yet.",
-          "date": "2026-11-05",
-          "source": "MaxPreps",
-          "url": "https://www.maxpreps.com/news/11HUjpXXJkWRklKmItVaSg/football-recap-warren-easton-comes-up-just-short-against-bonnabel.htm"
         }
       ]
     }

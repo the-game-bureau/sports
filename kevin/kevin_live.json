@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links and leagues live in kevin.json and are never touched.",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "teams": {
     "saints": {
       "record": "3-10",
@@ -186,7 +186,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Tulane has its bowl game. The Green Wave plays Wyoming in the New Mexico Bowl on Christmas Eve, Thursday, December 24, at half past one in the afternoon on ESPN. The game is in Albuquerque, New Mexico. Tulane won six games and lost six this season, and Wyoming won seven and lost five. This is the first time Tulane has played in this bowl. Will Hall is coming back as the coach next season. Eleven Wyoming players have said they are transferring and will not play in this game."
+        "note": "Tulane has its bowl game. The Green Wave plays Wyoming in the New Mexico Bowl on Christmas Eve, Thursday, December 24, at half past one in the afternoon on ESPN. The game is in Albuquerque, New Mexico. Tulane won six games and lost six this season, and Wyoming won seven and lost five. This is the first time Tulane has played in this bowl. Will Hall is coming back as the coach next season. Fifteen Wyoming players have said they are transferring, and their coach says none of them will play in this game. Four or five Tulane players have said they are transferring too, and Will Hall has not said whether they will play."
       },
       "lastGame": {
         "result": "L",
@@ -197,6 +197,15 @@
         "utc": "2026-11-28T20:30Z"
       },
       "news": [
+        {
+          "id": "701ca4e27d5f",
+          "teamId": "tulane",
+          "headline": "Some Tulane players are leaving before the bowl game",
+          "summary": "Four or five Tulane players have said they are transferring to other schools, among them pass rusher Warren Roberts Jr. Coach Will Hall has not said whether any of them will play on Christmas Eve.",
+          "date": "2026-12-19",
+          "source": "Albuquerque Journal",
+          "url": "https://www.abqjournal.com/sports/portal-activity-seems-to-favor-tulane/3184155"
+        },
         {
           "id": "43a517ff744c",
           "teamId": "tulane",
@@ -214,15 +223,6 @@
           "date": "2026-12-06",
           "source": "WDSU",
           "url": "https://www.wdsu.com/article/tulane-to-face-wyoming-in-the-new-mexico-bowl/74624253"
-        },
-        {
-          "id": "5cfe0b5ae2c0",
-          "teamId": "tulane",
-          "headline": "Tulane quarterback Kadin Semonza is leaving",
-          "summary": "Kadin Semonza, who started four games for Tulane this season, is leaving to find another school. He threw for 804 yards and four touchdowns before he lost the starting job.",
-          "date": "2026-12-03",
-          "source": "RotoWire",
-          "url": "https://www.rotowire.com/cfootball/headlines/kadin-semonza-news-leaving-green-wave-242629"
         }
       ]
     },

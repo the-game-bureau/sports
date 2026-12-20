@@ -2,10 +2,19 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "The Game Bureau",
-    "updated": "2026-12-19",
+    "updated": "2026-12-20",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "5cfe0b5ae2c0",
+      "teamId": "tulane",
+      "headline": "Tulane quarterback Kadin Semonza is leaving",
+      "summary": "Kadin Semonza, who started four games for Tulane this season, is leaving to find another school. He threw for 804 yards and four touchdowns before he lost the starting job.",
+      "date": "2026-12-03",
+      "source": "RotoWire",
+      "url": "https://www.rotowire.com/cfootball/headlines/kadin-semonza-news-leaving-green-wave-242629"
+    },
     {
       "id": "ab8dcbffc00c",
       "teamId": "saints",
@@ -4496,15 +4505,6 @@
       "date": "2026-08-31",
       "source": "Tiger Rag",
       "url": "https://www.tigerrag.com/lsu-football-depth-chart-before-opener-vs-clemson-battle-at-defensive-tackle-says-lane-kiffin/"
-    },
-    {
-      "id": "9faff4ec6a97",
-      "teamId": "lsu",
-      "headline": "LSU great Jerry Stovall dies at 85",
-      "summary": "Stovall died Monday in Baton Rouge. He was an All-America running back for LSU in 1962, later coached the Tigers from 1980 to 1983, and his number 21 hangs retired in Tiger Stadium.",
-      "date": "2026-08-31",
-      "source": "LSU Athletics",
-      "url": "https://lsusports.net/news/2026/08/31/lsu-college-football-hall-of-famer-jerry-stovall-passes-away-85"
     }
   ]
 }

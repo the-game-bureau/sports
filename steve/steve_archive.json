@@ -2,10 +2,55 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-19",
+    "updated": "2026-12-20",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "96dd1467fa7a",
+      "teamId": "texas",
+      "headline": "Texas's schedule for next season is out",
+      "summary": "The conference gave out the dates on Wednesday. Texas opens at home against New Mexico State on August 28, hosts Michigan on September 4, and plays Oklahoma in Dallas on October 9.",
+      "date": "2026-12-16",
+      "source": "Southeastern Conference",
+      "url": "https://www.secsports.com/news/2026/12/sec-releases-2027-football-schedule"
+    },
+    {
+      "id": "0596f95a427b",
+      "teamId": "texas",
+      "headline": "Arch Manning says his shoulder is fine",
+      "summary": "A picture of Manning wearing a sling worried Texas fans last week. On Monday he said he feels good, and coach Steve Sarkisian said he looked really good at practice.",
+      "date": "2026-12-14",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/texas-qb-arch-manning-m-200923272.html"
+    },
+    {
+      "id": "5cfe0b5ae2c0",
+      "teamId": "tulane",
+      "headline": "Tulane quarterback Kadin Semonza is leaving",
+      "summary": "Kadin Semonza, who started four games for Tulane this season, is leaving to find another school. He threw for 804 yards and four touchdowns before he lost the starting job.",
+      "date": "2026-12-03",
+      "source": "RotoWire",
+      "url": "https://www.rotowire.com/cfootball/headlines/kadin-semonza-news-leaving-green-wave-242629"
+    },
+    {
+      "id": "b76abe362f48",
+      "teamId": "yankees",
+      "headline": "Yankees trade for two young players",
+      "summary": "New York got infielder Evan Estevez and pitcher Jose Trevizo from San Francisco on Monday and gave up money it can spend signing players from other countries. Trades for minor league players are still allowed while the big leaguers are shut out.",
+      "date": "2026-12-14",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/mlb/articles/yankees-acquire-two-players-giants-144709276.html"
+    },
+    {
+      "id": "99e4596ad7af",
+      "teamId": "warren-easton",
+      "headline": "Bonnabel beats Warren Easton 29-28",
+      "summary": "The Eagles lost by one point at home Thursday night in the last game of their regular season. Warren Easton finishes the year 4-6, and the state playoff pairings are not out yet.",
+      "date": "2026-11-05",
+      "source": "MaxPreps",
+      "url": "https://www.maxpreps.com/news/11HUjpXXJkWRklKmItVaSg/football-recap-warren-easton-comes-up-just-short-against-bonnabel.htm"
+    },
     {
       "id": "ab8dcbffc00c",
       "teamId": "saints",
@@ -4460,51 +4505,6 @@
       "date": "2026-09-19",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/morning-break-saints-defense-prepares-for-ravens-challenge-cam-jordan-set-to-return-new-orleans-news-headlines-9-19-2026"
-    },
-    {
-      "id": "c8046ea0ca74",
-      "teamId": "texas",
-      "headline": "Texas beats UTSA 30-6 in Austin",
-      "summary": "Arch Manning threw two early touchdown passes to Cam Coleman and the Texas defense held UTSA to 143 yards Saturday night. Manning was 16 of 32 for 161 yards, and the Longhorns are 3-0 with a trip to Tennessee next.",
-      "date": "2026-09-19",
-      "source": "Texas Public Radio / Associated Press",
-      "url": "https://www.tpr.org/sports/2026-09-19/arch-manning-no-1-texas-sleepwalk-through-win-over-penalty-prone-utsa"
-    },
-    {
-      "id": "e4cf2b8fba47",
-      "teamId": "warren-easton",
-      "headline": "Warren Easton falls to Brother Martin",
-      "summary": "Brother Martin scored early and often Friday night and won 56-6. Warren Easton is 0-3 and plays at Zachary next Friday.",
-      "date": "2026-09-18",
-      "source": "MaxPreps",
-      "url": "https://www.maxpreps.com/news/WwJfKp6iR0WiOA6z4gvuhw/football-recap-tough-loss-for-warren-easton.htm"
-    },
-    {
-      "id": "59dc66e1ebd8",
-      "teamId": "iup",
-      "headline": "IUP sweeps Seton Hill in conference opener",
-      "summary": "The Crimson Hawks won 25-23, 25-22, 25-17 at Seton Hill on Friday in their first conference match of the year. Delaney Concannon and Kyra Schmidt each had 8 kills, and IUP is 9-3 and has not lost since August 29.",
-      "date": "2026-09-18",
-      "source": "IUP Athletics",
-      "url": "https://iupathletics.com/news/2026/9/18/womens-volleyball-volleyball-sweeps-seton-hill-to-open-psac-west-play.aspx"
-    },
-    {
-      "id": "5c4efa87e663",
-      "teamId": "yankees",
-      "headline": "Aaron Judge goes on the injured list",
-      "summary": "The Yankees put Judge on the injured list Friday with a strained right calf. He is expected to miss most of what is left of the regular season, which ends September 27.",
-      "date": "2026-09-18",
-      "source": "MLB.com",
-      "url": "https://www.mlb.com/news/aaron-judge-placed-on-injured-list-with-right-calf-strain-september-2026"
-    },
-    {
-      "id": "29bb646104a5",
-      "teamId": "saints",
-      "headline": "Olave and Young are questionable for Sunday",
-      "summary": "The Saints' final report Friday listed receiver Chris Olave with a hamstring problem and pass rusher Chase Young with a calf problem, so both are uncertain at Baltimore. Alvin Kamara and Cam Jordan have no injury tag and are set to play.",
-      "date": "2026-09-18",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/injury-report-baltimore-ravens-vs-new-orleans-saints-2026-nfl-week-2-friday"
     }
   ]
 }
