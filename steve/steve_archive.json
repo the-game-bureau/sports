@@ -7,6 +7,24 @@
   },
   "items": [
     {
+      "id": "7a7bb4227df6",
+      "teamId": "saints",
+      "headline": "Four Saints are out for Sunday's game",
+      "summary": "The Saints said Friday that Pete Werner, Tyler Shough, Barion Brown and Martin Emerson will not play at Tampa Bay. Alvin Kamara practiced all the way through on Friday after two days off and is set to play.",
+      "date": "2026-12-18",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-friday"
+    },
+    {
+      "id": "e172c32131b6",
+      "teamId": "saints",
+      "headline": "Alvin Kamara sits out practice again Thursday",
+      "summary": "Alvin Kamara did not practice Wednesday or Thursday. The Saints put him down for rest and an illness, and he was one of seven players who sat out Thursday.",
+      "date": "2026-12-17",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-thursday"
+    },
+    {
       "id": "96dd1467fa7a",
       "teamId": "texas",
       "headline": "Texas's schedule for next season is out",
@@ -4487,24 +4505,6 @@
       "date": "2026-09-19",
       "source": "Sports Illustrated",
       "url": "https://www.si.com/college/florida/football/baugh-rushes-162-yards-3-tds-gators-beat-auburn-01m2y98k5bzh"
-    },
-    {
-      "id": "969b60ab17db",
-      "teamId": "yankees",
-      "headline": "Yankees lose on a ninth-inning home run",
-      "summary": "Pavin Smith hit a two-run home run in the ninth inning Saturday night and Arizona beat the Yankees 5-3. New York is 89-65 and plays the last game of the series Sunday afternoon.",
-      "date": "2026-09-19",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/yankees-walked-off-diamondbacks-5-034757220.html"
-    },
-    {
-      "id": "ca10d4231e5f",
-      "teamId": "saints",
-      "headline": "Cam Jordan plays his first game of the year",
-      "summary": "The Saints said Saturday that defensive end Cam Jordan is cleared to play Sunday at Baltimore, his first game this season. Alvin Kamara is back too, and the defense has to handle Lamar Jackson and Derrick Henry.",
-      "date": "2026-09-19",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/morning-break-saints-defense-prepares-for-ravens-challenge-cam-jordan-set-to-return-new-orleans-news-headlines-9-19-2026"
     }
   ]
 }

@@ -7,6 +7,24 @@
   },
   "items": [
     {
+      "id": "7a7bb4227df6",
+      "teamId": "saints",
+      "headline": "Four Saints are out for Sunday's game",
+      "summary": "The Saints said Friday that Pete Werner, Tyler Shough, Barion Brown and Martin Emerson will not play at Tampa Bay. Alvin Kamara practiced all the way through on Friday after two days off and is set to play.",
+      "date": "2026-12-18",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-friday"
+    },
+    {
+      "id": "e172c32131b6",
+      "teamId": "saints",
+      "headline": "Alvin Kamara sits out practice again Thursday",
+      "summary": "Alvin Kamara did not practice Wednesday or Thursday. The Saints put him down for rest and an illness, and he was one of seven players who sat out Thursday.",
+      "date": "2026-12-17",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-thursday"
+    },
+    {
       "id": "5cfe0b5ae2c0",
       "teamId": "tulane",
       "headline": "Tulane quarterback Kadin Semonza is leaving",
@@ -4487,24 +4505,6 @@
       "date": "2026-09-01",
       "source": "Yahoo Sports",
       "url": "https://sports.yahoo.com/articles/florida-enters-week-1-encouraging-035756134.html"
-    },
-    {
-      "id": "56c407183322",
-      "teamId": "florida",
-      "headline": "Florida posts its first lineup chart of the year",
-      "summary": "The Gators listed their starters Monday for Saturday's opener against Florida Atlantic. Aaron Philo is the quarterback and Jadan Baugh is the running back, while three players are still competing for the last spot on the defensive line.",
-      "date": "2026-08-31",
-      "source": "Saturday Down South",
-      "url": "https://www.saturdaydownsouth.com/news/college-football/florida-unveils-depth-chart-for-season-opener-against-fau/"
-    },
-    {
-      "id": "c4c9fda0461d",
-      "teamId": "lsu",
-      "headline": "Kiffin will not show his lineup until game day",
-      "summary": "LSU will not hand out its list of starters until Saturday, an hour-of-the-game change from past coaches. Lane Kiffin said Monday that most spots are settled except defensive tackle, where he plans to rotate players.",
-      "date": "2026-08-31",
-      "source": "Tiger Rag",
-      "url": "https://www.tigerrag.com/lsu-football-depth-chart-before-opener-vs-clemson-battle-at-defensive-tackle-says-lane-kiffin/"
     }
   ]
 }

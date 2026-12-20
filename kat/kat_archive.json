@@ -7,6 +7,24 @@
   },
   "items": [
     {
+      "id": "7a7bb4227df6",
+      "teamId": "saints",
+      "headline": "Four Saints are out for Sunday's game",
+      "summary": "The Saints said Friday that Pete Werner, Tyler Shough, Barion Brown and Martin Emerson will not play at Tampa Bay. Alvin Kamara practiced all the way through on Friday after two days off and is set to play.",
+      "date": "2026-12-18",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-friday"
+    },
+    {
+      "id": "e172c32131b6",
+      "teamId": "saints",
+      "headline": "Alvin Kamara sits out practice again Thursday",
+      "summary": "Alvin Kamara did not practice Wednesday or Thursday. The Saints put him down for rest and an illness, and he was one of seven players who sat out Thursday.",
+      "date": "2026-12-17",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-thursday"
+    },
+    {
       "id": "5cfe0b5ae2c0",
       "teamId": "tulane",
       "headline": "Tulane quarterback Kadin Semonza is leaving",
@@ -4487,24 +4505,6 @@
       "date": "2026-08-26",
       "source": "The Reveille",
       "url": "https://lsureveille.com/285622/tigertv/tiger-tv-trending-story-1/lsu-football-awards-braelin-moore-the-prestigious-no-18-jersey/"
-    },
-    {
-      "id": "ab5904c57122",
-      "teamId": "saints",
-      "headline": "Chris Olave hurt at practice, coach says it is minor",
-      "summary": "The receiver landed on his back late in Tuesday's practice and had the wind knocked out of him. Coach Kellen Moore said the injury looks minor.",
-      "date": "2026-08-25",
-      "source": "WWL Radio",
-      "url": "https://www.audacy.com/wwl/local-sports/saints/saints-place-2-on-ir"
-    },
-    {
-      "id": "9483cba6bfca",
-      "teamId": "saints",
-      "headline": "Cornerback Rejzohn Wright out for the season",
-      "summary": "Wright hurt his hip and needs surgery. The Saints put him on the injured list, so he will miss the whole season.",
-      "date": "2026-08-25",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-lose-cornerback-and-special-teamer-rejzohn-wright-to-season-ending-hip-injury"
     }
   ]
 }

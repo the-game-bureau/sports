@@ -3,7 +3,7 @@
   "updated": "2026-12-20",
   "teams": {
     "saints": {
-      "record": "3-10",
+      "record": "4-10",
       "nextGame": {
         "homeAway": "away",
         "opponent": "Tampa Bay Buccaneers",
@@ -18,17 +18,35 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play at Tampa Bay on Sunday, December 20, at noon our time, on Channel 8. New Orleans has won three games and lost ten and has lost five in a row. Carolina beat the Saints 52-35 last Sunday, and that loss means New Orleans cannot reach the playoffs this season. Spencer Rattler threw for 327 yards in that game, the most he has ever thrown for, and Chris Olave caught seven passes for 146 yards. Tampa Bay has won five games and lost eight. The Saints said Friday that four players will not play: Tyler Shough, Barion Brown, Pete Werner and Martin Emerson. Spencer Rattler starts at quarterback again. Alvin Kamara sat out practice Wednesday and Thursday with an illness, then practiced all the way through on Friday, so he is set to play. Tampa Bay will be without its leading runner, Bucky Irving, and its safety Antoine Winfield. On Saturday the Saints moved running back Zamir White and receiver Jalen Cropper up from the practice squad, so both can play."
+        "note": "The Saints won at Tampa Bay 32-20 on Sunday, December 20. That ends five losses in a row. New Orleans has now won four games and lost ten. The Saints were behind 17-6 in the second half and then scored 19 points in a row to go ahead. Audric Estime ran 46 yards for a touchdown. Chris Olave caught a 65-yard touchdown pass from Spencer Rattler, the longest play the Saints have had all season. Chase Young caught a pass the Tampa Bay quarterback threw and ran it to the 3-yard line, and Travis Etienne scored from there. Estime scored again late to finish it. Spencer Rattler threw for 241 yards. Chris Olave had 104 yards, his seventh 100-yard game this season. Linebacker Kaden Elliss hurt his knee in the first quarter and did not come back. The Saints play again next Sunday, December 27, at home against Arizona at noon our time, on Channel 8."
       },
       "lastGame": {
-        "result": "L",
-        "teamScore": 35,
-        "opponentScore": 52,
-        "opponent": "Carolina Panthers",
-        "date": "2026-12-13",
-        "utc": "2026-12-13T18:00Z"
+        "result": "W",
+        "teamScore": 32,
+        "opponentScore": 20,
+        "opponent": "Tampa Bay Buccaneers",
+        "date": "2026-12-20",
+        "utc": "2026-12-20T18:00Z"
       },
       "news": [
+        {
+          "id": "8da8d27a0188",
+          "teamId": "saints",
+          "headline": "Saints win at Tampa Bay 32-20",
+          "summary": "New Orleans trailed 17-6 in the second half and scored 19 points in a row to take the lead. The Saints had lost five games in a row before this one and are now four and ten.",
+          "date": "2026-12-20",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/tampa-bay-buccaneers-vs-new-orleans-saints-2026-week-15-game-recap"
+        },
+        {
+          "id": "27fe70c7c7d2",
+          "teamId": "saints",
+          "headline": "Cameron Jordan moves up the all-time sack list",
+          "summary": "Cameron Jordan got his first sack of the season on Sunday at Tampa Bay. It was the 133rd of his career, which moves him to 15th on the league's all-time list.",
+          "date": "2026-12-20",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/tampa-bay-buccaneers-vs-new-orleans-saints-2026-week-15-game-recap"
+        },
         {
           "id": "efa082a1235c",
           "teamId": "saints",
@@ -37,24 +55,6 @@
           "date": "2026-12-19",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/nfl/articles/zamir-white-jalen-cropper-elevated-194507642.html"
-        },
-        {
-          "id": "7a7bb4227df6",
-          "teamId": "saints",
-          "headline": "Four Saints are out for Sunday's game",
-          "summary": "The Saints said Friday that Pete Werner, Tyler Shough, Barion Brown and Martin Emerson will not play at Tampa Bay. Alvin Kamara practiced all the way through on Friday after two days off and is set to play.",
-          "date": "2026-12-18",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-friday"
-        },
-        {
-          "id": "e172c32131b6",
-          "teamId": "saints",
-          "headline": "Alvin Kamara sits out practice again Thursday",
-          "summary": "Alvin Kamara did not practice Wednesday or Thursday. The Saints put him down for rest and an illness, and he was one of seven players who sat out Thursday.",
-          "date": "2026-12-17",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-thursday"
         }
       ]
     },
