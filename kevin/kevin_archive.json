@@ -7,6 +7,15 @@
   },
   "items": [
     {
+      "id": "27fe70c7c7d2",
+      "teamId": "saints",
+      "headline": "Cameron Jordan moves up the all-time sack list",
+      "summary": "Cameron Jordan got his first sack of the season on Sunday at Tampa Bay. It was the 133rd of his career, which moves him to 15th on the league's all-time list.",
+      "date": "2026-12-20",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/tampa-bay-buccaneers-vs-new-orleans-saints-2026-week-15-game-recap"
+    },
+    {
       "id": "694680dec36f",
       "teamId": "tulane",
       "headline": "Tulane plays Wyoming in the New Mexico Bowl",
@@ -4496,15 +4505,6 @@
       "date": "2026-09-02",
       "source": "Saturday Down South",
       "url": "https://www.saturdaydownsouth.com/news/college-football/lsu-confirms-clemson-season-opener-as-most-credentialed-game-in-tiger-stadium-history/"
-    },
-    {
-      "id": "c09e234fb810",
-      "teamId": "saints",
-      "headline": "Saints claim a cornerback off waivers",
-      "summary": "New Orleans picked up cornerback Decamerion Richardson from Las Vegas on Wednesday. Safety Lorenzo Styles Jr. went on injured reserve, and wide receiver Kevin Austin Jr. and tight end Treyton Welch joined the practice squad.",
-      "date": "2026-09-02",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/decamerion-richardson-treyton-welch-kevin-austin-jr-saints-roster-moves-transaction-alert-september-1-2026"
     }
   ]
 }

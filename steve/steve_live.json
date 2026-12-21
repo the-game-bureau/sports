@@ -130,7 +130,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Texas won its playoff game. The Longhorns beat Boise State 44-18 on Saturday at home in Austin in front of 101,150 people. Next they play Wake Forest in the Rose Bowl in Pasadena, California, on New Year's Day, Friday, January 1, at seven o'clock in the evening on ESPN. Texas has won eleven games and lost three. Wake Forest has won twelve and lost one, the most wins that school has ever had, and it had last week off. This is Wake Forest's first Rose Bowl. Arch Manning threw for 248 yards and three touchdowns against Boise State, and all three went to Ryan Wingo. Derrek Cooper ran for 143 yards. The winner of the Rose Bowl plays again for a place in the national title game."
+        "note": "Texas won its playoff game. The Longhorns beat Boise State 44-18 on Saturday at home in Austin in front of 101,150 people. Next they play Wake Forest in the Rose Bowl in Pasadena, California, on New Year's Day, Friday, January 1, at seven o'clock in the evening on ESPN. Texas has won eleven games and lost three. Wake Forest has won twelve and lost one, the most wins that school has ever had, and it had last week off. This is Wake Forest's first Rose Bowl. Their coach, Jake Dickert, left this month to coach Michigan, and Wake Forest will not let him coach this game. Justin Kramer is running the team instead. Arch Manning threw for 248 yards and three touchdowns against Boise State, and all three went to Ryan Wingo. Derrek Cooper ran for 143 yards. The winner of the Rose Bowl plays again for a place in the national title game."
       },
       "lastGame": {
         "result": "W",
@@ -186,7 +186,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play Arizona at home this Sunday, December 27, at noon our time, on Channel 8. Both teams have won four games and lost ten. New Orleans won at Tampa Bay 32-20 on Sunday, December 20, and that ended five losses in a row. The Saints were behind 17-6 in the second half and then scored 19 points in a row to go ahead. Audric Estime ran 46 yards for a touchdown. Chris Olave caught a 65-yard touchdown pass from Spencer Rattler, the longest play the Saints have had all season. Chase Young caught a pass the Tampa Bay quarterback threw and ran it to the 3-yard line, and Travis Etienne scored from there. Estime scored again late to finish it. Spencer Rattler threw for 241 yards. Chris Olave had 104 yards, his seventh 100-yard game this season. Linebacker Kaden Elliss hurt his knee in the first half and did not come back."
+        "note": "The Saints play Arizona at home this Sunday, December 27, at noon our time, on Channel 8. Both teams have won four games and lost ten. New Orleans won at Tampa Bay 32-20 on Sunday, December 20, and that ended five losses in a row. The Saints were behind 17-6 in the second half and then scored 19 points in a row to go ahead. Audric Estime ran 46 yards for a touchdown. Chris Olave caught a 65-yard touchdown pass from Spencer Rattler, the longest play the Saints have had all season. Chase Young caught a pass the Tampa Bay quarterback threw and ran it to the 3-yard line, and Travis Etienne scored from there. Young also had a sack and picked up two loose balls. No player in the league has done all of that in one game since 2000. Estime scored again late to finish it. Spencer Rattler threw for 241 yards. Chris Olave had 104 yards, his seventh 100-yard game this season. Linebacker Kaden Elliss hurt his knee in the first half and did not come back."
       },
       "lastGame": {
         "result": "W",
@@ -198,19 +198,19 @@
       },
       "news": [
         {
+          "id": "d9b01e191aa9",
+          "teamId": "saints",
+          "headline": "Chase Young has a game nobody has had since 2000",
+          "summary": "In Sunday's win at Tampa Bay, Chase Young had a sack, caught an interception and ran it back 38 yards, forced one fumble and picked up two others. No player in the league has done all of that in the same game since 2000.",
+          "date": "2026-12-20",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/tampa-bay-buccaneers-vs-new-orleans-saints-2026-week-15-game-notes"
+        },
+        {
           "id": "8da8d27a0188",
           "teamId": "saints",
           "headline": "Saints win at Tampa Bay 32-20",
           "summary": "New Orleans trailed 17-6 in the second half and scored 19 points in a row to take the lead. The Saints had lost five games in a row before this one and are now four and ten.",
-          "date": "2026-12-20",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/tampa-bay-buccaneers-vs-new-orleans-saints-2026-week-15-game-recap"
-        },
-        {
-          "id": "27fe70c7c7d2",
-          "teamId": "saints",
-          "headline": "Cameron Jordan moves up the all-time sack list",
-          "summary": "Cameron Jordan got his first sack of the season on Sunday at Tampa Bay. It was the 133rd of his career, which moves him to 15th on the league's all-time list.",
           "date": "2026-12-20",
           "source": "New Orleans Saints",
           "url": "https://www.neworleanssaints.com/news/tampa-bay-buccaneers-vs-new-orleans-saints-2026-week-15-game-recap"

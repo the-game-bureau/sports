@@ -7,6 +7,15 @@
   },
   "items": [
     {
+      "id": "27fe70c7c7d2",
+      "teamId": "saints",
+      "headline": "Cameron Jordan moves up the all-time sack list",
+      "summary": "Cameron Jordan got his first sack of the season on Sunday at Tampa Bay. It was the 133rd of his career, which moves him to 15th on the league's all-time list.",
+      "date": "2026-12-20",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/tampa-bay-buccaneers-vs-new-orleans-saints-2026-week-15-game-recap"
+    },
+    {
       "id": "efa082a1235c",
       "teamId": "saints",
       "headline": "Saints call up two players for Sunday",
@@ -4496,15 +4505,6 @@
       "date": "2026-09-20",
       "source": "NCAA.com",
       "url": "https://www.ncaa.com/news/football/article/2026-09-20/ole-miss-enters-top-five-latest-ap-top-25-college-football-rankings"
-    },
-    {
-      "id": "f7b9c936dcf4",
-      "teamId": "saints",
-      "headline": "Saints win at Baltimore 24-17",
-      "summary": "New Orleans trailed 14-6 at halftime Sunday and scored 18 points after the break to beat the Ravens. Tyler Shough completed 27 of 34 passes for 252 yards, and Julian Blackmon intercepted Lamar Jackson in the last minute to end it.",
-      "date": "2026-09-20",
-      "source": "Crescent City Sports",
-      "url": "https://crescentcitysports.com/saints-take-major-step-forward-with-road-win-over-ravens/"
     }
   ]
 }
