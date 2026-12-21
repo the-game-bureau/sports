@@ -2,10 +2,46 @@
   "meta": {
     "title": "Older Stories",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "note": "Stories that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "694680dec36f",
+      "teamId": "tulane",
+      "headline": "Tulane plays Wyoming in the New Mexico Bowl",
+      "summary": "The Green Wave got its bowl spot on Sunday and will play Wyoming in Albuquerque, New Mexico, on Christmas Eve. It is the first time Tulane has ever played in this bowl game.",
+      "date": "2026-12-06",
+      "source": "WDSU",
+      "url": "https://www.wdsu.com/article/tulane-to-face-wyoming-in-the-new-mexico-bowl/74624253"
+    },
+    {
+      "id": "536ed1eeee41",
+      "teamId": "lsu",
+      "headline": "LSU hires Daniel Da Prato to coach special teams",
+      "summary": "LSU said Wednesday that Daniel Da Prato will run its kicking and punting teams. He had the same job at Minnesota this season and has been a special teams coach for thirteen years.",
+      "date": "2026-12-16",
+      "source": "LSU Athletics",
+      "url": "https://lsusports.net/news/2026/12/16/daniel-da-prato-named-footballs-special-teams-coordinator"
+    },
+    {
+      "id": "78cc5b359bbf",
+      "teamId": "florida",
+      "headline": "Florida's schedule for next season is out",
+      "summary": "The conference gave out the dates on Wednesday. Florida opens at home against South Alabama on August 28, plays Georgia in Tampa on October 30, and finishes at home against Florida State on November 27.",
+      "date": "2026-12-16",
+      "source": "Southeastern Conference",
+      "url": "https://www.secsports.com/news/2026/12/sec-releases-2027-football-schedule"
+    },
+    {
+      "id": "efa082a1235c",
+      "teamId": "saints",
+      "headline": "Saints call up two players for Sunday",
+      "summary": "New Orleans moved running back Zamir White and receiver Jalen Cropper up from the practice squad on Saturday. Both are now able to play at Tampa Bay on Sunday.",
+      "date": "2026-12-19",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/zamir-white-jalen-cropper-elevated-194507642.html"
+    },
     {
       "id": "7a7bb4227df6",
       "teamId": "saints",
@@ -4469,42 +4505,6 @@
       "date": "2026-08-26",
       "source": "WBRZ",
       "url": "https://www.wbrz.com/news/lsu-football-season-opener-against-clemson-sold-out/"
-    },
-    {
-      "id": "d5fcfe44ecc8",
-      "teamId": "lsu",
-      "headline": "Whit Weeks and Trey'Dez Green will wear No. 7",
-      "summary": "LSU gave its famous No. 7 jersey to linebacker Whit Weeks and tight end Trey'Dez Green. The number goes to the team's best playmakers, and past winners include Patrick Peterson and Ja'Marr Chase.",
-      "date": "2026-08-26",
-      "source": "LSU Athletics",
-      "url": "https://lsusports.net/news/2026/08/27/footballs-green-whit-weeks-to-wear-no-7-in-2026"
-    },
-    {
-      "id": "f52aa451ddfd",
-      "teamId": "lsu",
-      "headline": "Kiffin says other schools have a double standard",
-      "summary": "The LSU coach said schools have used court rulings to add players for years and only complained when LSU did it. He spoke about it Tuesday on a national radio show.",
-      "date": "2026-08-26",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/49724296/kiffin-conferences-using-double-standard-court-orders"
-    },
-    {
-      "id": "f6eb95a9180c",
-      "teamId": "lsu",
-      "headline": "SEC bans pro players from returning to college",
-      "summary": "SEC schools voted 16-0 on Tuesday to keep anyone who has played pro football or basketball off their rosters. The rule blocks the two former NFL players LSU planned to add.",
-      "date": "2026-08-26",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/49726430/sec-draws-rule-stop-nfl-nba-wnba-players-returning"
-    },
-    {
-      "id": "15b64b04d204",
-      "teamId": "lsu",
-      "headline": "Braelin Moore will wear LSU's No. 18 jersey",
-      "summary": "LSU gives the No. 18 to the player it thinks leads the team best, and it picked its starting center on Wednesday. Moore will wear it as a patch for the first time against Clemson on September 5.",
-      "date": "2026-08-26",
-      "source": "The Reveille",
-      "url": "https://lsureveille.com/285622/tigertv/tiger-tv-trending-story-1/lsu-football-awards-braelin-moore-the-prestigious-no-18-jersey/"
     }
   ]
 }

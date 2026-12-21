@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in steve.json and are never touched.",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "teams": {
     "tulane": {
       "record": "6-6",
@@ -18,7 +18,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Tulane has its bowl game. The Green Wave plays Wyoming in the New Mexico Bowl on Christmas Eve, Thursday, December 24, at half past one in the afternoon on ESPN. The game is in Albuquerque, New Mexico. Tulane won six games and lost six this season, and Wyoming won seven and lost five. This is the first time Tulane has played in this bowl. Will Hall is coming back as the coach next season. Fifteen Wyoming players have said they are transferring, and their coach says none of them will play in this game. Four or five Tulane players have said they are transferring too, and Will Hall has not said whether they will play."
+        "note": "Tulane has its bowl game. The Green Wave plays Wyoming in the New Mexico Bowl on Christmas Eve, Thursday, December 24, at half past one in the afternoon on ESPN. The game is in Albuquerque, New Mexico. Tulane won six games and lost six this season, and Wyoming won seven and lost five. This is the first time Tulane has played in this bowl. Will Hall is coming back as the coach next season. Fifteen Wyoming players have said they are transferring, and their coach says none of them will play in this game. Four or five Tulane players have said they are transferring too, and Will Hall has not said whether they will play. Defensive lineman Kameron Hamilton has accepted an invitation to play in the Hula Bowl, an all-star game, after the season."
       },
       "lastGame": {
         "result": "L",
@@ -39,6 +39,15 @@
           "url": "https://www.abqjournal.com/sports/portal-activity-seems-to-favor-tulane/3184155"
         },
         {
+          "id": "00bb1dacc28d",
+          "teamId": "tulane",
+          "headline": "Kameron Hamilton will play in the Hula Bowl",
+          "summary": "Tulane defensive lineman Kameron Hamilton has accepted an invitation to the 2027 Hula Bowl. That is an all-star game for college players who are finishing up their careers.",
+          "date": "2026-12-18",
+          "source": "Tulane Athletics",
+          "url": "https://tulanegreenwave.com/news/2026/12/18/footballs-kameron-hamilton-accepts-invitation-to-2027-hula-bowl"
+        },
+        {
           "id": "43a517ff744c",
           "teamId": "tulane",
           "headline": "Eleven Wyoming players will miss the bowl game",
@@ -46,15 +55,6 @@
           "date": "2026-12-12",
           "source": "Wyoming News Now",
           "url": "https://www.wyomingnewsnow.tv/sports/wyoming-football-2026-transfer-portal-tracker/article_879ec212-7d23-4f73-813c-cc2d2b33efeb.html"
-        },
-        {
-          "id": "694680dec36f",
-          "teamId": "tulane",
-          "headline": "Tulane plays Wyoming in the New Mexico Bowl",
-          "summary": "The Green Wave got its bowl spot on Sunday and will play Wyoming in Albuquerque, New Mexico, on Christmas Eve. It is the first time Tulane has ever played in this bowl game.",
-          "date": "2026-12-06",
-          "source": "WDSU",
-          "url": "https://www.wdsu.com/article/tulane-to-face-wyoming-in-the-new-mexico-bowl/74624253"
         }
       ]
     },
@@ -74,7 +74,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Florida has its bowl game. The Gators play Nebraska in the ReliaQuest Bowl in Tampa, Florida, on Thursday, December 31, at eleven o'clock in the morning on ESPN. Florida won eight games and lost four and has won its last three. Nebraska won seven and lost five. Quarterback Aaron Philo has been cleared to practice, and coach Jon Sumrall says he expects Philo to start. If Florida wins, it will have nine wins in a season for the first time since 2019. Running back Jadan Baugh was picked on Monday for a national All-America team. On Thursday the country's coaches picked him for one of their All-America teams too. The football writers also picked coach Jon Sumrall on Thursday as one of five finalists for the award for the best first-year head coach in the country."
+        "note": "Florida has its bowl game. The Gators play Nebraska in the ReliaQuest Bowl in Tampa, Florida, on Thursday, December 31, at eleven o'clock in the morning on ESPN. Florida won eight games and lost four and has won its last three. Nebraska won seven and lost five. Quarterback Aaron Philo has been cleared to practice, and coach Jon Sumrall says he expects Philo to start. If Florida wins, it will have nine wins in a season for the first time since 2019. Running back Jadan Baugh was picked on Monday for a national All-America team. On Thursday the country's coaches picked him for one of their All-America teams too. The football writers also picked coach Jon Sumrall on Thursday as one of five finalists for the award for the best first-year head coach in the country. Receiver Vernell Brown III, who missed the last two months with a hurt knee, said on Friday that he is coming back to Florida next season."
       },
       "lastGame": {
         "result": "W",
@@ -86,13 +86,13 @@
       },
       "news": [
         {
-          "id": "0e93f51dc96b",
+          "id": "ec7178aabf88",
           "teamId": "florida",
-          "headline": "Jon Sumrall is a finalist for a coaching award",
-          "summary": "Football writers picked Florida's coach Thursday as one of five finalists for the award for the best first-year head coach in the country. Florida won four more games this season than last, the biggest jump in the league.",
-          "date": "2026-12-17",
-          "source": "Florida Gators",
-          "url": "https://floridagators.com/news/2026/12/17/football-jon-sumrall-named-fwaa-steve-spurrier-first-year-coach-of-the-year-award"
+          "headline": "Vernell Brown III is coming back to Florida",
+          "summary": "Receiver Vernell Brown III says he will play for the Gators again next season. He missed the last two months of this season with a hurt right knee.",
+          "date": "2026-12-19",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50829870/florida-receiver-vernell-brown-iii-return-gators-27"
         },
         {
           "id": "87b7300a4fa6",
@@ -104,13 +104,13 @@
           "url": "https://floridagators.com/news/2026/12/17/football-baugh-named-afca-fbs-coaches-second-team-all-american"
         },
         {
-          "id": "78cc5b359bbf",
+          "id": "0e93f51dc96b",
           "teamId": "florida",
-          "headline": "Florida's schedule for next season is out",
-          "summary": "The conference gave out the dates on Wednesday. Florida opens at home against South Alabama on August 28, plays Georgia in Tampa on October 30, and finishes at home against Florida State on November 27.",
-          "date": "2026-12-16",
-          "source": "Southeastern Conference",
-          "url": "https://www.secsports.com/news/2026/12/sec-releases-2027-football-schedule"
+          "headline": "Jon Sumrall is a finalist for a coaching award",
+          "summary": "Football writers picked Florida's coach Thursday as one of five finalists for the award for the best first-year head coach in the country. Florida won four more games this season than last, the biggest jump in the league.",
+          "date": "2026-12-17",
+          "source": "Florida Gators",
+          "url": "https://floridagators.com/news/2026/12/17/football-jon-sumrall-named-fwaa-steve-spurrier-first-year-coach-of-the-year-award"
         }
       ]
     },
@@ -173,20 +173,20 @@
     "saints": {
       "record": "4-10",
       "nextGame": {
-        "homeAway": "away",
-        "opponent": "Tampa Bay Buccaneers",
-        "date": "2026-12-20",
-        "utc": "2026-12-20T18:00Z",
+        "homeAway": "home",
+        "opponent": "Arizona Cardinals",
+        "date": "2026-12-27",
+        "utc": "2026-12-27T18:00Z",
         "time": "12:00 PM",
-        "venue": "Raymond James Stadium",
-        "city": "Tampa, FL",
+        "venue": "Caesars Superdome",
+        "city": "New Orleans, LA",
         "tv": {
           "name": "Fox 8 (WVUE)",
           "logo": "images/fox8.png",
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints won at Tampa Bay 32-20 on Sunday, December 20. That ends five losses in a row. New Orleans has now won four games and lost ten. The Saints were behind 17-6 in the second half and then scored 19 points in a row to go ahead. Audric Estime ran 46 yards for a touchdown. Chris Olave caught a 65-yard touchdown pass from Spencer Rattler, the longest play the Saints have had all season. Chase Young caught a pass the Tampa Bay quarterback threw and ran it to the 3-yard line, and Travis Etienne scored from there. Estime scored again late to finish it. Spencer Rattler threw for 241 yards. Chris Olave had 104 yards, his seventh 100-yard game this season. Linebacker Kaden Elliss hurt his knee in the first quarter and did not come back. The Saints play again next Sunday, December 27, at home against Arizona at noon our time, on Channel 8."
+        "note": "The Saints play Arizona at home this Sunday, December 27, at noon our time, on Channel 8. Both teams have won four games and lost ten. New Orleans won at Tampa Bay 32-20 on Sunday, December 20, and that ended five losses in a row. The Saints were behind 17-6 in the second half and then scored 19 points in a row to go ahead. Audric Estime ran 46 yards for a touchdown. Chris Olave caught a 65-yard touchdown pass from Spencer Rattler, the longest play the Saints have had all season. Chase Young caught a pass the Tampa Bay quarterback threw and ran it to the 3-yard line, and Travis Etienne scored from there. Estime scored again late to finish it. Spencer Rattler threw for 241 yards. Chris Olave had 104 yards, his seventh 100-yard game this season. Linebacker Kaden Elliss hurt his knee in the first half and did not come back."
       },
       "lastGame": {
         "result": "W",
@@ -216,13 +216,13 @@
           "url": "https://www.neworleanssaints.com/news/tampa-bay-buccaneers-vs-new-orleans-saints-2026-week-15-game-recap"
         },
         {
-          "id": "efa082a1235c",
+          "id": "20b7e024730f",
           "teamId": "saints",
-          "headline": "Saints call up two players for Sunday",
-          "summary": "New Orleans moved running back Zamir White and receiver Jalen Cropper up from the practice squad on Saturday. Both are now able to play at Tampa Bay on Sunday.",
-          "date": "2026-12-19",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/zamir-white-jalen-cropper-elevated-194507642.html"
+          "headline": "Kaden Elliss hurts his knee at Tampa Bay",
+          "summary": "Linebacker Kaden Elliss limped off in the first half of Sunday's win and did not come back. The Saints have not said yet how long he will be out.",
+          "date": "2026-12-20",
+          "source": "NFL.com",
+          "url": "https://nfl.com/news/notable-injuries-news-sunday-week-15-games-2026"
         }
       ]
     },

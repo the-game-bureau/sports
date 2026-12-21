@@ -2,10 +2,37 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "efa082a1235c",
+      "teamId": "saints",
+      "headline": "Saints call up two players for Sunday",
+      "summary": "New Orleans moved running back Zamir White and receiver Jalen Cropper up from the practice squad on Saturday. Both are now able to play at Tampa Bay on Sunday.",
+      "date": "2026-12-19",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/zamir-white-jalen-cropper-elevated-194507642.html"
+    },
+    {
+      "id": "78cc5b359bbf",
+      "teamId": "florida",
+      "headline": "Florida's schedule for next season is out",
+      "summary": "The conference gave out the dates on Wednesday. Florida opens at home against South Alabama on August 28, plays Georgia in Tampa on October 30, and finishes at home against Florida State on November 27.",
+      "date": "2026-12-16",
+      "source": "Southeastern Conference",
+      "url": "https://www.secsports.com/news/2026/12/sec-releases-2027-football-schedule"
+    },
+    {
+      "id": "694680dec36f",
+      "teamId": "tulane",
+      "headline": "Tulane plays Wyoming in the New Mexico Bowl",
+      "summary": "The Green Wave got its bowl spot on Sunday and will play Wyoming in Albuquerque, New Mexico, on Christmas Eve. It is the first time Tulane has ever played in this bowl game.",
+      "date": "2026-12-06",
+      "source": "WDSU",
+      "url": "https://www.wdsu.com/article/tulane-to-face-wyoming-in-the-new-mexico-bowl/74624253"
+    },
     {
       "id": "7a7bb4227df6",
       "teamId": "saints",
@@ -4478,33 +4505,6 @@
       "date": "2026-09-20",
       "source": "Crescent City Sports",
       "url": "https://crescentcitysports.com/saints-take-major-step-forward-with-road-win-over-ravens/"
-    },
-    {
-      "id": "84e950e985e3",
-      "teamId": "tulane",
-      "headline": "Kansas State beats Tulane 31-20",
-      "summary": "Tulane scored on its opening drive Saturday morning, but Kansas State quarterback Avery Johnson ran for 152 yards and two touchdowns and the Wildcats pulled away. Kicker Cooper Helmke made a 58-yard field goal, the longest in Tulane history, and the Green Wave are now 1-2.",
-      "date": "2026-09-19",
-      "source": "Crescent City Sports",
-      "url": "https://crescentcitysports.com/tulane-battles-but-falls-31-20-to-dynamic-johnson-kansas-state/"
-    },
-    {
-      "id": "ef04e1444595",
-      "teamId": "yankees",
-      "headline": "Aaron Judge hopes to be back for the playoffs",
-      "summary": "Judge said he would like to return by the postseason after going on the injured list with a strained right calf. Manager Aaron Boone would not say when Judge will play again.",
-      "date": "2026-09-19",
-      "source": "ESPN",
-      "url": "https://www.espn.com/mlb/story/_/id/49983428/judge-hopes-back-october-no-line-return"
-    },
-    {
-      "id": "76a03d7459ef",
-      "teamId": "florida",
-      "headline": "Florida beats Auburn 44-39 and is 3-0",
-      "summary": "Jadan Baugh ran for 162 yards and three touchdowns Saturday night at Auburn, and Aaron Philo threw for 202 more. Auburn scored twice late, but Florida held on and is 3-0 for the first time since 2019.",
-      "date": "2026-09-19",
-      "source": "Sports Illustrated",
-      "url": "https://www.si.com/college/florida/football/baugh-rushes-162-yards-3-tds-gators-beat-auburn-01m2y98k5bzh"
     }
   ]
 }
