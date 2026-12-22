@@ -2,10 +2,19 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-21",
+    "updated": "2026-12-22",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "20b7e024730f",
+      "teamId": "saints",
+      "headline": "Kaden Elliss hurts his knee at Tampa Bay",
+      "summary": "Linebacker Kaden Elliss limped off in the first half of Sunday's win and did not come back. The Saints have not said yet how long he will be out.",
+      "date": "2026-12-20",
+      "source": "NFL.com",
+      "url": "https://nfl.com/news/notable-injuries-news-sunday-week-15-games-2026"
+    },
     {
       "id": "27fe70c7c7d2",
       "teamId": "saints",
@@ -4496,15 +4505,6 @@
       "date": "2026-09-20",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/2026-nfl-week-2-baltimore-ravens-vs-new-orleans-saints-game-notes"
-    },
-    {
-      "id": "355cab15b82c",
-      "teamId": "texas",
-      "headline": "Texas is still No. 1 with Tennessee next",
-      "summary": "The Longhorns kept the top spot in the new Associated Press Top 25 on Sunday after beating UTSA 30-6. They play Saturday morning at Tennessee, which is ranked No. 14.",
-      "date": "2026-09-20",
-      "source": "NCAA.com",
-      "url": "https://www.ncaa.com/news/football/article/2026-09-20/ole-miss-enters-top-five-latest-ap-top-25-college-football-rankings"
     }
   ]
 }
