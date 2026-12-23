@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links and leagues live in kevin.json and are never touched.",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "teams": {
     "saints": {
       "record": "4-10",
@@ -74,7 +74,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Florida has its bowl game. The Gators play Nebraska in the ReliaQuest Bowl in Tampa, Florida, on Thursday, December 31, at eleven o'clock in the morning on ESPN. Florida won eight games and lost four and has won its last three. Nebraska won seven and lost five. Quarterback Aaron Philo has been cleared to practice, and coach Jon Sumrall says he expects Philo to start. If Florida wins, it will have nine wins in a season for the first time since 2019. Running back Jadan Baugh was picked on Monday for a national All-America team. On Thursday the country's coaches picked him for one of their All-America teams too. The football writers also picked coach Jon Sumrall on Thursday as one of five finalists for the award for the best first-year head coach in the country. Receiver Vernell Brown III, who missed the last two months with a hurt knee, said on Friday that he is coming back to Florida next season."
+        "note": "Florida has its bowl game. The Gators play Nebraska in the ReliaQuest Bowl in Tampa, Florida, on Thursday, December 31, at eleven o'clock in the morning on ESPN. Florida won eight games and lost four and has won its last three. Nebraska won seven and lost five. Quarterback Aaron Philo has been cleared to practice, and coach Jon Sumrall says he expects Philo to start. If Florida wins, it will have nine wins in a season for the first time since 2019. Running back Jadan Baugh was picked on Monday for a national All-America team. On Thursday the country's coaches picked him for one of their All-America teams too. The football writers also picked coach Jon Sumrall on Thursday as one of five finalists for the award for the best first-year head coach in the country. Receiver Vernell Brown III, who missed the last two months with a hurt knee, said on Friday that he is coming back to Florida next season. The team also set a school record for grades this fall. Its players earned a 3.57 grade average, and 21 of them had a perfect 4.0."
       },
       "lastGame": {
         "result": "W",
@@ -85,6 +85,15 @@
         "utc": "2026-11-27T20:30Z"
       },
       "news": [
+        {
+          "id": "7f43ea3f3ad3",
+          "teamId": "florida",
+          "headline": "Florida football sets a school record for grades",
+          "summary": "Florida's football players earned a 3.57 grade average this fall, a school record for a fall semester. Nine out of ten of them, 106 players, had a 3.0 or better, and 21 had a perfect 4.0.",
+          "date": "2026-12-22",
+          "source": "Florida Gators",
+          "url": "https://floridagators.com/news/2026/12/22/gators-football-continues-record-setting-academic-excellence"
+        },
         {
           "id": "ec7178aabf88",
           "teamId": "florida",
@@ -102,15 +111,6 @@
           "date": "2026-12-17",
           "source": "Florida Gators",
           "url": "https://floridagators.com/news/2026/12/17/football-baugh-named-afca-fbs-coaches-second-team-all-american"
-        },
-        {
-          "id": "0e93f51dc96b",
-          "teamId": "florida",
-          "headline": "Jon Sumrall is a finalist for a coaching award",
-          "summary": "Football writers picked Florida's coach Thursday as one of five finalists for the award for the best first-year head coach in the country. Florida won four more games this season than last, the biggest jump in the league.",
-          "date": "2026-12-17",
-          "source": "Florida Gators",
-          "url": "https://floridagators.com/news/2026/12/17/football-jon-sumrall-named-fwaa-steve-spurrier-first-year-coach-of-the-year-award"
         }
       ]
     },

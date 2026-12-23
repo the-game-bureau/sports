@@ -2,10 +2,19 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "The Game Bureau",
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "0e93f51dc96b",
+      "teamId": "florida",
+      "headline": "Jon Sumrall is a finalist for a coaching award",
+      "summary": "Football writers picked Florida's coach Thursday as one of five finalists for the award for the best first-year head coach in the country. Florida won four more games this season than last, the biggest jump in the league.",
+      "date": "2026-12-17",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/17/football-jon-sumrall-named-fwaa-steve-spurrier-first-year-coach-of-the-year-award"
+    },
     {
       "id": "20b7e024730f",
       "teamId": "saints",
@@ -4496,15 +4505,6 @@
       "date": "2026-09-03",
       "source": "Florida Gators",
       "url": "https://floridagators.com/news/2026/9/3/football-sold-out-florida-atlantic-game-marks-19th-straight-sellout-for-gators"
-    },
-    {
-      "id": "84324a250923",
-      "teamId": "saints",
-      "headline": "Saints let go of two hurt players",
-      "summary": "The Saints released running back Devin Neal and pass rusher Michael Heldman, who were both hurt in the preseason. The team paid them for their recovery time, and it can sign them again later.",
-      "date": "2026-09-03",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/saints-surprisingly-waive-two-players-215850908.html"
     }
   ]
 }

@@ -2,10 +2,19 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "0e93f51dc96b",
+      "teamId": "florida",
+      "headline": "Jon Sumrall is a finalist for a coaching award",
+      "summary": "Football writers picked Florida's coach Thursday as one of five finalists for the award for the best first-year head coach in the country. Florida won four more games this season than last, the biggest jump in the league.",
+      "date": "2026-12-17",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/17/football-jon-sumrall-named-fwaa-steve-spurrier-first-year-coach-of-the-year-award"
+    },
     {
       "id": "20b7e024730f",
       "teamId": "saints",
@@ -4496,15 +4505,6 @@
       "date": "2026-09-20",
       "source": "Associated Press",
       "url": "https://www.wral.com/news/ap/62160-arenado-hits-grand-slam-in-the-diamondbacks-8-4-victory-over-the-yankees/"
-    },
-    {
-      "id": "19cf7cba8aa8",
-      "teamId": "saints",
-      "headline": "Tyler Shough has the most yards since Drew Brees",
-      "summary": "Shough has thrown for 662 yards in the Saints' first two games. No Saints quarterback has started a season with more since Drew Brees threw for 669 in 2009.",
-      "date": "2026-09-20",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/2026-nfl-week-2-baltimore-ravens-vs-new-orleans-saints-game-notes"
     }
   ]
 }

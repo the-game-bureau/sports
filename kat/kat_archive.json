@@ -2,10 +2,19 @@
   "meta": {
     "title": "Older Stories",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "note": "Stories that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "0e93f51dc96b",
+      "teamId": "florida",
+      "headline": "Jon Sumrall is a finalist for a coaching award",
+      "summary": "Football writers picked Florida's coach Thursday as one of five finalists for the award for the best first-year head coach in the country. Florida won four more games this season than last, the biggest jump in the league.",
+      "date": "2026-12-17",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/17/football-jon-sumrall-named-fwaa-steve-spurrier-first-year-coach-of-the-year-award"
+    },
     {
       "id": "20b7e024730f",
       "teamId": "saints",
@@ -4496,15 +4505,6 @@
       "date": "2026-08-27",
       "source": "Tiger Rag",
       "url": "https://www.tigerrag.com/secs-ban-on-lsus-nfl-commitments-is-illegal-says-their-attorney-tony-clayton/"
-    },
-    {
-      "id": "62d1bab94ea4",
-      "teamId": "saints",
-      "headline": "Saints will rest starters in Friday game at Dallas",
-      "summary": "Coach Kellen Moore said most of the starters will not play in the last preseason game at Dallas on Friday night. They already got their work in during three joint practices with the Cowboys.",
-      "date": "2026-08-26",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/new-orleans-saints-starters-will-sit-out-preseason-finale-against-dallas-2026"
     }
   ]
 }
