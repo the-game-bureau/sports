@@ -18,7 +18,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play Arizona at home this Sunday, December 27, at noon our time, on Channel 8. Both teams have won four games and lost ten. Quarterback Tyler Shough is still out with a hurt shoulder, so Spencer Rattler starts again. New Orleans won at Tampa Bay 32-20 on Sunday, December 20, and that ended five losses in a row. The Saints were behind 17-6 in the second half and then scored 19 points in a row to go ahead. Audric Estime ran 46 yards for a touchdown. Chris Olave caught a 65-yard touchdown pass from Spencer Rattler, the longest play the Saints have had all season. Chase Young caught a pass the Tampa Bay quarterback threw and ran it to the 3-yard line, and Travis Etienne scored from there. Young also had a sack and picked up two loose balls. No player in the league has done all of that in one game since 2000. Estime scored again late to finish it. Spencer Rattler threw for 241 yards. Chris Olave had 104 yards, his seventh 100-yard game this season. Linebacker Kaden Elliss hurt his knee in the first half and did not come back."
+        "note": "The Saints play Arizona at home this Sunday, December 27, at noon our time, on Channel 8. Both teams have won four games and lost ten. Quarterback Tyler Shough is still out with a hurt shoulder, so Spencer Rattler starts again. New Orleans won at Tampa Bay 32-20 on Sunday, December 20, and that ended five losses in a row. The Saints were behind 17-6 in the second half and then scored 19 points in a row to go ahead. Audric Estime ran 46 yards for a touchdown. Chris Olave caught a 65-yard touchdown pass from Spencer Rattler, the longest play the Saints have had all season. Chase Young caught a pass the Tampa Bay quarterback threw and ran it to the 3-yard line, and Travis Etienne scored from there. Young also had a sack and picked up two loose balls. No player in the league has done all of that in one game since 2000. Estime scored again late to finish it. Spencer Rattler threw for 241 yards. Chris Olave had 104 yards, his seventh 100-yard game this season. Linebacker Kaden Elliss hurt his knee in the first half and did not come back. On Wednesday the league named Chase Young the best defensive player in the conference for last week. Kaden Elliss was back at practice on Wednesday and did part of it. Receiver Barion Brown did not practice because of a hurt knee."
       },
       "lastGame": {
         "result": "W",
@@ -30,6 +30,15 @@
       },
       "news": [
         {
+          "id": "0ebae4f2d01d",
+          "teamId": "saints",
+          "headline": "Chase Young is the NFC defensive player of the week",
+          "summary": "The league picked Chase Young on Wednesday as the best defensive player in the conference for last week. He took the ball away from Tampa Bay three times in the win, and it is the first time he has won this award.",
+          "date": "2026-12-23",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/chase-young-edge-nfc-defensive-player-of-the-week-2026-nfl-week-15-saints-buccaneers"
+        },
+        {
           "id": "6294fadc437c",
           "teamId": "saints",
           "headline": "Tyler Shough will not play against Arizona",
@@ -37,15 +46,6 @@
           "date": "2026-12-21",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/nfl/articles/saints-kellen-moore-leaves-door-232245687.html"
-        },
-        {
-          "id": "d9b01e191aa9",
-          "teamId": "saints",
-          "headline": "Chase Young has a game nobody has had since 2000",
-          "summary": "In Sunday's win at Tampa Bay, Chase Young had a sack, caught an interception and ran it back 38 yards, forced one fumble and picked up two others. No player in the league has done all of that in the same game since 2000.",
-          "date": "2026-12-20",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/tampa-bay-buccaneers-vs-new-orleans-saints-2026-week-15-game-notes"
         },
         {
           "id": "8da8d27a0188",
@@ -186,7 +186,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Tulane has its bowl game. The Green Wave plays Wyoming in the New Mexico Bowl on Christmas Eve, Thursday, December 24, at half past one in the afternoon on ESPN. The game is in Albuquerque, New Mexico. Tulane won six games and lost six this season, and Wyoming won seven and lost five. This is the first time Tulane has played in this bowl. Will Hall is coming back as the coach next season. Fifteen Wyoming players have said they are transferring, and their coach says none of them will play in this game. Four or five Tulane players have said they are transferring too, and Will Hall has not said whether they will play. Defensive lineman Kameron Hamilton has accepted an invitation to play in the Hula Bowl, an all-star game, after the season."
+        "note": "Tulane has its bowl game. The Green Wave plays Wyoming in the New Mexico Bowl on Christmas Eve, Thursday, December 24, at half past one in the afternoon on ESPN. The game is in Albuquerque, New Mexico. Tulane won six games and lost six this season, and Wyoming won seven and lost five. This is the first time Tulane has played in this bowl. Will Hall is coming back as the coach next season. Fifteen Wyoming players have said they are transferring, and their coach says none of them will play in this game. Four or five Tulane players have said they are transferring too, and Will Hall has not said whether they will play. Defensive lineman Kameron Hamilton has accepted an invitation to play in the Hula Bowl, an all-star game, after the season. Wyoming's quarterback Tyler Hughes is back for this game. He missed the last three games of the season with a broken bone in his arm."
       },
       "lastGame": {
         "result": "L",

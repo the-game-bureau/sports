@@ -7,6 +7,15 @@
   },
   "items": [
     {
+      "id": "d9b01e191aa9",
+      "teamId": "saints",
+      "headline": "Chase Young has a game nobody has had since 2000",
+      "summary": "In Sunday's win at Tampa Bay, Chase Young had a sack, caught an interception and ran it back 38 yards, forced one fumble and picked up two others. No player in the league has done all of that in the same game since 2000.",
+      "date": "2026-12-20",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/tampa-bay-buccaneers-vs-new-orleans-saints-2026-week-15-game-notes"
+    },
+    {
       "id": "0e93f51dc96b",
       "teamId": "florida",
       "headline": "Jon Sumrall is a finalist for a coaching award",
@@ -4496,15 +4505,6 @@
       "date": "2026-09-20",
       "source": "247Sports",
       "url": "https://247sports.com/college/texas/article/texas-edge-colin-simmons-leaves-saturdays-game-vs-utsa-and-is-wearing-a-protective-walking-boot-290203637/"
-    },
-    {
-      "id": "c643303058c3",
-      "teamId": "yankees",
-      "headline": "Arizona beats the Yankees 8-4 on a grand slam",
-      "summary": "The Yankees hit three home runs in the third inning Sunday off Corbin Burnes, but Nolan Arenado hit a grand slam in the fifth and Arizona won 8-4. New York is 89-66 and opens a four-game home series against Tampa Bay on Tuesday.",
-      "date": "2026-09-20",
-      "source": "Associated Press",
-      "url": "https://www.wral.com/news/ap/62160-arenado-hits-grand-slam-in-the-diamondbacks-8-4-victory-over-the-yankees/"
     }
   ]
 }
