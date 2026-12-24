@@ -7,6 +7,24 @@
   },
   "items": [
     {
+      "id": "43a517ff744c",
+      "teamId": "tulane",
+      "headline": "Eleven Wyoming players will miss the bowl game",
+      "summary": "Eleven Wyoming players have said they are transferring to other schools, and Wyoming says none of them will play against Tulane on Christmas Eve. One of them is Wyoming's starting right tackle.",
+      "date": "2026-12-12",
+      "source": "Wyoming News Now",
+      "url": "https://www.wyomingnewsnow.tv/sports/wyoming-football-2026-transfer-portal-tracker/article_879ec212-7d23-4f73-813c-cc2d2b33efeb.html"
+    },
+    {
+      "id": "8da8d27a0188",
+      "teamId": "saints",
+      "headline": "Saints win at Tampa Bay 32-20",
+      "summary": "New Orleans trailed 17-6 in the second half and scored 19 points in a row to take the lead. The Saints had lost five games in a row before this one and are now four and ten.",
+      "date": "2026-12-20",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/tampa-bay-buccaneers-vs-new-orleans-saints-2026-week-15-game-recap"
+    },
+    {
       "id": "d9b01e191aa9",
       "teamId": "saints",
       "headline": "Chase Young has a game nobody has had since 2000",
@@ -4487,24 +4505,6 @@
       "date": "2026-09-20",
       "source": "Sports Illustrated",
       "url": "https://www.si.com/college/tulane/news/tulane-s-helmke-works-through-injuries-sets-school-fg-record-01m2zk2yv9xc"
-    },
-    {
-      "id": "482b7034617e",
-      "teamId": "florida",
-      "headline": "Florida is ranked for the first time under Sumrall",
-      "summary": "The Gators are No. 21 in the new Associated Press Top 25, which came out Sunday, after their 44-39 win at Auburn. It is the first time Florida has been ranked since Jon Sumrall became the coach.",
-      "date": "2026-09-20",
-      "source": "NCAA.com",
-      "url": "https://www.ncaa.com/news/football/article/2026-09-20/ole-miss-enters-top-five-latest-ap-top-25-college-football-rankings"
-    },
-    {
-      "id": "57a5c11907c2",
-      "teamId": "texas",
-      "headline": "Colin Simmons leaves the UTSA game in a boot",
-      "summary": "Texas pass rusher Colin Simmons sat out the second half of Saturday's win and watched from the sideline in a walking boot. Coach Steve Sarkisian said taking him out was a precaution and that he expects Simmons back for Saturday's game at Tennessee.",
-      "date": "2026-09-20",
-      "source": "247Sports",
-      "url": "https://247sports.com/college/texas/article/texas-edge-colin-simmons-leaves-saturdays-game-vs-utsa-and-is-wearing-a-protective-walking-boot-290203637/"
     }
   ]
 }

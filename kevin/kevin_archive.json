@@ -7,6 +7,24 @@
   },
   "items": [
     {
+      "id": "43a517ff744c",
+      "teamId": "tulane",
+      "headline": "Eleven Wyoming players will miss the bowl game",
+      "summary": "Eleven Wyoming players have said they are transferring to other schools, and Wyoming says none of them will play against Tulane on Christmas Eve. One of them is Wyoming's starting right tackle.",
+      "date": "2026-12-12",
+      "source": "Wyoming News Now",
+      "url": "https://www.wyomingnewsnow.tv/sports/wyoming-football-2026-transfer-portal-tracker/article_879ec212-7d23-4f73-813c-cc2d2b33efeb.html"
+    },
+    {
+      "id": "8da8d27a0188",
+      "teamId": "saints",
+      "headline": "Saints win at Tampa Bay 32-20",
+      "summary": "New Orleans trailed 17-6 in the second half and scored 19 points in a row to take the lead. The Saints had lost five games in a row before this one and are now four and ten.",
+      "date": "2026-12-20",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/tampa-bay-buccaneers-vs-new-orleans-saints-2026-week-15-game-recap"
+    },
+    {
       "id": "d9b01e191aa9",
       "teamId": "saints",
       "headline": "Chase Young has a game nobody has had since 2000",
@@ -4487,24 +4505,6 @@
       "date": "2026-09-03",
       "source": "NBC Sports",
       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/judge-grants-injunction-allowing-lsu-to-sign-former-nfl-players"
-    },
-    {
-      "id": "75b3972937d4",
-      "teamId": "lsu",
-      "headline": "SEC sues LSU and coach Lane Kiffin",
-      "summary": "The Southeastern Conference sued LSU and Lane Kiffin in federal court on Thursday. It says they ran a campaign to bring former pro players onto the roster, which conference rules do not allow.",
-      "date": "2026-09-03",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/sec-lawsuit-lsu-lane-kiffin-nfl-players/"
-    },
-    {
-      "id": "8294a3248886",
-      "teamId": "lsu",
-      "headline": "College GameDay comes to LSU on Saturday",
-      "summary": "ESPN's Saturday morning football show will broadcast from the LSU campus before the Clemson game. Louisiana singer Lainey Wilson will pick the games and perform.",
-      "date": "2026-09-03",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/where-college-gameday-week-location-110103472.html"
     }
   ]
 }

@@ -7,6 +7,24 @@
   },
   "items": [
     {
+      "id": "43a517ff744c",
+      "teamId": "tulane",
+      "headline": "Eleven Wyoming players will miss the bowl game",
+      "summary": "Eleven Wyoming players have said they are transferring to other schools, and Wyoming says none of them will play against Tulane on Christmas Eve. One of them is Wyoming's starting right tackle.",
+      "date": "2026-12-12",
+      "source": "Wyoming News Now",
+      "url": "https://www.wyomingnewsnow.tv/sports/wyoming-football-2026-transfer-portal-tracker/article_879ec212-7d23-4f73-813c-cc2d2b33efeb.html"
+    },
+    {
+      "id": "8da8d27a0188",
+      "teamId": "saints",
+      "headline": "Saints win at Tampa Bay 32-20",
+      "summary": "New Orleans trailed 17-6 in the second half and scored 19 points in a row to take the lead. The Saints had lost five games in a row before this one and are now four and ten.",
+      "date": "2026-12-20",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/tampa-bay-buccaneers-vs-new-orleans-saints-2026-week-15-game-recap"
+    },
+    {
       "id": "d9b01e191aa9",
       "teamId": "saints",
       "headline": "Chase Young has a game nobody has had since 2000",
@@ -4487,24 +4505,6 @@
       "date": "2026-08-27",
       "source": "CBS Sports",
       "url": "https://www.cbssports.com/college-football/news/texas-judge-sec-former-pro-athletes/"
-    },
-    {
-      "id": "544844f2b051",
-      "teamId": "lsu",
-      "headline": "SEC will suspend coaches who sign pro players",
-      "summary": "A school that adds a former pro player now loses its head coach for half a season and pays a large fine. The 15 other SEC schools voted for the penalties and LSU did not vote.",
-      "date": "2026-08-27",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/49734134/sources-sec-suspend-head-coaches-add-pro-players"
-    },
-    {
-      "id": "b9682dcfdbdb",
-      "teamId": "saints",
-      "headline": "Three kickers still fighting for the Saints job",
-      "summary": "Tanner Brown made all eight of his field goal tries at Wednesday's practice, while Charlie Smyth and Daniel Carlson each missed one. Coach Kellen Moore says he wants to see them kick in Friday's game at Dallas before he picks one.",
-      "date": "2026-08-27",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/several-saints-prepare-to-make-a-final-case-for-roster-spots-in-the-preseason-finale"
     }
   ]
 }

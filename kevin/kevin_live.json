@@ -18,7 +18,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play Arizona at home this Sunday, December 27, at noon our time, on Channel 8. Both teams have won four games and lost ten. Quarterback Tyler Shough is still out with a hurt shoulder, so Spencer Rattler starts again. New Orleans won at Tampa Bay 32-20 on Sunday, December 20, and that ended five losses in a row. The Saints were behind 17-6 in the second half and then scored 19 points in a row to go ahead. Audric Estime ran 46 yards for a touchdown. Chris Olave caught a 65-yard touchdown pass from Spencer Rattler, the longest play the Saints have had all season. Chase Young caught a pass the Tampa Bay quarterback threw and ran it to the 3-yard line, and Travis Etienne scored from there. Young also had a sack and picked up two loose balls. No player in the league has done all of that in one game since 2000. Estime scored again late to finish it. Spencer Rattler threw for 241 yards. Chris Olave had 104 yards, his seventh 100-yard game this season. Linebacker Kaden Elliss hurt his knee in the first half and did not come back. On Wednesday the league named Chase Young the best defensive player in the conference for last week. Kaden Elliss was back at practice on Wednesday and did part of it. Receiver Barion Brown did not practice because of a hurt knee."
+        "note": "The Saints play Arizona at home this Sunday, December 27, at noon our time, on Channel 8. Both teams have won four games and lost ten. Quarterback Tyler Shough is still out with a hurt shoulder, so Spencer Rattler starts again. New Orleans won at Tampa Bay 32-20 on Sunday, December 20, and that ended five losses in a row. The Saints were behind 17-6 in the second half and then scored 19 points in a row to go ahead. Audric Estime ran 46 yards for a touchdown. Chris Olave caught a 65-yard touchdown pass from Spencer Rattler, the longest play the Saints have had all season. Chase Young caught a pass the Tampa Bay quarterback threw and ran it to the 3-yard line, and Travis Etienne scored from there. Young also had a sack and picked up two loose balls. No player in the league has done all of that in one game since 2000. Estime scored again late to finish it. Spencer Rattler threw for 241 yards. Chris Olave had 104 yards, his seventh 100-yard game this season. Linebacker Kaden Elliss hurt his knee in the first half and did not come back. On Wednesday the league named Chase Young the best defensive player in the conference for last week. Kaden Elliss was back at practice on Wednesday and did part of it, and on Thursday he did all of it, so he looks ready to play. Receiver Barion Brown has a hurt knee and has not practiced all week."
       },
       "lastGame": {
         "result": "W",
@@ -29,6 +29,15 @@
         "utc": "2026-12-20T18:00Z"
       },
       "news": [
+        {
+          "id": "375dcb19b111",
+          "teamId": "saints",
+          "headline": "Kaden Elliss practices in full after his knee injury",
+          "summary": "Kaden Elliss hurt his knee Sunday at Tampa Bay and did only part of practice on Wednesday. On Thursday he did all of it, so he looks ready to play against Arizona.",
+          "date": "2026-12-24",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/injury-report-arizona-cardinals-vs-new-orleans-saints-2026-nfl-week-16-thursday"
+        },
         {
           "id": "0ebae4f2d01d",
           "teamId": "saints",
@@ -46,15 +55,6 @@
           "date": "2026-12-21",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/nfl/articles/saints-kellen-moore-leaves-door-232245687.html"
-        },
-        {
-          "id": "8da8d27a0188",
-          "teamId": "saints",
-          "headline": "Saints win at Tampa Bay 32-20",
-          "summary": "New Orleans trailed 17-6 in the second half and scored 19 points in a row to take the lead. The Saints had lost five games in a row before this one and are now four and ten.",
-          "date": "2026-12-20",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/tampa-bay-buccaneers-vs-new-orleans-saints-2026-week-15-game-recap"
         }
       ]
     },
@@ -171,7 +171,7 @@
       ]
     },
     "tulane": {
-      "record": "6-6",
+      "record": "6-7",
       "nextGame": {
         "homeAway": "neutral",
         "opponent": "Wyoming Cowboys",
@@ -186,17 +186,26 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Tulane plays today. The Green Wave plays Wyoming in the New Mexico Bowl this afternoon, Christmas Eve, at half past one on ESPN. The game is in Albuquerque, New Mexico. Tulane won six games and lost six this season, and Wyoming won seven and lost five. This is the first time Tulane has played in this bowl. Will Hall is coming back as the coach next season. Fifteen Wyoming players have said they are transferring, and their coach says none of them will play in this game. Four or five Tulane players have said they are transferring too, and Will Hall has not said whether they will play. Defensive lineman Kameron Hamilton has accepted an invitation to play in the Hula Bowl, an all-star game, after the season. Wyoming's quarterback Tyler Hughes is back for this game. He missed the last three games of the season with a broken bone in his arm."
+        "note": "Tulane lost the New Mexico Bowl. Wyoming won 34-26 this afternoon in Albuquerque, New Mexico. Wyoming was ahead 27-10 at halftime. Early in the fourth quarter a Wyoming player knocked the ball loose from Tulane's quarterback and ran it in for a touchdown, and Wyoming led 34-10. Then Tulane scored two touchdowns and went for two points after each one, and both worked, so the Green Wave got within eight points at 34-26. Tulane could not get the ball back in time. Quarterback Trace Johnson completed 31 of his 39 passes for 252 yards. Destyn Hill caught seven of them for 86 yards. Tulane finishes the season with six wins and seven losses. Will Hall is coming back as the coach next season. Football starts again next fall."
       },
       "lastGame": {
         "result": "L",
-        "teamScore": 24,
+        "teamScore": 26,
         "opponentScore": 34,
-        "opponent": "South Florida Bulls",
-        "date": "2026-11-28",
-        "utc": "2026-11-28T20:30Z"
+        "opponent": "Wyoming Cowboys",
+        "date": "2026-12-24",
+        "utc": "2026-12-24T19:30Z"
       },
       "news": [
+        {
+          "id": "860e1205bcaa",
+          "teamId": "tulane",
+          "headline": "Wyoming beats Tulane 34-26 in the New Mexico Bowl",
+          "summary": "Wyoming led 27-10 at halftime and went up 34-10 early in the fourth quarter. Tulane scored two late touchdowns and got within eight points, but ran out of time and finished the season with six wins and seven losses.",
+          "date": "2026-12-24",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874415"
+        },
         {
           "id": "701ca4e27d5f",
           "teamId": "tulane",
@@ -214,15 +223,6 @@
           "date": "2026-12-18",
           "source": "Tulane Athletics",
           "url": "https://tulanegreenwave.com/news/2026/12/18/footballs-kameron-hamilton-accepts-invitation-to-2027-hula-bowl"
-        },
-        {
-          "id": "43a517ff744c",
-          "teamId": "tulane",
-          "headline": "Eleven Wyoming players will miss the bowl game",
-          "summary": "Eleven Wyoming players have said they are transferring to other schools, and Wyoming says none of them will play against Tulane on Christmas Eve. One of them is Wyoming's starting right tackle.",
-          "date": "2026-12-12",
-          "source": "Wyoming News Now",
-          "url": "https://www.wyomingnewsnow.tv/sports/wyoming-football-2026-transfer-portal-tracker/article_879ec212-7d23-4f73-813c-cc2d2b33efeb.html"
         }
       ]
     },
