@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in kat.json and are never touched.",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "teams": {
     "saints": {
       "record": "4-10",
@@ -186,7 +186,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Tulane has its bowl game. The Green Wave plays Wyoming in the New Mexico Bowl on Christmas Eve, Thursday, December 24, at half past one in the afternoon on ESPN. The game is in Albuquerque, New Mexico. Tulane won six games and lost six this season, and Wyoming won seven and lost five. This is the first time Tulane has played in this bowl. Will Hall is coming back as the coach next season. Fifteen Wyoming players have said they are transferring, and their coach says none of them will play in this game. Four or five Tulane players have said they are transferring too, and Will Hall has not said whether they will play. Defensive lineman Kameron Hamilton has accepted an invitation to play in the Hula Bowl, an all-star game, after the season. Wyoming's quarterback Tyler Hughes is back for this game. He missed the last three games of the season with a broken bone in his arm."
+        "note": "Tulane plays today. The Green Wave plays Wyoming in the New Mexico Bowl this afternoon, Christmas Eve, at half past one on ESPN. The game is in Albuquerque, New Mexico. Tulane won six games and lost six this season, and Wyoming won seven and lost five. This is the first time Tulane has played in this bowl. Will Hall is coming back as the coach next season. Fifteen Wyoming players have said they are transferring, and their coach says none of them will play in this game. Four or five Tulane players have said they are transferring too, and Will Hall has not said whether they will play. Defensive lineman Kameron Hamilton has accepted an invitation to play in the Hula Bowl, an all-star game, after the season. Wyoming's quarterback Tyler Hughes is back for this game. He missed the last three games of the season with a broken bone in his arm."
       },
       "lastGame": {
         "result": "L",
