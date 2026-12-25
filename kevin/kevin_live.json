@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links and leagues live in kevin.json and are never touched.",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "teams": {
     "saints": {
       "record": "4-10",
@@ -18,7 +18,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play Arizona at home this Sunday, December 27, at noon our time, on Channel 8. Both teams have won four games and lost ten. Quarterback Tyler Shough is still out with a hurt shoulder, so Spencer Rattler starts again. New Orleans won at Tampa Bay 32-20 on Sunday, December 20, and that ended five losses in a row. The Saints were behind 17-6 in the second half and then scored 19 points in a row to go ahead. Audric Estime ran 46 yards for a touchdown. Chris Olave caught a 65-yard touchdown pass from Spencer Rattler, the longest play the Saints have had all season. Chase Young caught a pass the Tampa Bay quarterback threw and ran it to the 3-yard line, and Travis Etienne scored from there. Young also had a sack and picked up two loose balls. No player in the league has done all of that in one game since 2000. Estime scored again late to finish it. Spencer Rattler threw for 241 yards. Chris Olave had 104 yards, his seventh 100-yard game this season. Linebacker Kaden Elliss hurt his knee in the first half and did not come back. On Wednesday the league named Chase Young the best defensive player in the conference for last week. Kaden Elliss was back at practice on Wednesday and did part of it, and on Thursday he did all of it, so he looks ready to play. Receiver Barion Brown has a hurt knee and has not practiced all week."
+        "note": "The Saints play Arizona at home this Sunday, December 27, at noon our time, on Channel 8. Both teams have won four games and lost ten. Quarterback Tyler Shough is still out with a hurt shoulder, so Spencer Rattler starts again. New Orleans won at Tampa Bay 32-20 on Sunday, December 20, and that ended five losses in a row. The Saints were behind 17-6 in the second half and then scored 19 points in a row to go ahead. Audric Estime ran 46 yards for a touchdown. Chris Olave caught a 65-yard touchdown pass from Spencer Rattler, the longest play the Saints have had all season. Chase Young caught a pass the Tampa Bay quarterback threw and ran it to the 3-yard line, and Travis Etienne scored from there. Young also had a sack and picked up two loose balls. No player in the league has done all of that in one game since 2000. Estime scored again late to finish it. Spencer Rattler threw for 241 yards. Chris Olave had 104 yards, his seventh 100-yard game this season. Linebacker Kaden Elliss hurt his knee in the first half and did not come back. On Wednesday the league named Chase Young the best defensive player in the conference for last week. Kaden Elliss was back at practice on Wednesday and did part of it, and on Thursday he did all of it, so he looks ready to play. Receiver Barion Brown has a hurt knee and has not practiced all week. Receiver Jordyn Tyson and safety Jonas Sanker both did all of Thursday's practice too, so they look ready to play. Cornerback Martin Emerson and Anfernee Jennings did not practice on Thursday, and Pete Werner did part of it."
       },
       "lastGame": {
         "result": "W",
@@ -173,20 +173,8 @@
     "tulane": {
       "record": "6-7",
       "nextGame": {
-        "homeAway": "neutral",
-        "opponent": "Wyoming Cowboys",
-        "date": "2026-12-24",
-        "utc": "2026-12-24T19:30Z",
-        "time": "1:30 PM",
-        "venue": "University Stadium",
-        "city": "Albuquerque, NM",
-        "tv": {
-          "name": "ESPN",
-          "logo": "images/espn.webp",
-          "url": "",
-          "note": "On YouTube TV"
-        },
-        "note": "Tulane lost the New Mexico Bowl. Wyoming won 34-26 this afternoon in Albuquerque, New Mexico. Wyoming was ahead 27-10 at halftime. Early in the fourth quarter a Wyoming player knocked the ball loose from Tulane's quarterback and ran it in for a touchdown, and Wyoming led 34-10. Then Tulane scored two touchdowns and went for two points after each one, and both worked, so the Green Wave got within eight points at 34-26. Tulane could not get the ball back in time. Quarterback Trace Johnson completed 31 of his 39 passes for 252 yards. Destyn Hill caught seven of them for 86 yards. Tulane finishes the season with six wins and seven losses. Will Hall is coming back as the coach next season. Football starts again next fall."
+        "label": "Season over",
+        "note": "Tulane's season is over. Wyoming beat the Green Wave 34-26 in the New Mexico Bowl on Thursday, December 24, in Albuquerque, New Mexico. Wyoming was ahead 27-10 at halftime. Early in the fourth quarter a Wyoming player knocked the ball loose from Tulane's quarterback and ran it in for a touchdown, and Wyoming led 34-10. Then Tulane scored two touchdowns and went for two points after each one, and both worked, so the Green Wave got within eight points at 34-26. Tulane could not get the ball back in time. Quarterback Trace Johnson completed 31 of his 39 passes for 252 yards. Destyn Hill caught seven of them for 86 yards. Tulane finishes the season with six wins and seven losses. Will Hall is coming back as the coach next season. Football starts again next fall."
       },
       "lastGame": {
         "result": "L",
