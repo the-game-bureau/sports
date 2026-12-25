@@ -7,6 +7,15 @@
   },
   "items": [
     {
+      "id": "6294fadc437c",
+      "teamId": "saints",
+      "headline": "Tyler Shough will not play against Arizona",
+      "summary": "Coach Kellen Moore said Monday that quarterback Tyler Shough is still out with a hurt shoulder and will miss Sunday's game. Spencer Rattler starts again, after he threw for 241 yards in the win at Tampa Bay.",
+      "date": "2026-12-21",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/saints-kellen-moore-leaves-door-232245687.html"
+    },
+    {
       "id": "43a517ff744c",
       "teamId": "tulane",
       "headline": "Eleven Wyoming players will miss the bowl game",
@@ -4496,15 +4505,6 @@
       "date": "2026-09-21",
       "source": "CBS Sports",
       "url": "https://www.cbssports.com/nfl/news/saints-kelvin-banks-jr-suffers-ankle-injury/"
-    },
-    {
-      "id": "07d5cb1c66d1",
-      "teamId": "tulane",
-      "headline": "Cooper Helmke sets the Tulane field goal record",
-      "summary": "Helmke's 58-yard kick at Kansas State on Saturday is the longest in school history, one yard past the mark Cairo Santos set in 2012. The redshirt freshman missed all of last season with a back injury and a hip injury.",
-      "date": "2026-09-20",
-      "source": "Sports Illustrated",
-      "url": "https://www.si.com/college/tulane/news/tulane-s-helmke-works-through-injuries-sets-school-fg-record-01m2zk2yv9xc"
     }
   ]
 }

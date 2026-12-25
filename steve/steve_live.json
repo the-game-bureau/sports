@@ -174,7 +174,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play Arizona at home this Sunday, December 27, at noon our time, on Channel 8. Both teams have won four games and lost ten. Quarterback Tyler Shough is still out with a hurt shoulder, so Spencer Rattler starts again. New Orleans won at Tampa Bay 32-20 on Sunday, December 20, and that ended five losses in a row. The Saints were behind 17-6 in the second half and then scored 19 points in a row to go ahead. Audric Estime ran 46 yards for a touchdown. Chris Olave caught a 65-yard touchdown pass from Spencer Rattler, the longest play the Saints have had all season. Chase Young caught a pass the Tampa Bay quarterback threw and ran it to the 3-yard line, and Travis Etienne scored from there. Young also had a sack and picked up two loose balls. No player in the league has done all of that in one game since 2000. Estime scored again late to finish it. Spencer Rattler threw for 241 yards. Chris Olave had 104 yards, his seventh 100-yard game this season. Linebacker Kaden Elliss hurt his knee in the first half and did not come back. On Wednesday the league named Chase Young the best defensive player in the conference for last week. Kaden Elliss was back at practice on Wednesday and did part of it, and on Thursday he did all of it, so he looks ready to play. Receiver Barion Brown has a hurt knee and has not practiced all week. Receiver Jordyn Tyson and safety Jonas Sanker both did all of Thursday's practice too, so they look ready to play. Cornerback Martin Emerson and Anfernee Jennings did not practice on Thursday, and Pete Werner did part of it."
+        "note": "The Saints play Arizona at home this Sunday, December 27, at noon our time, on Channel 8. Both teams have won four games and lost ten. Quarterback Tyler Shough is still out with a hurt shoulder, so Spencer Rattler starts again. New Orleans won at Tampa Bay 32-20 on Sunday, December 20, and that ended five losses in a row. The Saints were behind 17-6 in the second half and then scored 19 points in a row to go ahead. Audric Estime ran 46 yards for a touchdown. Chris Olave caught a 65-yard touchdown pass from Spencer Rattler, the longest play the Saints have had all season. Chase Young caught a pass the Tampa Bay quarterback threw and ran it to the 3-yard line, and Travis Etienne scored from there. Young also had a sack and picked up two loose balls. No player in the league has done all of that in one game since 2000. Estime scored again late to finish it. Spencer Rattler threw for 241 yards. Chris Olave had 104 yards, his seventh 100-yard game this season. Linebacker Kaden Elliss hurt his knee in the first half and did not come back. On Wednesday the league named Chase Young the best defensive player in the conference for last week. On Friday the Saints said four players will not play on Sunday: Tyler Shough, receiver Barion Brown with a hurt knee, cornerback Martin Emerson and pass rusher Anfernee Jennings. Linebacker Kaden Elliss, who hurt his knee on Sunday, did all of Friday's practice, and so did receiver Jordyn Tyson, safety Jonas Sanker and linebacker Pete Werner, so those four are set to play."
       },
       "lastGame": {
         "result": "W",
@@ -185,6 +185,15 @@
         "utc": "2026-12-20T18:00Z"
       },
       "news": [
+        {
+          "id": "6ec1518535ed",
+          "teamId": "saints",
+          "headline": "Four Saints are out for Sunday's game",
+          "summary": "The Saints said Friday that quarterback Tyler Shough, receiver Barion Brown, cornerback Martin Emerson and pass rusher Anfernee Jennings will not play against Arizona. Kaden Elliss, Jordyn Tyson, Jonas Sanker and Pete Werner all did a full practice on Friday, so those four are set to play.",
+          "date": "2026-12-25",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/injury-report-arizona-cardinals-vs-new-orleans-saints-2026-nfl-week-16-friday"
+        },
         {
           "id": "375dcb19b111",
           "teamId": "saints",
@@ -202,15 +211,6 @@
           "date": "2026-12-23",
           "source": "New Orleans Saints",
           "url": "https://www.neworleanssaints.com/news/chase-young-edge-nfc-defensive-player-of-the-week-2026-nfl-week-15-saints-buccaneers"
-        },
-        {
-          "id": "6294fadc437c",
-          "teamId": "saints",
-          "headline": "Tyler Shough will not play against Arizona",
-          "summary": "Coach Kellen Moore said Monday that quarterback Tyler Shough is still out with a hurt shoulder and will miss Sunday's game. Spencer Rattler starts again, after he threw for 241 yards in the win at Tampa Bay.",
-          "date": "2026-12-21",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/saints-kellen-moore-leaves-door-232245687.html"
         }
       ]
     },

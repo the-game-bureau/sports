@@ -7,6 +7,15 @@
   },
   "items": [
     {
+      "id": "6294fadc437c",
+      "teamId": "saints",
+      "headline": "Tyler Shough will not play against Arizona",
+      "summary": "Coach Kellen Moore said Monday that quarterback Tyler Shough is still out with a hurt shoulder and will miss Sunday's game. Spencer Rattler starts again, after he threw for 241 yards in the win at Tampa Bay.",
+      "date": "2026-12-21",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/saints-kellen-moore-leaves-door-232245687.html"
+    },
+    {
       "id": "43a517ff744c",
       "teamId": "tulane",
       "headline": "Eleven Wyoming players will miss the bowl game",
@@ -4496,15 +4505,6 @@
       "date": "2026-08-28",
       "source": "Yahoo Sports",
       "url": "https://sports.yahoo.com/articles/tulane-football-ends-mock-week-180057689.html"
-    },
-    {
-      "id": "4fb24a9f8f82",
-      "teamId": "lsu",
-      "headline": "Judge puts the SEC's new player rule on hold",
-      "summary": "A judge in Texas ruled Thursday that the SEC cannot enforce its new ban on former pro players joining college teams. LSU has two former pro players who want to play there this season.",
-      "date": "2026-08-27",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/texas-judge-sec-former-pro-athletes/"
     }
   ]
 }
