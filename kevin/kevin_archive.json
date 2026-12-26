@@ -2,10 +2,19 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "The Game Bureau",
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "8bae6f63b50a",
+      "teamId": "lsu",
+      "headline": "Lane Kiffin names two coaches to run LSU's offense",
+      "summary": "Lane Kiffin said Thursday that Joe Judge and Joe Cox will both run LSU's offense next season. He also said linebacker Whit Weeks will sit out the bowl game to get ready for the pros.",
+      "date": "2026-12-17",
+      "source": "WAFB",
+      "url": "https://www.wafb.com/2026/12/17/lane-kiffin-speak-amid-coaching-departures-transfer-news-liberty-bowl-opt-outs/"
+    },
     {
       "id": "6294fadc437c",
       "teamId": "saints",
@@ -4496,15 +4505,6 @@
       "date": "2026-09-04",
       "source": "Yahoo Sports",
       "url": "https://sports.yahoo.com/college-football/breaking-news/article/clemson-officials-notify-lsu-it-may-be-breaching-contract-if-it-plays-former-pro-players-in-game-on-saturday-175629934.html"
-    },
-    {
-      "id": "507bc104e0e3",
-      "teamId": "lsu",
-      "headline": "LSU leaves two players off the Clemson roster",
-      "summary": "LSU did not put tight end Dae'Quan Wright or lineman Zxavian Harris on its roster for Saturday's game, one day after a judge said they could play. Both are still in school and the team can add them later this season.",
-      "date": "2026-09-04",
-      "source": "WAFB",
-      "url": "https://www.wafb.com/2026/09/05/lsu-does-not-add-daequan-wright-zxavian-harris-roster-clemson-game-report-says/"
     }
   ]
 }

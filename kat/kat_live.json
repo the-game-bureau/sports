@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in kat.json and are never touched.",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "teams": {
     "saints": {
       "record": "4-10",
@@ -130,7 +130,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "LSU has its bowl game. The Tigers play Iowa State in the Liberty Bowl in Memphis, Tennessee, on Saturday, January 2, at half past six in the evening on Channel 26. LSU won seven games and lost five, and Iowa State won six and lost six. It is Lane Kiffin's first bowl game as LSU's coach and the first time LSU has played in this bowl since 1985. Charlie Weis Jr., who ran LSU's offense this season, is leaving to take the same job at Alabama. Tight end Trey'Dez Green is going to the NFL and is expected to sit this game out. Running back Harlem Berry said Tuesday that he is leaving to look for another school. Quarterback Sam Leavitt practiced on Tuesday and is expected to play. Lane Kiffin hired Daniel Da Prato on Wednesday to coach LSU's kicking teams. Five LSU football players picked up their college degrees on Thursday. Lane Kiffin said Thursday that Joe Judge and Joe Cox will both run the offense next season. Linebacker Whit Weeks is sitting out the bowl game to get ready for the pros. Blake Baker, who ran LSU's defense, left on Friday to coach Ohio State's defense. Lane Kiffin's brother, Chris Kiffin, will call the defense in the bowl game, and Joe Cox will call the offense."
+        "note": "LSU has its bowl game. The Tigers play Iowa State in the Liberty Bowl in Memphis, Tennessee, on Saturday, January 2, at half past six in the evening on Channel 26. LSU won seven games and lost five, and Iowa State won six and lost six. It is Lane Kiffin's first bowl game as LSU's coach and the first time LSU has played in this bowl since 1985. Charlie Weis Jr., who ran LSU's offense this season, is leaving to take the same job at Alabama. Tight end Trey'Dez Green is going to the NFL and is expected to sit this game out. Running back Harlem Berry said Tuesday that he is leaving to look for another school. Quarterback Sam Leavitt practiced on Tuesday and is expected to play. Lane Kiffin hired Daniel Da Prato on Wednesday to coach LSU's kicking teams. Five LSU football players picked up their college degrees on Thursday. Lane Kiffin said Thursday that Joe Judge and Joe Cox will both run the offense next season. Linebacker Whit Weeks is sitting out the bowl game to get ready for the pros. Blake Baker, who ran LSU's defense, left on Friday to coach Ohio State's defense. Lane Kiffin's brother, Chris Kiffin, will call the defense in the bowl game, and Joe Cox will call the offense. Safety Jhase Thomas, who started this season, said on Thursday that he is leaving to look for another school. Receiver Jayce Brown is leaving too."
       },
       "lastGame": {
         "result": "W",
@@ -141,6 +141,15 @@
         "utc": "2026-11-28T17:45Z"
       },
       "news": [
+        {
+          "id": "77279c914d56",
+          "teamId": "lsu",
+          "headline": "LSU safety Jhase Thomas is leaving the team",
+          "summary": "Jhase Thomas started at safety for LSU this season and made 37 tackles. He said Thursday that he is leaving to look for another school, which he can do once the window opens on January 4.",
+          "date": "2026-12-24",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/lsu-loses-starting-safety-jhase-201434569.html"
+        },
         {
           "id": "7c3c73164907",
           "teamId": "lsu",
@@ -158,15 +167,6 @@
           "date": "2026-12-17",
           "source": "LSU Athletics",
           "url": "https://lsusports.net/news/2026/12/17/football-graduates-five-in-winter-ceremony"
-        },
-        {
-          "id": "8bae6f63b50a",
-          "teamId": "lsu",
-          "headline": "Lane Kiffin names two coaches to run LSU's offense",
-          "summary": "Lane Kiffin said Thursday that Joe Judge and Joe Cox will both run LSU's offense next season. He also said linebacker Whit Weeks will sit out the bowl game to get ready for the pros.",
-          "date": "2026-12-17",
-          "source": "WAFB",
-          "url": "https://www.wafb.com/2026/12/17/lane-kiffin-speak-amid-coaching-departures-transfer-news-liberty-bowl-opt-outs/"
         }
       ]
     },
