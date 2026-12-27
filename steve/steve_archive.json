@@ -7,6 +7,33 @@
   },
   "items": [
     {
+      "id": "7cfb5a8e7256",
+      "teamId": "saints",
+      "headline": "Arizona starts a rookie quarterback against the Saints",
+      "summary": "Arizona will start rookie Carson Beck at quarterback in the Superdome today because its starter, Kedon Slovis, hurt his stomach last week. It is only the second game Beck has started as a pro.",
+      "date": "2026-12-26",
+      "source": "Fox 8 (WVUE)",
+      "url": "https://www.fox8live.com/2026/12/26/saints-rattler-looks-continue-improving-sunday-against-arizona-cardinals/"
+    },
+    {
+      "id": "6ec1518535ed",
+      "teamId": "saints",
+      "headline": "Four Saints are out for Sunday's game",
+      "summary": "The Saints said Friday that quarterback Tyler Shough, receiver Barion Brown, cornerback Martin Emerson and pass rusher Anfernee Jennings will not play against Arizona. Kaden Elliss, Jordyn Tyson, Jonas Sanker and Pete Werner all did a full practice on Friday, so those four are set to play.",
+      "date": "2026-12-25",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/injury-report-arizona-cardinals-vs-new-orleans-saints-2026-nfl-week-16-friday"
+    },
+    {
+      "id": "375dcb19b111",
+      "teamId": "saints",
+      "headline": "Kaden Elliss practices in full after his knee injury",
+      "summary": "Kaden Elliss hurt his knee Sunday at Tampa Bay and did only part of practice on Wednesday. On Thursday he did all of it, so he looks ready to play against Arizona.",
+      "date": "2026-12-24",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/injury-report-arizona-cardinals-vs-new-orleans-saints-2026-nfl-week-16-thursday"
+    },
+    {
       "id": "87b7300a4fa6",
       "teamId": "florida",
       "headline": "Coaches pick Jadan Baugh for an All-America team",
@@ -4478,33 +4505,6 @@
       "source": "ESPN",
       "url": "https://www.espn.com/mlb/game/_/gameId/401817034",
       "teamId": "yankees"
-    },
-    {
-      "id": "aa3dd3e5df85",
-      "teamId": "yankees",
-      "headline": "Yankees shut out the Rays 2-0",
-      "summary": "Carlos Rodon pitched eight scoreless innings Tuesday afternoon and Cody Bellinger hit a two-run home run. The Yankees are 90-66, and the win kept Tampa Bay from clinching the division title.",
-      "date": "2026-09-22",
-      "source": "Field Level Media",
-      "url": "https://fieldlevelmedia.com/mlb/yankees-hold-off-rays-celebration-with-win-in-doubleheader-opener/"
-    },
-    {
-      "id": "ddccf9519ce3",
-      "teamId": "florida",
-      "headline": "Eric Singleton might play Saturday against Ole Miss",
-      "summary": "Coach Jon Sumrall said Monday that the receiver did more in practice than he has done since he hurt his ankle on September 5. Sumrall said they will warm Singleton up Saturday and play him if he is ready.",
-      "date": "2026-09-21",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/could-eric-singleton-jr-play-164230879.html"
-    },
-    {
-      "id": "0dacb9141b79",
-      "teamId": "texas",
-      "headline": "Sarkisian tells Arch Manning to be himself",
-      "summary": "Coach Steve Sarkisian said Monday that Manning ran with the ball too often in Saturday's win and should pick his spots better. He also said he does not want Manning trying to play like Peyton, Eli or Archie: “Arch Manning is plenty good enough for us to put us in position to win.”",
-      "date": "2026-09-21",
-      "source": "Sports Illustrated",
-      "url": "https://www.si.com/college/texas/football/steve-sarkisian-makes-clear-his-message-to-arch-manning-ahead-of-tennessee"
     }
   ]
 }

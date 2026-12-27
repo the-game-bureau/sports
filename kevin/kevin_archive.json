@@ -7,6 +7,33 @@
   },
   "items": [
     {
+      "id": "7cfb5a8e7256",
+      "teamId": "saints",
+      "headline": "Arizona starts a rookie quarterback against the Saints",
+      "summary": "Arizona will start rookie Carson Beck at quarterback in the Superdome today because its starter, Kedon Slovis, hurt his stomach last week. It is only the second game Beck has started as a pro.",
+      "date": "2026-12-26",
+      "source": "Fox 8 (WVUE)",
+      "url": "https://www.fox8live.com/2026/12/26/saints-rattler-looks-continue-improving-sunday-against-arizona-cardinals/"
+    },
+    {
+      "id": "6ec1518535ed",
+      "teamId": "saints",
+      "headline": "Four Saints are out for Sunday's game",
+      "summary": "The Saints said Friday that quarterback Tyler Shough, receiver Barion Brown, cornerback Martin Emerson and pass rusher Anfernee Jennings will not play against Arizona. Kaden Elliss, Jordyn Tyson, Jonas Sanker and Pete Werner all did a full practice on Friday, so those four are set to play.",
+      "date": "2026-12-25",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/injury-report-arizona-cardinals-vs-new-orleans-saints-2026-nfl-week-16-friday"
+    },
+    {
+      "id": "375dcb19b111",
+      "teamId": "saints",
+      "headline": "Kaden Elliss practices in full after his knee injury",
+      "summary": "Kaden Elliss hurt his knee Sunday at Tampa Bay and did only part of practice on Wednesday. On Thursday he did all of it, so he looks ready to play against Arizona.",
+      "date": "2026-12-24",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/injury-report-arizona-cardinals-vs-new-orleans-saints-2026-nfl-week-16-thursday"
+    },
+    {
       "id": "87b7300a4fa6",
       "teamId": "florida",
       "headline": "Coaches pick Jadan Baugh for an All-America team",
@@ -4478,33 +4505,6 @@
       "date": "2026-09-05",
       "source": "Associated Press",
       "url": "https://www.local10.com/sports/2026/09/06/lane-kiffins-debut-with-no-11-lsu-matches-the-hype-in-a-51-10-victory-over-outmatched-clemson/"
-    },
-    {
-      "id": "d5e2a9662a87",
-      "teamId": "florida",
-      "headline": "Florida wins big in Jon Sumrall's first game",
-      "summary": "The Gators beat Florida Atlantic 66-21 on Saturday night in a sold-out stadium. Jadan Baugh ran for 160 yards and three touchdowns, and Aaron Philo threw for 275 yards.",
-      "date": "2026-09-05",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/florida-routs-florida-atlantic-66-21-in-jon-sumralls-debut/"
-    },
-    {
-      "id": "e5c416676016",
-      "teamId": "lsu",
-      "headline": "Lightning holds up the LSU and Clemson kickoff",
-      "summary": "Thunderstorms moved over Baton Rouge on Saturday evening and the start of the game was pushed back. Rules say play cannot begin until 30 minutes after the last lightning strike within eight miles.",
-      "date": "2026-09-05",
-      "source": "247Sports",
-      "url": "https://247sports.com/college/lsu/article/lsu-tigers-football-kickoff-against-clemson-delayed-due-to-inclement-weather-in-baton-rouge-289545999/"
-    },
-    {
-      "id": "55b4db283df6",
-      "teamId": "tulane",
-      "headline": "Duke beats Tulane 17-3 in the opener",
-      "summary": "Tulane's offense never got going Saturday at Duke and the Green Wave managed only a field goal. Duke running back Nate Sheppard carried the ball 35 times for 227 yards and two touchdowns.",
-      "date": "2026-09-05",
-      "source": "Crescent City Sports",
-      "url": "https://crescentcitysports.com/tulane-inept-in-17-3-loss-at-duke/"
     }
   ]
 }

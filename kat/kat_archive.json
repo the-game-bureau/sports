@@ -7,6 +7,33 @@
   },
   "items": [
     {
+      "id": "7cfb5a8e7256",
+      "teamId": "saints",
+      "headline": "Arizona starts a rookie quarterback against the Saints",
+      "summary": "Arizona will start rookie Carson Beck at quarterback in the Superdome today because its starter, Kedon Slovis, hurt his stomach last week. It is only the second game Beck has started as a pro.",
+      "date": "2026-12-26",
+      "source": "Fox 8 (WVUE)",
+      "url": "https://www.fox8live.com/2026/12/26/saints-rattler-looks-continue-improving-sunday-against-arizona-cardinals/"
+    },
+    {
+      "id": "6ec1518535ed",
+      "teamId": "saints",
+      "headline": "Four Saints are out for Sunday's game",
+      "summary": "The Saints said Friday that quarterback Tyler Shough, receiver Barion Brown, cornerback Martin Emerson and pass rusher Anfernee Jennings will not play against Arizona. Kaden Elliss, Jordyn Tyson, Jonas Sanker and Pete Werner all did a full practice on Friday, so those four are set to play.",
+      "date": "2026-12-25",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/injury-report-arizona-cardinals-vs-new-orleans-saints-2026-nfl-week-16-friday"
+    },
+    {
+      "id": "375dcb19b111",
+      "teamId": "saints",
+      "headline": "Kaden Elliss practices in full after his knee injury",
+      "summary": "Kaden Elliss hurt his knee Sunday at Tampa Bay and did only part of practice on Wednesday. On Thursday he did all of it, so he looks ready to play against Arizona.",
+      "date": "2026-12-24",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/injury-report-arizona-cardinals-vs-new-orleans-saints-2026-nfl-week-16-thursday"
+    },
+    {
       "id": "87b7300a4fa6",
       "teamId": "florida",
       "headline": "Coaches pick Jadan Baugh for an All-America team",
@@ -4478,33 +4505,6 @@
       "date": "2026-08-29",
       "source": "Tiger Rag",
       "url": "https://www.tigerrag.com/sec-eligibility-ruling-greg-sankey-lsu-former-pros-court/"
-    },
-    {
-      "id": "6f8664a62be3",
-      "teamId": "saints",
-      "headline": "Saints must cut down to 53 players by Sunday",
-      "summary": "The Saints have to go from 90 players to 53 by Sunday. Coach Kellen Moore said a lot of hard decisions come right after Friday's win at Dallas.",
-      "date": "2026-08-29",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/new-orleans-saints-clean-up-play-in-preseason-finale-prepare-for-roster-cut-sunday"
-    },
-    {
-      "id": "56119d52ac6b",
-      "teamId": "saints",
-      "headline": "Saints let go of 10 players before Sunday's deadline",
-      "summary": "The Saints released 10 players late Saturday, including receivers Bub Means and Ronnie Bell. The team has to be down to 53 players by 5 p.m. Sunday, so more cuts are still coming.",
-      "date": "2026-08-29",
-      "source": "Fox 8 New Orleans",
-      "url": "https://www.fox8live.com/2026/08/30/saints-waive-10-players-ahead-roster-cutdown-deadline/"
-    },
-    {
-      "id": "b74a17b5ff0c",
-      "teamId": "florida",
-      "headline": "Sumrall says Florida will not add former pro players",
-      "summary": "Coach Jon Sumrall said Friday that his roster is full and he is not signing anyone who has played pro football. He said that once a player goes pro, that ship has sailed.",
-      "date": "2026-08-28",
-      "source": "Saturday Down South",
-      "url": "https://www.saturdaydownsouth.com/news/college-football/jon-sumrall-says-florida-not-looking-to-add-any-ex-pros-to-2026-roster/"
     }
   ]
 }

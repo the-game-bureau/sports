@@ -3,7 +3,7 @@
   "updated": "2026-12-27",
   "teams": {
     "saints": {
-      "record": "4-10",
+      "record": "5-10",
       "nextGame": {
         "homeAway": "home",
         "opponent": "Arizona Cardinals",
@@ -18,43 +18,43 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play Arizona at home today, Sunday, December 27, at noon our time, on Channel 8. Both teams have won four games and lost ten. Quarterback Tyler Shough is still out with a hurt shoulder, so Spencer Rattler starts again. Coach Kellen Moore said on Saturday that Rattler is playing his best football right now. Arizona is starting a rookie, Carson Beck. Their other quarterback, Kedon Slovis, hurt his stomach last week. Four Saints will not play today: Tyler Shough, receiver Barion Brown with a hurt knee, cornerback Martin Emerson and pass rusher Anfernee Jennings. Linebacker Kaden Elliss, who hurt his knee last Sunday, did all of Friday's practice, and so did receiver Jordyn Tyson, safety Jonas Sanker and linebacker Pete Werner, so those four are set to play. New Orleans won at Tampa Bay 32-20 last Sunday, December 20, and that ended five losses in a row. The Saints were behind 17-6 in the second half and then scored 19 points in a row to go ahead. Audric Estime ran 46 yards for a touchdown. Chris Olave caught a 65-yard touchdown pass from Spencer Rattler, the longest play the Saints have had all season. Chase Young caught a pass the Tampa Bay quarterback threw and ran it to the 3-yard line, and Travis Etienne scored from there. Young also had a sack and picked up two loose balls. No player in the league has done all of that in one game since 2000. Estime scored again late to finish it. Spencer Rattler threw for 241 yards. Chris Olave had 104 yards, his seventh 100-yard game this season. Last Wednesday the league named Chase Young the best defensive player in the conference for that week."
+        "note": "The Saints won at home today, Sunday, December 27. They beat Arizona 41-16 in front of 70,076 people at the Superdome. Arizona kicked a field goal to lead 3-0, and then the Saints were ahead the rest of the way. It was 21-16 at halftime. Arizona did not score again after that, and the Saints added 20 more points. Spencer Rattler completed 18 of his 27 passes for 293 yards and three touchdowns. Juwan Johnson caught one for 42 yards, Alvin Kamara caught one for 24 yards and Chris Olave caught one for 6 yards. Audric Estime ran for two touchdowns and 79 yards. Jordyn Tyson caught six passes for 86 yards. Charlie Smyth kicked two field goals. On defense, Julian Blackmon caught two passes Arizona's quarterback threw and Kaden Elliss caught another. Arizona started a rookie, Carson Beck, and he completed 15 of his 32 passes for 146 yards. Danny Stutsman made ten tackles for the Saints. New Orleans has now won two games in a row. The Saints have won five games and lost ten. Next they play at Atlanta on Sunday, January 3, at noon our time on Channel 8."
       },
       "lastGame": {
         "result": "W",
-        "teamScore": 32,
-        "opponentScore": 20,
-        "opponent": "Tampa Bay Buccaneers",
-        "date": "2026-12-20",
-        "utc": "2026-12-20T18:00Z"
+        "teamScore": 41,
+        "opponentScore": 16,
+        "opponent": "Arizona Cardinals",
+        "date": "2026-12-27",
+        "utc": "2026-12-27T18:00Z"
       },
       "news": [
         {
-          "id": "7cfb5a8e7256",
+          "id": "c41c7694560b",
           "teamId": "saints",
-          "headline": "Arizona starts a rookie quarterback against the Saints",
-          "summary": "Arizona will start rookie Carson Beck at quarterback in the Superdome today because its starter, Kedon Slovis, hurt his stomach last week. It is only the second game Beck has started as a pro.",
-          "date": "2026-12-26",
-          "source": "Fox 8 (WVUE)",
-          "url": "https://www.fox8live.com/2026/12/26/saints-rattler-looks-continue-improving-sunday-against-arizona-cardinals/"
+          "headline": "Saints beat Arizona 41-16 in the Superdome",
+          "summary": "New Orleans led 21-16 at halftime and then shut Arizona out the rest of the way in front of 70,076 people. It is the Saints' second win in a row, and they are now five wins and ten losses.",
+          "date": "2026-12-27",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873148"
         },
         {
-          "id": "6ec1518535ed",
+          "id": "8693000cea8f",
           "teamId": "saints",
-          "headline": "Four Saints are out for Sunday's game",
-          "summary": "The Saints said Friday that quarterback Tyler Shough, receiver Barion Brown, cornerback Martin Emerson and pass rusher Anfernee Jennings will not play against Arizona. Kaden Elliss, Jordyn Tyson, Jonas Sanker and Pete Werner all did a full practice on Friday, so those four are set to play.",
-          "date": "2026-12-25",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/injury-report-arizona-cardinals-vs-new-orleans-saints-2026-nfl-week-16-friday"
+          "headline": "Spencer Rattler throws three touchdown passes",
+          "summary": "Rattler completed 18 of his 27 passes for 293 yards against Arizona. The three touchdowns went to Juwan Johnson, Alvin Kamara and Chris Olave.",
+          "date": "2026-12-27",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873148"
         },
         {
-          "id": "375dcb19b111",
+          "id": "108830a20fce",
           "teamId": "saints",
-          "headline": "Kaden Elliss practices in full after his knee injury",
-          "summary": "Kaden Elliss hurt his knee Sunday at Tampa Bay and did only part of practice on Wednesday. On Thursday he did all of it, so he looks ready to play against Arizona.",
-          "date": "2026-12-24",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/injury-report-arizona-cardinals-vs-new-orleans-saints-2026-nfl-week-16-thursday"
+          "headline": "The Saints intercept Arizona three times",
+          "summary": "Julian Blackmon caught two passes Arizona rookie Carson Beck threw, and Kaden Elliss caught another. Arizona did not score a point in the second half.",
+          "date": "2026-12-27",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873148"
         }
       ]
     },
