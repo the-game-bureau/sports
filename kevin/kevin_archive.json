@@ -2,10 +2,28 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "The Game Bureau",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "87b7300a4fa6",
+      "teamId": "florida",
+      "headline": "Coaches pick Jadan Baugh for an All-America team",
+      "summary": "Football coaches around the country picked Florida running back Jadan Baugh for an All-America team on Thursday. It is his second All-America honor this month.",
+      "date": "2026-12-17",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/17/football-baugh-named-afca-fbs-coaches-second-team-all-american"
+    },
+    {
+      "id": "0ebae4f2d01d",
+      "teamId": "saints",
+      "headline": "Chase Young is the NFC defensive player of the week",
+      "summary": "The league picked Chase Young on Wednesday as the best defensive player in the conference for last week. He took the ball away from Tampa Bay three times in the win, and it is the first time he has won this award.",
+      "date": "2026-12-23",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/chase-young-edge-nfc-defensive-player-of-the-week-2026-nfl-week-15-saints-buccaneers"
+    },
     {
       "id": "8bae6f63b50a",
       "teamId": "lsu",
@@ -4487,24 +4505,6 @@
       "date": "2026-09-05",
       "source": "Crescent City Sports",
       "url": "https://crescentcitysports.com/tulane-inept-in-17-3-loss-at-duke/"
-    },
-    {
-      "id": "8e2703b11343",
-      "teamId": "saints",
-      "headline": "Tyler Shough is the Saints starting quarterback",
-      "summary": "The Saints put out their lineup chart Friday for the opener at Detroit. Tyler Shough is the starter, Spencer Rattler is behind him, and Travis Etienne Jr. and Alvin Kamara are both listed first at running back.",
-      "date": "2026-09-04",
-      "source": "Louisiana Sports",
-      "url": "https://www.louisianasports.net/2026/09/04/saints-quietly-release-updated-depth-chart/saints-football/"
-    },
-    {
-      "id": "e9452137e9da",
-      "teamId": "lsu",
-      "headline": "Clemson says LSU may be breaking the game contract",
-      "summary": "Clemson's lawyer emailed LSU on Friday to say that playing former pro players may break the contract for Saturday's game. Clemson still plans to come to Baton Rouge and play.",
-      "date": "2026-09-04",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/college-football/breaking-news/article/clemson-officials-notify-lsu-it-may-be-breaching-contract-if-it-plays-former-pro-players-in-game-on-saturday-175629934.html"
     }
   ]
 }

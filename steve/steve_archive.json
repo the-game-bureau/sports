@@ -2,10 +2,28 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "87b7300a4fa6",
+      "teamId": "florida",
+      "headline": "Coaches pick Jadan Baugh for an All-America team",
+      "summary": "Football coaches around the country picked Florida running back Jadan Baugh for an All-America team on Thursday. It is his second All-America honor this month.",
+      "date": "2026-12-17",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/17/football-baugh-named-afca-fbs-coaches-second-team-all-american"
+    },
+    {
+      "id": "0ebae4f2d01d",
+      "teamId": "saints",
+      "headline": "Chase Young is the NFC defensive player of the week",
+      "summary": "The league picked Chase Young on Wednesday as the best defensive player in the conference for last week. He took the ball away from Tampa Bay three times in the win, and it is the first time he has won this award.",
+      "date": "2026-12-23",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/chase-young-edge-nfc-defensive-player-of-the-week-2026-nfl-week-15-saints-buccaneers"
+    },
     {
       "id": "6294fadc437c",
       "teamId": "saints",
@@ -4487,24 +4505,6 @@
       "date": "2026-09-21",
       "source": "Sports Illustrated",
       "url": "https://www.si.com/college/texas/football/steve-sarkisian-makes-clear-his-message-to-arch-manning-ahead-of-tennessee"
-    },
-    {
-      "id": "1cc79091225e",
-      "teamId": "saints",
-      "headline": "Asim Richards takes over at left tackle",
-      "summary": "Richards finished Sunday's win in Baltimore after Kelvin Banks hurt his ankle, and coach Kellen Moore said he held his own against the Ravens' best pass rusher. Moore said Richards will take as many practice snaps as he can this week.",
-      "date": "2026-09-21",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/left-tackle-asim-richards-was-ready-for-the-moment-in-sundays-win-over-ravens"
-    },
-    {
-      "id": "4f244da34bde",
-      "teamId": "saints",
-      "headline": "Kelvin Banks needs ankle surgery after Sunday's win",
-      "summary": "The Saints' starting left tackle was hurt in the third quarter at Baltimore and was carted off the field. He is having surgery on the ankle and will be out for a while, with Asim Richards taking his place.",
-      "date": "2026-09-21",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/nfl/news/saints-kelvin-banks-jr-suffers-ankle-injury/"
     }
   ]
 }

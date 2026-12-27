@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in steve.json and are never touched.",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "teams": {
     "tulane": {
       "record": "6-7",
@@ -62,7 +62,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Florida has its bowl game. The Gators play Nebraska in the ReliaQuest Bowl in Tampa, Florida, on Thursday, December 31, at eleven o'clock in the morning on ESPN. Florida won eight games and lost four and has won its last three. Nebraska won seven and lost five. Quarterback Aaron Philo has been cleared to practice, and coach Jon Sumrall says he expects Philo to start. If Florida wins, it will have nine wins in a season for the first time since 2019. Running back Jadan Baugh was picked on Monday for a national All-America team. On Thursday the country's coaches picked him for one of their All-America teams too. The football writers also picked coach Jon Sumrall on Thursday as one of five finalists for the award for the best first-year head coach in the country. Receiver Vernell Brown III, who missed the last two months with a hurt knee, said on Friday that he is coming back to Florida next season. The team also set a school record for grades this fall. Its players earned a 3.57 grade average, and 21 of them had a perfect 4.0."
+        "note": "Florida has its bowl game. The Gators play Nebraska in the ReliaQuest Bowl in Tampa, Florida, on Thursday, December 31, at eleven o'clock in the morning on ESPN. The team is in Tampa now and will practice there this week. Florida won eight games and lost four and has won its last three. Nebraska won seven and lost five. Quarterback Aaron Philo has been cleared to practice, and coach Jon Sumrall says he expects Philo to start. If Florida wins, it will have nine wins in a season for the first time since 2019. Running back Jadan Baugh was picked for a national All-America team, and the country's coaches picked him for one of their All-America teams too. The football writers also picked coach Jon Sumrall as one of five finalists for the award for the best first-year head coach in the country. Receiver Vernell Brown III, who missed the last two months with a hurt knee, said he is coming back to Florida next season. The team also set a school record for grades this fall. Its players earned a 3.57 grade average, and 21 of them had a perfect 4.0."
       },
       "lastGame": {
         "result": "W",
@@ -73,6 +73,15 @@
         "utc": "2026-11-27T20:30Z"
       },
       "news": [
+        {
+          "id": "270b5f8cb478",
+          "teamId": "florida",
+          "headline": "Florida arrives in Tampa for its bowl game",
+          "summary": "The Gators got to Tampa over the weekend and will practice there before Thursday's ReliaQuest Bowl against Nebraska. Kickoff is eleven o'clock Thursday morning our time on ESPN.",
+          "date": "2026-12-26",
+          "source": "Florida Gators",
+          "url": "https://floridagators.com/news/2026/12/26/football-carters-corner-gators-arrive-in-tampa-for-reliaquest-bowl"
+        },
         {
           "id": "7f43ea3f3ad3",
           "teamId": "florida",
@@ -90,15 +99,6 @@
           "date": "2026-12-19",
           "source": "ESPN",
           "url": "https://www.espn.com/college-football/story/_/id/50829870/florida-receiver-vernell-brown-iii-return-gators-27"
-        },
-        {
-          "id": "87b7300a4fa6",
-          "teamId": "florida",
-          "headline": "Coaches pick Jadan Baugh for an All-America team",
-          "summary": "Football coaches around the country picked Florida running back Jadan Baugh for an All-America team on Thursday. It is his second All-America honor this month.",
-          "date": "2026-12-17",
-          "source": "Florida Gators",
-          "url": "https://floridagators.com/news/2026/12/17/football-baugh-named-afca-fbs-coaches-second-team-all-american"
         }
       ]
     },
@@ -174,7 +174,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play Arizona at home this Sunday, December 27, at noon our time, on Channel 8. Both teams have won four games and lost ten. Quarterback Tyler Shough is still out with a hurt shoulder, so Spencer Rattler starts again. New Orleans won at Tampa Bay 32-20 on Sunday, December 20, and that ended five losses in a row. The Saints were behind 17-6 in the second half and then scored 19 points in a row to go ahead. Audric Estime ran 46 yards for a touchdown. Chris Olave caught a 65-yard touchdown pass from Spencer Rattler, the longest play the Saints have had all season. Chase Young caught a pass the Tampa Bay quarterback threw and ran it to the 3-yard line, and Travis Etienne scored from there. Young also had a sack and picked up two loose balls. No player in the league has done all of that in one game since 2000. Estime scored again late to finish it. Spencer Rattler threw for 241 yards. Chris Olave had 104 yards, his seventh 100-yard game this season. Linebacker Kaden Elliss hurt his knee in the first half and did not come back. On Wednesday the league named Chase Young the best defensive player in the conference for last week. On Friday the Saints said four players will not play on Sunday: Tyler Shough, receiver Barion Brown with a hurt knee, cornerback Martin Emerson and pass rusher Anfernee Jennings. Linebacker Kaden Elliss, who hurt his knee on Sunday, did all of Friday's practice, and so did receiver Jordyn Tyson, safety Jonas Sanker and linebacker Pete Werner, so those four are set to play."
+        "note": "The Saints play Arizona at home today, Sunday, December 27, at noon our time, on Channel 8. Both teams have won four games and lost ten. Quarterback Tyler Shough is still out with a hurt shoulder, so Spencer Rattler starts again. Coach Kellen Moore said on Saturday that Rattler is playing his best football right now. Arizona is starting a rookie, Carson Beck. Their other quarterback, Kedon Slovis, hurt his stomach last week. Four Saints will not play today: Tyler Shough, receiver Barion Brown with a hurt knee, cornerback Martin Emerson and pass rusher Anfernee Jennings. Linebacker Kaden Elliss, who hurt his knee last Sunday, did all of Friday's practice, and so did receiver Jordyn Tyson, safety Jonas Sanker and linebacker Pete Werner, so those four are set to play. New Orleans won at Tampa Bay 32-20 last Sunday, December 20, and that ended five losses in a row. The Saints were behind 17-6 in the second half and then scored 19 points in a row to go ahead. Audric Estime ran 46 yards for a touchdown. Chris Olave caught a 65-yard touchdown pass from Spencer Rattler, the longest play the Saints have had all season. Chase Young caught a pass the Tampa Bay quarterback threw and ran it to the 3-yard line, and Travis Etienne scored from there. Young also had a sack and picked up two loose balls. No player in the league has done all of that in one game since 2000. Estime scored again late to finish it. Spencer Rattler threw for 241 yards. Chris Olave had 104 yards, his seventh 100-yard game this season. Last Wednesday the league named Chase Young the best defensive player in the conference for that week."
       },
       "lastGame": {
         "result": "W",
@@ -185,6 +185,15 @@
         "utc": "2026-12-20T18:00Z"
       },
       "news": [
+        {
+          "id": "7cfb5a8e7256",
+          "teamId": "saints",
+          "headline": "Arizona starts a rookie quarterback against the Saints",
+          "summary": "Arizona will start rookie Carson Beck at quarterback in the Superdome today because its starter, Kedon Slovis, hurt his stomach last week. It is only the second game Beck has started as a pro.",
+          "date": "2026-12-26",
+          "source": "Fox 8 (WVUE)",
+          "url": "https://www.fox8live.com/2026/12/26/saints-rattler-looks-continue-improving-sunday-against-arizona-cardinals/"
+        },
         {
           "id": "6ec1518535ed",
           "teamId": "saints",
@@ -202,15 +211,6 @@
           "date": "2026-12-24",
           "source": "New Orleans Saints",
           "url": "https://www.neworleanssaints.com/news/injury-report-arizona-cardinals-vs-new-orleans-saints-2026-nfl-week-16-thursday"
-        },
-        {
-          "id": "0ebae4f2d01d",
-          "teamId": "saints",
-          "headline": "Chase Young is the NFC defensive player of the week",
-          "summary": "The league picked Chase Young on Wednesday as the best defensive player in the conference for last week. He took the ball away from Tampa Bay three times in the win, and it is the first time he has won this award.",
-          "date": "2026-12-23",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/chase-young-edge-nfc-defensive-player-of-the-week-2026-nfl-week-15-saints-buccaneers"
         }
       ]
     },

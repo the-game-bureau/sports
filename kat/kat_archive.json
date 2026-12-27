@@ -2,10 +2,28 @@
   "meta": {
     "title": "Older Stories",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "note": "Stories that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "87b7300a4fa6",
+      "teamId": "florida",
+      "headline": "Coaches pick Jadan Baugh for an All-America team",
+      "summary": "Football coaches around the country picked Florida running back Jadan Baugh for an All-America team on Thursday. It is his second All-America honor this month.",
+      "date": "2026-12-17",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/17/football-baugh-named-afca-fbs-coaches-second-team-all-american"
+    },
+    {
+      "id": "0ebae4f2d01d",
+      "teamId": "saints",
+      "headline": "Chase Young is the NFC defensive player of the week",
+      "summary": "The league picked Chase Young on Wednesday as the best defensive player in the conference for last week. He took the ball away from Tampa Bay three times in the win, and it is the first time he has won this award.",
+      "date": "2026-12-23",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/chase-young-edge-nfc-defensive-player-of-the-week-2026-nfl-week-15-saints-buccaneers"
+    },
     {
       "id": "8bae6f63b50a",
       "teamId": "lsu",
@@ -4487,24 +4505,6 @@
       "date": "2026-08-28",
       "source": "Saturday Down South",
       "url": "https://www.saturdaydownsouth.com/news/college-football/jon-sumrall-says-florida-not-looking-to-add-any-ex-pros-to-2026-roster/"
-    },
-    {
-      "id": "87cd6f88ee95",
-      "teamId": "lsu",
-      "headline": "Louisiana judge blocks the SEC from punishing LSU",
-      "summary": "A judge signed an order Friday that stops the SEC from fining schools or suspending coaches who play former pro players. Two players who left NFL camps plan to join LSU.",
-      "date": "2026-08-28",
-      "source": "WBRZ",
-      "url": "https://www.wbrz.com/news/report-sec-commissioner-greg-sankey-can-t-sanction-teams-using-players-with-nfl-ties-judge-rules"
-    },
-    {
-      "id": "0358e97f18e2",
-      "teamId": "saints",
-      "headline": "Saints beat Cowboys 27-24 on a last-minute kick",
-      "summary": "Daniel Carlson made a 53-yard field goal with under a minute left Friday night in Arlington. All three kickers competing for the job kicked in the game, which closed out the preseason.",
-      "date": "2026-08-28",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/recap?gameId=401874048"
     }
   ]
 }
