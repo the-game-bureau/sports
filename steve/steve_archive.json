@@ -2,7 +2,7 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
@@ -34,6 +34,24 @@
       "url": "https://www.neworleanssaints.com/news/injury-report-arizona-cardinals-vs-new-orleans-saints-2026-nfl-week-16-thursday"
     },
     {
+      "id": "7f43ea3f3ad3",
+      "teamId": "florida",
+      "headline": "Florida football sets a school record for grades",
+      "summary": "Florida's football players earned a 3.57 grade average this fall, a school record for a fall semester. Nine out of ten of them, 106 players, had a 3.0 or better, and 21 had a perfect 4.0.",
+      "date": "2026-12-22",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/22/gators-football-continues-record-setting-academic-excellence"
+    },
+    {
+      "id": "ec7178aabf88",
+      "teamId": "florida",
+      "headline": "Vernell Brown III is coming back to Florida",
+      "summary": "Receiver Vernell Brown III says he will play for the Gators again next season. He missed the last two months of this season with a hurt right knee.",
+      "date": "2026-12-19",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50829870/florida-receiver-vernell-brown-iii-return-gators-27"
+    },
+    {
       "id": "87b7300a4fa6",
       "teamId": "florida",
       "headline": "Coaches pick Jadan Baugh for an All-America team",
@@ -59,6 +77,15 @@
       "date": "2026-12-21",
       "source": "Yahoo Sports",
       "url": "https://sports.yahoo.com/nfl/articles/saints-kellen-moore-leaves-door-232245687.html"
+    },
+    {
+      "id": "14bb79d11552",
+      "teamId": "texas",
+      "headline": "Texas rules out six players for Saturday",
+      "summary": "Texas said Wednesday night that six players will not play against Boise State, including running back Hollywood Smothers. Arch Manning is not on the list, so the quarterback is set to play.",
+      "date": "2026-12-16",
+      "source": "Sports Illustrated",
+      "url": "https://www.si.com/college/texas/football/6-texas-players-ruled-out-for-cfp-first-round-vs-boise-state"
     },
     {
       "id": "43a517ff744c",
@@ -4478,33 +4505,6 @@
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/cal-adomitas-saints-roster-moves-transaction-alert-september-23-2026",
       "teamId": "saints"
-    },
-    {
-      "id": "3cde3fdfdfb5",
-      "headline": "Three Saints sit out Wednesday's practice",
-      "summary": "Receiver Barion Brown, cornerback Martin Emerson and lineman Christen Miller did not practice Wednesday. Chase Young and Travis Etienne took part but were limited, four days before the Raiders come to the Superdome.",
-      "date": "2026-09-23",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/team/injury-report/",
-      "teamId": "saints"
-    },
-    {
-      "id": "86bc27992b8a",
-      "headline": "Yankees will host their first playoff series",
-      "summary": "New York has clinched home field for the American League Wild Card Series. The best-of-three series starts Tuesday, September 29, at Yankee Stadium.",
-      "date": "2026-09-22",
-      "source": "BVM Sports",
-      "url": "https://bvmsports.com/2026/09/22/yanks-lose-to-rays-but-clinch-home-field-in-wild-card-series/",
-      "teamId": "yankees"
-    },
-    {
-      "id": "504fa950f775",
-      "headline": "Rays win the second game of the doubleheader",
-      "summary": "Tampa Bay beat the Yankees 6-1 on Tuesday night in the Bronx. The Yankees had won the afternoon game 2-0.",
-      "date": "2026-09-22",
-      "source": "ESPN",
-      "url": "https://www.espn.com/mlb/game/_/gameId/401817034",
-      "teamId": "yankees"
     }
   ]
 }

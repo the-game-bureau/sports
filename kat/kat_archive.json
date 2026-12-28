@@ -2,7 +2,7 @@
   "meta": {
     "title": "Older Stories",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "note": "Stories that have rolled off the front of the report. Newest first."
   },
   "items": [
@@ -32,6 +32,24 @@
       "date": "2026-12-24",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/injury-report-arizona-cardinals-vs-new-orleans-saints-2026-nfl-week-16-thursday"
+    },
+    {
+      "id": "7f43ea3f3ad3",
+      "teamId": "florida",
+      "headline": "Florida football sets a school record for grades",
+      "summary": "Florida's football players earned a 3.57 grade average this fall, a school record for a fall semester. Nine out of ten of them, 106 players, had a 3.0 or better, and 21 had a perfect 4.0.",
+      "date": "2026-12-22",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/22/gators-football-continues-record-setting-academic-excellence"
+    },
+    {
+      "id": "ec7178aabf88",
+      "teamId": "florida",
+      "headline": "Vernell Brown III is coming back to Florida",
+      "summary": "Receiver Vernell Brown III says he will play for the Gators again next season. He missed the last two months of this season with a hurt right knee.",
+      "date": "2026-12-19",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50829870/florida-receiver-vernell-brown-iii-return-gators-27"
     },
     {
       "id": "87b7300a4fa6",
@@ -4487,24 +4505,6 @@
       "date": "2026-08-30",
       "source": "Yahoo Sports",
       "url": "https://sports.yahoo.com/news/kicker-smyth-waived-orleans-saints-193159274.html"
-    },
-    {
-      "id": "57431be724bc",
-      "teamId": "saints",
-      "headline": "Saints release running back Zamir White",
-      "summary": "New Orleans traded for White earlier this month and let him go Sunday before the roster deadline. He ran the ball four times for 23 yards and a touchdown in his one preseason game.",
-      "date": "2026-08-30",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-release-zamir-white"
-    },
-    {
-      "id": "a8ac874d5a8c",
-      "teamId": "lsu",
-      "headline": "SEC says it will follow the judge's order",
-      "summary": "The conference told the court Friday that it will not punish LSU while the order is in place. The next hearing is Thursday, September 3, two days before LSU plays Clemson.",
-      "date": "2026-08-29",
-      "source": "Tiger Rag",
-      "url": "https://www.tigerrag.com/sec-eligibility-ruling-greg-sankey-lsu-former-pros-court/"
     }
   ]
 }

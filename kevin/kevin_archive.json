@@ -2,7 +2,7 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "The Game Bureau",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
@@ -32,6 +32,24 @@
       "date": "2026-12-24",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/injury-report-arizona-cardinals-vs-new-orleans-saints-2026-nfl-week-16-thursday"
+    },
+    {
+      "id": "7f43ea3f3ad3",
+      "teamId": "florida",
+      "headline": "Florida football sets a school record for grades",
+      "summary": "Florida's football players earned a 3.57 grade average this fall, a school record for a fall semester. Nine out of ten of them, 106 players, had a 3.0 or better, and 21 had a perfect 4.0.",
+      "date": "2026-12-22",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/22/gators-football-continues-record-setting-academic-excellence"
+    },
+    {
+      "id": "ec7178aabf88",
+      "teamId": "florida",
+      "headline": "Vernell Brown III is coming back to Florida",
+      "summary": "Receiver Vernell Brown III says he will play for the Gators again next season. He missed the last two months of this season with a hurt right knee.",
+      "date": "2026-12-19",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50829870/florida-receiver-vernell-brown-iii-return-gators-27"
     },
     {
       "id": "87b7300a4fa6",
@@ -4487,24 +4505,6 @@
       "date": "2026-09-05",
       "source": "Yahoo Sports",
       "url": "https://sports.yahoo.com/news/saints-could-without-multiple-key-011618868.html"
-    },
-    {
-      "id": "10c7174f3177",
-      "teamId": "tulane",
-      "headline": "Storms push back Tulane's opener at Duke",
-      "summary": "Bad weather in Durham held up Saturday's game and the stadium was cleared for a while. Kickoff moved from 2:30 to 4:00 our time.",
-      "date": "2026-09-05",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/duke-football-season-opener-vs-190633486.html"
-    },
-    {
-      "id": "4ac432ffd677",
-      "teamId": "lsu",
-      "headline": "LSU routs Clemson 51-10 in Kiffin's first game",
-      "summary": "LSU led 31-3 at halftime Saturday night in Baton Rouge and finished with 644 yards. Quarterback Sam Leavitt threw for 230 yards and ran for 113 yards and two touchdowns.",
-      "date": "2026-09-05",
-      "source": "Associated Press",
-      "url": "https://www.local10.com/sports/2026/09/06/lane-kiffins-debut-with-no-11-lsu-matches-the-hype-in-a-51-10-victory-over-outmatched-clemson/"
     }
   ]
 }
