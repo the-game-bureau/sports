@@ -18,7 +18,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play at Atlanta on Sunday, January 3, at noon our time on Channel 8. It is the last Sunday of the season for both teams. The Saints have won five games and lost ten. Atlanta has won four and lost eleven, and Tampa Bay beat the Falcons 26-9 on Sunday. Atlanta came to the Superdome back in October and won 45-24, so the Saints owe them one. New Orleans has won its last two games. On Sunday the Saints beat Arizona 41-16 at home in front of 70,076 people. Spencer Rattler completed 18 of his 27 passes for 293 yards and three touchdowns, to Juwan Johnson, Alvin Kamara and Chris Olave. Audric Estime ran for two touchdowns and 79 yards. Julian Blackmon caught two passes Arizona's quarterback threw and Kaden Elliss caught another. Arizona did not score at all in the second half."
+        "note": "The Saints play at Atlanta on Sunday, January 3, at noon our time on Channel 8. The Saints have won five games and lost ten. Atlanta has won four and lost eleven, and Tampa Bay beat the Falcons 26-9 on Sunday. Atlanta came to the Superdome back in October and won 45-24, so the Saints owe them one. New Orleans has won its last two games. On Sunday the Saints beat Arizona 41-16 at home in front of 70,076 people. Spencer Rattler completed 18 of his 27 passes for 293 yards and three touchdowns, to Juwan Johnson, Alvin Kamara and Chris Olave. Audric Estime ran for two touchdowns and 79 yards. The Saints took the ball away from Arizona four times. Julian Blackmon caught two passes Arizona's quarterback threw and Kaden Elliss caught another. Arizona did not score at all in the second half. After Atlanta the Saints have one more game. Tampa Bay comes to the Superdome the weekend after, but the league has not set the day and time yet."
       },
       "lastGame": {
         "result": "W",
@@ -30,6 +30,24 @@
       },
       "news": [
         {
+          "id": "3b0052d54a62",
+          "teamId": "saints",
+          "headline": "Saints take the ball away nine times in two games",
+          "summary": "New Orleans took the ball away five times at Tampa Bay and four more times from Arizona. The team says no Saints team has ever taken the ball away four times and scored thirty points in two games in a row.",
+          "date": "2026-12-28",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/new-orleans-saints-created-rash-of-turnovers-in-last-two-games"
+        },
+        {
+          "id": "b71d48678a2d",
+          "teamId": "saints",
+          "headline": "Tyler Shough is still hurt and not back yet",
+          "summary": "Coach Kellen Moore said after Sunday's win that Shough is still being treated and that the team is not thinking about football for him yet. Spencer Rattler keeps starting, and Moore said Rattler is playing really good football.",
+          "date": "2026-12-27",
+          "source": "ClutchPoints",
+          "url": "https://clutchpoints.com/nfl/new-orleans-saints/saints-news-kellen-moore-loves-spencer-rattler-playing-not-enough-start-over-tyler-shough"
+        },
+        {
           "id": "c41c7694560b",
           "teamId": "saints",
           "headline": "Saints beat Arizona 41-16 in the Superdome",
@@ -37,24 +55,6 @@
           "date": "2026-12-27",
           "source": "ESPN",
           "url": "https://www.espn.com/nfl/recap/_/gameId/401873148"
-        },
-        {
-          "id": "8693000cea8f",
-          "teamId": "saints",
-          "headline": "Spencer Rattler throws three touchdown passes",
-          "summary": "Rattler completed 18 of his 27 passes for 293 yards against Arizona. The three touchdowns went to Juwan Johnson, Alvin Kamara and Chris Olave.",
-          "date": "2026-12-27",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873148"
-        },
-        {
-          "id": "108830a20fce",
-          "teamId": "saints",
-          "headline": "The Saints intercept Arizona three times",
-          "summary": "Julian Blackmon caught two passes Arizona rookie Carson Beck threw, and Kaden Elliss caught another. Arizona did not score a point in the second half.",
-          "date": "2026-12-27",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873148"
         }
       ]
     },

@@ -7,6 +7,24 @@
   },
   "items": [
     {
+      "id": "108830a20fce",
+      "teamId": "saints",
+      "headline": "The Saints intercept Arizona three times",
+      "summary": "Julian Blackmon caught two passes Arizona rookie Carson Beck threw, and Kaden Elliss caught another. Arizona did not score a point in the second half.",
+      "date": "2026-12-27",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873148"
+    },
+    {
+      "id": "8693000cea8f",
+      "teamId": "saints",
+      "headline": "Spencer Rattler throws three touchdown passes",
+      "summary": "Rattler completed 18 of his 27 passes for 293 yards against Arizona. The three touchdowns went to Juwan Johnson, Alvin Kamara and Chris Olave.",
+      "date": "2026-12-27",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873148"
+    },
+    {
       "id": "7cfb5a8e7256",
       "teamId": "saints",
       "headline": "Arizona starts a rookie quarterback against the Saints",
@@ -4487,24 +4505,6 @@
       "date": "2026-08-30",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/new-orleans-saints-53-man-roster-cut-transactions-august-30-2026-nfl-season"
-    },
-    {
-      "id": "b38317b854a2",
-      "teamId": "saints",
-      "headline": "Devin Neal is out for the season with a hamstring injury",
-      "summary": "The Saints put the running back on injured reserve Sunday, so he will miss the whole season. He hurt the hamstring in August and made it worse in the preseason game at the Rams.",
-      "date": "2026-08-30",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/saints-lose-promising-running-back-233939970.html"
-    },
-    {
-      "id": "96714452ca06",
-      "teamId": "saints",
-      "headline": "Saints let go of kicker Charlie Smyth",
-      "summary": "The Saints waived Smyth on Sunday as they cut the roster down to 53 players. Daniel Carlson, who made the winning kick in the last preseason game, has the job now.",
-      "date": "2026-08-30",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/news/kicker-smyth-waived-orleans-saints-193159274.html"
     }
   ]
 }

@@ -7,6 +7,24 @@
   },
   "items": [
     {
+      "id": "108830a20fce",
+      "teamId": "saints",
+      "headline": "The Saints intercept Arizona three times",
+      "summary": "Julian Blackmon caught two passes Arizona rookie Carson Beck threw, and Kaden Elliss caught another. Arizona did not score a point in the second half.",
+      "date": "2026-12-27",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873148"
+    },
+    {
+      "id": "8693000cea8f",
+      "teamId": "saints",
+      "headline": "Spencer Rattler throws three touchdown passes",
+      "summary": "Rattler completed 18 of his 27 passes for 293 yards against Arizona. The three touchdowns went to Juwan Johnson, Alvin Kamara and Chris Olave.",
+      "date": "2026-12-27",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873148"
+    },
+    {
       "id": "7cfb5a8e7256",
       "teamId": "saints",
       "headline": "Arizona starts a rookie quarterback against the Saints",
@@ -4487,24 +4505,6 @@
       "source": "Sports Illustrated",
       "url": "https://www.si.com/college/texas/football/texas-tennessee-injury-report-features-concerning-news-for-longhorns",
       "teamId": "texas"
-    },
-    {
-      "id": "a71c60714aba",
-      "headline": "Yankees beat the Rays 9-2",
-      "summary": "Ben Rice hit two home runs Wednesday night, his 40th and 41st of the year. Ryan McMahon added a grand slam and drove in five runs.",
-      "date": "2026-09-23",
-      "source": "ESPN",
-      "url": "https://www.espn.com/mlb/recap/_/gameId/401817049",
-      "teamId": "yankees"
-    },
-    {
-      "id": "7040671229d1",
-      "headline": "Kelvin Banks goes on injured reserve",
-      "summary": "The Saints put left tackle Kelvin Banks Jr. on injured reserve Wednesday after his ankle surgery, and signed long snapper Cal Adomitis. Banks is allowed to come back after four games.",
-      "date": "2026-09-23",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/cal-adomitas-saints-roster-moves-transaction-alert-september-23-2026",
-      "teamId": "saints"
     }
   ]
 }

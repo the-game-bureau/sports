@@ -7,6 +7,24 @@
   },
   "items": [
     {
+      "id": "108830a20fce",
+      "teamId": "saints",
+      "headline": "The Saints intercept Arizona three times",
+      "summary": "Julian Blackmon caught two passes Arizona rookie Carson Beck threw, and Kaden Elliss caught another. Arizona did not score a point in the second half.",
+      "date": "2026-12-27",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873148"
+    },
+    {
+      "id": "8693000cea8f",
+      "teamId": "saints",
+      "headline": "Spencer Rattler throws three touchdown passes",
+      "summary": "Rattler completed 18 of his 27 passes for 293 yards against Arizona. The three touchdowns went to Juwan Johnson, Alvin Kamara and Chris Olave.",
+      "date": "2026-12-27",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873148"
+    },
+    {
       "id": "7cfb5a8e7256",
       "teamId": "saints",
       "headline": "Arizona starts a rookie quarterback against the Saints",
@@ -4487,24 +4505,6 @@
       "date": "2026-09-06",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/mike-detillier-wwl-passing-saints-statement"
-    },
-    {
-      "id": "2813525cc3c8",
-      "teamId": "lsu",
-      "headline": "Kiffin says Tiger Stadium felt like Mardi Gras",
-      "summary": "Lane Kiffin said the crowd was electric after LSU beat Clemson 51-10 in his first game as head coach. LSU plays Louisiana Tech at home on Saturday night.",
-      "date": "2026-09-06",
-      "source": "Tiger Rag",
-      "url": "https://www.tigerrag.com/lane-kiffin-wraps-lsus-crush-of-clemson-felt-like-i-was-at-mardi-gras-pretty-awesome-electric/"
-    },
-    {
-      "id": "51b381ce3be7",
-      "teamId": "saints",
-      "headline": "Kamara and Cam Jordan may miss the opener",
-      "summary": "Alvin Kamara hurt his knee in an August 18 practice and has not practiced since. Coach Kellen Moore has not ruled out Kamara or defensive end Cam Jordan for Sunday's game at Detroit.",
-      "date": "2026-09-05",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/news/saints-could-without-multiple-key-011618868.html"
     }
   ]
 }
