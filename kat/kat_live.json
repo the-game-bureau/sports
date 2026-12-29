@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in kat.json and are never touched.",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "teams": {
     "saints": {
       "record": "5-10",
@@ -74,7 +74,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Florida has its bowl game. The Gators play Nebraska in the ReliaQuest Bowl in Tampa, Florida, on Thursday, December 31, at eleven o'clock in the morning on ESPN. The team is in Tampa now and practiced there on Sunday. Florida won eight games and lost four and has won its last three. Nebraska won seven and lost five. Quarterback Aaron Philo is expected to start. Running back Jadan Baugh, who ran for 1,057 yards and 17 touchdowns this season, is not playing. He is getting ready for the professional draft, but he traveled with the team and will stand on the sideline. Duke Clark is expected to run the ball instead. Clark grew up in Tampa and played at Jesuit High School there, so this one is at home for him. Three other Gators are out hurt: Bailey Stockton, Evan Chieca and Jaden Robinson. If Florida wins, it will have nine wins in a season for the first time since 2019."
+        "note": "Florida has its bowl game. The Gators play Nebraska in the ReliaQuest Bowl in Tampa, Florida, on Thursday, December 31, at eleven o'clock in the morning on ESPN. The team has been in Tampa since Saturday and is practicing there. Florida won eight games and lost four and has won its last three. The Gators are ranked nineteenth in the country. Nebraska won seven and lost five. Quarterback Aaron Philo is expected to start. Running back Jadan Baugh, who ran for 1,057 yards and 17 touchdowns this season, is not playing. He is getting ready for the professional draft, but he traveled with the team and will stand on the sideline. Duke Clark is expected to run the ball instead. Clark grew up in Tampa and played at Jesuit High School there, so this one is at home for him. Three other Gators are out hurt: Bailey Stockton, Evan Chieca and Jaden Robinson. Florida and Nebraska have played each other only twice, and Nebraska won both times. The last one was in January 1996, and Nebraska won that game 62-24. If Florida wins, it will have nine wins in a season for the first time since 2019."
       },
       "lastGame": {
         "result": "W",
