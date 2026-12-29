@@ -30,6 +30,15 @@
       },
       "news": [
         {
+          "id": "64d1622f2be5",
+          "teamId": "saints",
+          "headline": "Jahri Evans is up for the Hall of Fame again",
+          "summary": "Jahri Evans blocked for the Saints for eleven seasons and was on the team that won the Super Bowl after the 2009 season. On Tuesday he was named one of fifteen finalists for the Pro Football Hall of Fame, the fourth year in a row he has made the list, and the new class is announced on February 13.",
+          "date": "2026-12-29",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/jahri-evans-pro-football-hall-of-fame-class-of-2027-finalists-fourth-consecutive-time-saints-guard"
+        },
+        {
           "id": "3b0052d54a62",
           "teamId": "saints",
           "headline": "Saints take the ball away nine times in two games",
@@ -46,15 +55,6 @@
           "date": "2026-12-27",
           "source": "ClutchPoints",
           "url": "https://clutchpoints.com/nfl/new-orleans-saints/saints-news-kellen-moore-loves-spencer-rattler-playing-not-enough-start-over-tyler-shough"
-        },
-        {
-          "id": "c41c7694560b",
-          "teamId": "saints",
-          "headline": "Saints beat Arizona 41-16 in the Superdome",
-          "summary": "New Orleans led 21-16 at halftime and then shut Arizona out the rest of the way in front of 70,076 people. It is the Saints' second win in a row, and they are now five wins and ten losses.",
-          "date": "2026-12-27",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/recap/_/gameId/401873148"
         }
       ]
     },
@@ -74,7 +74,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Florida has its bowl game. The Gators play Nebraska in the ReliaQuest Bowl in Tampa, Florida, on Thursday, December 31, at eleven o'clock in the morning on ESPN. The team has been in Tampa since Saturday and is practicing there. Florida won eight games and lost four and has won its last three. The Gators are ranked nineteenth in the country. Nebraska won seven and lost five. Quarterback Aaron Philo is expected to start. Running back Jadan Baugh, who ran for 1,057 yards and 17 touchdowns this season, is not playing. He is getting ready for the professional draft, but he traveled with the team and will stand on the sideline. Duke Clark is expected to run the ball instead. Clark grew up in Tampa and played at Jesuit High School there, so this one is at home for him. Three other Gators are out hurt: Bailey Stockton, Evan Chieca and Jaden Robinson. Florida and Nebraska have played each other only twice, and Nebraska won both times. The last one was in January 1996, and Nebraska won that game 62-24. If Florida wins, it will have nine wins in a season for the first time since 2019."
+        "note": "Florida has its bowl game. The Gators play Nebraska in the ReliaQuest Bowl in Tampa, Florida, on Thursday, December 31, at eleven o'clock in the morning on ESPN. The team has been in Tampa since Saturday and practiced on Sunday and Monday at Jesuit High School. Florida won eight games and lost four and has won its last three. The Gators are ranked nineteenth in the country. Nebraska won seven and lost five. Quarterback Aaron Philo is expected to start, and freshman Will Griffin, who went to high school at Jesuit, may get his first playing time. Running back Jadan Baugh, who ran for 1,057 yards and 17 touchdowns this season, is not playing. He is getting ready for the professional draft, but he traveled with the team and will stand on the sideline. Duke Clark is expected to run the ball instead. Clark grew up in Tampa and played at Jesuit High School there, so this one is at home for him. Four other Gators are out hurt: Bailey Stockton, Vernell Brown III, Evan Chieca and Jaden Robinson. Jayden Woods leads the team with 10 sacks and needs three more on Thursday to tie the Florida record for a season. Joe Craddock, who coaches the quarterbacks, is leaving for Wake Forest after this game. Florida and Nebraska have played each other only twice, and Nebraska won both times. The last one was in January 1996, and Nebraska won that game 62-24. If Florida wins, it will have nine wins in a season for the first time since 2019."
       },
       "lastGame": {
         "result": "W",
@@ -86,31 +86,31 @@
       },
       "news": [
         {
-          "id": "d0bfbc451331",
+          "id": "1313b778e25a",
           "teamId": "florida",
-          "headline": "Duke Clark will start at home in Tampa",
-          "summary": "With Jadan Baugh sitting out, Duke Clark is in line to start at running back against Nebraska. Clark grew up in Tampa and played at Jesuit High School there, and he has run for 374 yards and three touchdowns this season.",
-          "date": "2026-12-27",
+          "headline": "Freshman Will Griffin is still waiting for his first game",
+          "summary": "Griffin has not played a down this season, but he has been taking more snaps in practice and could play on Thursday. Florida practiced this week at Jesuit High School in Tampa, where Griffin threw for 11,605 yards before he came to college.",
+          "date": "2026-12-29",
           "source": "Florida Gators",
-          "url": "https://floridagators.com/news/2026/12/27/football-future-starts-at-home-for-clark-with-baugh-watching-reliaquest-bowl-jon-sumrall-duke-clark-jadan-baugh"
+          "url": "https://floridagators.com/news/2026/12/29/football-familiar-turf-unfamiliar-territory-for-gators-qb-griffin-buster-faulkner-aaron-philo-jon-sumrall-reliaquestbowl"
         },
         {
-          "id": "a8816af70b40",
+          "id": "77945c26b042",
           "teamId": "florida",
-          "headline": "Jadan Baugh will not play in Florida's bowl game",
-          "summary": "Coach Jon Sumrall said Sunday that Baugh, who ran for 1,057 yards and 17 touchdowns this season, will sit out Thursday's game against Nebraska and get ready for the professional draft instead. Three other Gators are out hurt: Bailey Stockton, Evan Chieca and Jaden Robinson.",
-          "date": "2026-12-27",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/four-florida-football-players-miss-223530185.html"
+          "headline": "Florida's quarterback coach is leaving after the bowl game",
+          "summary": "Joe Craddock, who coaches the Florida quarterbacks, is leaving to run the offense at Wake Forest. He will stay with the Gators through Thursday's game against Nebraska.",
+          "date": "2026-12-28",
+          "source": "Florida Gators",
+          "url": "https://floridagators.com/news/2026/12/28/football-gators-notebook-craddock-moving-on-woods-late-season-surge-more-tidbits-reliaquest-bowl"
         },
         {
-          "id": "270b5f8cb478",
+          "id": "105808c923b2",
           "teamId": "florida",
-          "headline": "Florida arrives in Tampa for its bowl game",
-          "summary": "The Gators got to Tampa over the weekend and will practice there before Thursday's ReliaQuest Bowl against Nebraska. Kickoff is eleven o'clock Thursday morning our time on ESPN.",
-          "date": "2026-12-26",
+          "headline": "Jayden Woods can tie Florida's record for sacks",
+          "summary": "Woods has 10 sacks this season and had three of them in the win at Florida State. Three more on Thursday would tie the Florida record of 13 in a season, set by Alex Brown in 1999.",
+          "date": "2026-12-28",
           "source": "Florida Gators",
-          "url": "https://floridagators.com/news/2026/12/26/football-carters-corner-gators-arrive-in-tampa-for-reliaquest-bowl"
+          "url": "https://floridagators.com/news/2026/12/28/football-gators-notebook-craddock-moving-on-woods-late-season-surge-more-tidbits-reliaquest-bowl"
         }
       ]
     },
@@ -130,7 +130,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "LSU has its bowl game. The Tigers play Iowa State in the Liberty Bowl in Memphis, Tennessee, on Saturday, January 2, at half past six in the evening on Channel 26. LSU won seven games and lost five, and Iowa State won six and lost six. It is Lane Kiffin's first bowl game as LSU's coach and the first time LSU has played in this bowl since 1985. Charlie Weis Jr., who ran LSU's offense this season, is leaving to take the same job at Alabama. Tight end Trey'Dez Green is going to the NFL and is expected to sit this game out. Running back Harlem Berry said Tuesday that he is leaving to look for another school. Quarterback Sam Leavitt practiced on Tuesday and is expected to play. Lane Kiffin hired Daniel Da Prato on Wednesday to coach LSU's kicking teams. Five LSU football players picked up their college degrees on Thursday. Lane Kiffin said Thursday that Joe Judge and Joe Cox will both run the offense next season. Linebacker Whit Weeks is sitting out the bowl game to get ready for the pros. Blake Baker, who ran LSU's defense, left on Friday to coach Ohio State's defense. Lane Kiffin's brother, Chris Kiffin, will call the defense in the bowl game, and Joe Cox will call the offense. Safety Jhase Thomas, who started this season, said on Thursday that he is leaving to look for another school. Receiver Jayce Brown is leaving too."
+        "note": "LSU has its bowl game. The Tigers play Iowa State in the Liberty Bowl in Memphis, Tennessee, on Saturday, January 2, at half past six in the evening on Channel 26. LSU won seven games and lost five, and Iowa State won six and lost six. It is Lane Kiffin's first bowl game as LSU's coach and the first time LSU has played in this bowl since 1985. Thirteen LSU players will not play. Four of them are getting ready for the professional draft: tight end Trey'Dez Green, linebacker Whit Weeks, safety Ty Benefield and defensive end Princewill Umanmielen. Nine more are leaving to look for another school, among them running back Harlem Berry, safety Jhase Thomas and receiver Jayce Brown. Quarterback Sam Leavitt has been practicing and is expected to play. The coaching staff has changed too. Charlie Weis Jr., who ran the offense this season, is leaving to take the same job at Alabama, and Blake Baker, who ran the defense, left to coach Ohio State's defense. For this game Lane Kiffin's brother, Chris Kiffin, will call the defense and Joe Cox will call the offense. Next season Joe Judge and Joe Cox will both run the offense, and Daniel Da Prato will coach the kicking teams."
       },
       "lastGame": {
         "result": "W",
@@ -141,6 +141,15 @@
         "utc": "2026-11-28T17:45Z"
       },
       "news": [
+        {
+          "id": "82ee09eabcfc",
+          "teamId": "lsu",
+          "headline": "Thirteen LSU players will miss the bowl game",
+          "summary": "Four of them are getting ready for the professional draft and nine are leaving to look for another school. Quarterback Sam Leavitt is not on that list.",
+          "date": "2026-12-29",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/tracking-iowa-state-football-lsu-134943163.html"
+        },
         {
           "id": "77279c914d56",
           "teamId": "lsu",
@@ -158,15 +167,6 @@
           "date": "2026-12-18",
           "source": "ESPN",
           "url": "https://www.espn.com/college-football/story/_/id/50818965/ohio-state-announces-blake-baker-new-defensive-coordinator"
-        },
-        {
-          "id": "fd572946095e",
-          "teamId": "lsu",
-          "headline": "Five LSU football players get their degrees",
-          "summary": "Four players from this year's team picked up their diplomas on Thursday at LSU's fall graduation. So did Kendell Beckwith, who starred at linebacker for LSU ten years ago and came back to finish his degree.",
-          "date": "2026-12-17",
-          "source": "LSU Athletics",
-          "url": "https://lsusports.net/news/2026/12/17/football-graduates-five-in-winter-ceremony"
         }
       ]
     },

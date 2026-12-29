@@ -7,6 +7,33 @@
   },
   "items": [
     {
+      "id": "c41c7694560b",
+      "teamId": "saints",
+      "headline": "Saints beat Arizona 41-16 in the Superdome",
+      "summary": "New Orleans led 21-16 at halftime and then shut Arizona out the rest of the way in front of 70,076 people. It is the Saints' second win in a row, and they are now five wins and ten losses.",
+      "date": "2026-12-27",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/recap/_/gameId/401873148"
+    },
+    {
+      "id": "d0bfbc451331",
+      "teamId": "florida",
+      "headline": "Duke Clark will start at home in Tampa",
+      "summary": "With Jadan Baugh sitting out, Duke Clark is in line to start at running back against Nebraska. Clark grew up in Tampa and played at Jesuit High School there, and he has run for 374 yards and three touchdowns this season.",
+      "date": "2026-12-27",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/27/football-future-starts-at-home-for-clark-with-baugh-watching-reliaquest-bowl-jon-sumrall-duke-clark-jadan-baugh"
+    },
+    {
+      "id": "a8816af70b40",
+      "teamId": "florida",
+      "headline": "Jadan Baugh will not play in Florida's bowl game",
+      "summary": "Coach Jon Sumrall said Sunday that Baugh, who ran for 1,057 yards and 17 touchdowns this season, will sit out Thursday's game against Nebraska and get ready for the professional draft instead. Three other Gators are out hurt: Bailey Stockton, Evan Chieca and Jaden Robinson.",
+      "date": "2026-12-27",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/four-florida-football-players-miss-223530185.html"
+    },
+    {
       "id": "108830a20fce",
       "teamId": "saints",
       "headline": "The Saints intercept Arizona three times",
@@ -23,6 +50,15 @@
       "date": "2026-12-27",
       "source": "ESPN",
       "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873148"
+    },
+    {
+      "id": "270b5f8cb478",
+      "teamId": "florida",
+      "headline": "Florida arrives in Tampa for its bowl game",
+      "summary": "The Gators got to Tampa over the weekend and will practice there before Thursday's ReliaQuest Bowl against Nebraska. Kickoff is eleven o'clock Thursday morning our time on ESPN.",
+      "date": "2026-12-26",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/26/football-carters-corner-gators-arrive-in-tampa-for-reliaquest-bowl"
     },
     {
       "id": "7cfb5a8e7256",
@@ -52,33 +88,6 @@
       "url": "https://www.neworleanssaints.com/news/injury-report-arizona-cardinals-vs-new-orleans-saints-2026-nfl-week-16-thursday"
     },
     {
-      "id": "7f43ea3f3ad3",
-      "teamId": "florida",
-      "headline": "Florida football sets a school record for grades",
-      "summary": "Florida's football players earned a 3.57 grade average this fall, a school record for a fall semester. Nine out of ten of them, 106 players, had a 3.0 or better, and 21 had a perfect 4.0.",
-      "date": "2026-12-22",
-      "source": "Florida Gators",
-      "url": "https://floridagators.com/news/2026/12/22/gators-football-continues-record-setting-academic-excellence"
-    },
-    {
-      "id": "ec7178aabf88",
-      "teamId": "florida",
-      "headline": "Vernell Brown III is coming back to Florida",
-      "summary": "Receiver Vernell Brown III says he will play for the Gators again next season. He missed the last two months of this season with a hurt right knee.",
-      "date": "2026-12-19",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/50829870/florida-receiver-vernell-brown-iii-return-gators-27"
-    },
-    {
-      "id": "87b7300a4fa6",
-      "teamId": "florida",
-      "headline": "Coaches pick Jadan Baugh for an All-America team",
-      "summary": "Football coaches around the country picked Florida running back Jadan Baugh for an All-America team on Thursday. It is his second All-America honor this month.",
-      "date": "2026-12-17",
-      "source": "Florida Gators",
-      "url": "https://floridagators.com/news/2026/12/17/football-baugh-named-afca-fbs-coaches-second-team-all-american"
-    },
-    {
       "id": "0ebae4f2d01d",
       "teamId": "saints",
       "headline": "Chase Young is the NFC defensive player of the week",
@@ -88,13 +97,13 @@
       "url": "https://www.neworleanssaints.com/news/chase-young-edge-nfc-defensive-player-of-the-week-2026-nfl-week-15-saints-buccaneers"
     },
     {
-      "id": "8bae6f63b50a",
-      "teamId": "lsu",
-      "headline": "Lane Kiffin names two coaches to run LSU's offense",
-      "summary": "Lane Kiffin said Thursday that Joe Judge and Joe Cox will both run LSU's offense next season. He also said linebacker Whit Weeks will sit out the bowl game to get ready for the pros.",
-      "date": "2026-12-17",
-      "source": "WAFB",
-      "url": "https://www.wafb.com/2026/12/17/lane-kiffin-speak-amid-coaching-departures-transfer-news-liberty-bowl-opt-outs/"
+      "id": "7f43ea3f3ad3",
+      "teamId": "florida",
+      "headline": "Florida football sets a school record for grades",
+      "summary": "Florida's football players earned a 3.57 grade average this fall, a school record for a fall semester. Nine out of ten of them, 106 players, had a 3.0 or better, and 21 had a perfect 4.0.",
+      "date": "2026-12-22",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/22/gators-football-continues-record-setting-academic-excellence"
     },
     {
       "id": "6294fadc437c",
@@ -104,15 +113,6 @@
       "date": "2026-12-21",
       "source": "Yahoo Sports",
       "url": "https://sports.yahoo.com/nfl/articles/saints-kellen-moore-leaves-door-232245687.html"
-    },
-    {
-      "id": "43a517ff744c",
-      "teamId": "tulane",
-      "headline": "Eleven Wyoming players will miss the bowl game",
-      "summary": "Eleven Wyoming players have said they are transferring to other schools, and Wyoming says none of them will play against Tulane on Christmas Eve. One of them is Wyoming's starting right tackle.",
-      "date": "2026-12-12",
-      "source": "Wyoming News Now",
-      "url": "https://www.wyomingnewsnow.tv/sports/wyoming-football-2026-transfer-portal-tracker/article_879ec212-7d23-4f73-813c-cc2d2b33efeb.html"
     },
     {
       "id": "8da8d27a0188",
@@ -133,15 +133,6 @@
       "url": "https://www.neworleanssaints.com/news/tampa-bay-buccaneers-vs-new-orleans-saints-2026-week-15-game-notes"
     },
     {
-      "id": "0e93f51dc96b",
-      "teamId": "florida",
-      "headline": "Jon Sumrall is a finalist for a coaching award",
-      "summary": "Football writers picked Florida's coach Thursday as one of five finalists for the award for the best first-year head coach in the country. Florida won four more games this season than last, the biggest jump in the league.",
-      "date": "2026-12-17",
-      "source": "Florida Gators",
-      "url": "https://floridagators.com/news/2026/12/17/football-jon-sumrall-named-fwaa-steve-spurrier-first-year-coach-of-the-year-award"
-    },
-    {
       "id": "20b7e024730f",
       "teamId": "saints",
       "headline": "Kaden Elliss hurts his knee at Tampa Bay",
@@ -160,31 +151,13 @@
       "url": "https://www.neworleanssaints.com/news/tampa-bay-buccaneers-vs-new-orleans-saints-2026-week-15-game-recap"
     },
     {
-      "id": "694680dec36f",
-      "teamId": "tulane",
-      "headline": "Tulane plays Wyoming in the New Mexico Bowl",
-      "summary": "The Green Wave got its bowl spot on Sunday and will play Wyoming in Albuquerque, New Mexico, on Christmas Eve. It is the first time Tulane has ever played in this bowl game.",
-      "date": "2026-12-06",
-      "source": "WDSU",
-      "url": "https://www.wdsu.com/article/tulane-to-face-wyoming-in-the-new-mexico-bowl/74624253"
-    },
-    {
-      "id": "536ed1eeee41",
-      "teamId": "lsu",
-      "headline": "LSU hires Daniel Da Prato to coach special teams",
-      "summary": "LSU said Wednesday that Daniel Da Prato will run its kicking and punting teams. He had the same job at Minnesota this season and has been a special teams coach for thirteen years.",
-      "date": "2026-12-16",
-      "source": "LSU Athletics",
-      "url": "https://lsusports.net/news/2026/12/16/daniel-da-prato-named-footballs-special-teams-coordinator"
-    },
-    {
-      "id": "78cc5b359bbf",
+      "id": "ec7178aabf88",
       "teamId": "florida",
-      "headline": "Florida's schedule for next season is out",
-      "summary": "The conference gave out the dates on Wednesday. Florida opens at home against South Alabama on August 28, plays Georgia in Tampa on October 30, and finishes at home against Florida State on November 27.",
-      "date": "2026-12-16",
-      "source": "Southeastern Conference",
-      "url": "https://www.secsports.com/news/2026/12/sec-releases-2027-football-schedule"
+      "headline": "Vernell Brown III is coming back to Florida",
+      "summary": "Receiver Vernell Brown III says he will play for the Gators again next season. He missed the last two months of this season with a hurt right knee.",
+      "date": "2026-12-19",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50829870/florida-receiver-vernell-brown-iii-return-gators-27"
     },
     {
       "id": "efa082a1235c",
@@ -205,6 +178,42 @@
       "url": "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-friday"
     },
     {
+      "id": "fd572946095e",
+      "teamId": "lsu",
+      "headline": "Five LSU football players get their degrees",
+      "summary": "Four players from this year's team picked up their diplomas on Thursday at LSU's fall graduation. So did Kendell Beckwith, who starred at linebacker for LSU ten years ago and came back to finish his degree.",
+      "date": "2026-12-17",
+      "source": "LSU Athletics",
+      "url": "https://lsusports.net/news/2026/12/17/football-graduates-five-in-winter-ceremony"
+    },
+    {
+      "id": "87b7300a4fa6",
+      "teamId": "florida",
+      "headline": "Coaches pick Jadan Baugh for an All-America team",
+      "summary": "Football coaches around the country picked Florida running back Jadan Baugh for an All-America team on Thursday. It is his second All-America honor this month.",
+      "date": "2026-12-17",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/17/football-baugh-named-afca-fbs-coaches-second-team-all-american"
+    },
+    {
+      "id": "8bae6f63b50a",
+      "teamId": "lsu",
+      "headline": "Lane Kiffin names two coaches to run LSU's offense",
+      "summary": "Lane Kiffin said Thursday that Joe Judge and Joe Cox will both run LSU's offense next season. He also said linebacker Whit Weeks will sit out the bowl game to get ready for the pros.",
+      "date": "2026-12-17",
+      "source": "WAFB",
+      "url": "https://www.wafb.com/2026/12/17/lane-kiffin-speak-amid-coaching-departures-transfer-news-liberty-bowl-opt-outs/"
+    },
+    {
+      "id": "0e93f51dc96b",
+      "teamId": "florida",
+      "headline": "Jon Sumrall is a finalist for a coaching award",
+      "summary": "Football writers picked Florida's coach Thursday as one of five finalists for the award for the best first-year head coach in the country. Florida won four more games this season than last, the biggest jump in the league.",
+      "date": "2026-12-17",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/17/football-jon-sumrall-named-fwaa-steve-spurrier-first-year-coach-of-the-year-award"
+    },
+    {
       "id": "e172c32131b6",
       "teamId": "saints",
       "headline": "Alvin Kamara sits out practice again Thursday",
@@ -214,13 +223,22 @@
       "url": "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-thursday"
     },
     {
-      "id": "5cfe0b5ae2c0",
-      "teamId": "tulane",
-      "headline": "Tulane quarterback Kadin Semonza is leaving",
-      "summary": "Kadin Semonza, who started four games for Tulane this season, is leaving to find another school. He threw for 804 yards and four touchdowns before he lost the starting job.",
-      "date": "2026-12-03",
-      "source": "RotoWire",
-      "url": "https://www.rotowire.com/cfootball/headlines/kadin-semonza-news-leaving-green-wave-242629"
+      "id": "536ed1eeee41",
+      "teamId": "lsu",
+      "headline": "LSU hires Daniel Da Prato to coach special teams",
+      "summary": "LSU said Wednesday that Daniel Da Prato will run its kicking and punting teams. He had the same job at Minnesota this season and has been a special teams coach for thirteen years.",
+      "date": "2026-12-16",
+      "source": "LSU Athletics",
+      "url": "https://lsusports.net/news/2026/12/16/daniel-da-prato-named-footballs-special-teams-coordinator"
+    },
+    {
+      "id": "78cc5b359bbf",
+      "teamId": "florida",
+      "headline": "Florida's schedule for next season is out",
+      "summary": "The conference gave out the dates on Wednesday. Florida opens at home against South Alabama on August 28, plays Georgia in Tampa on October 30, and finishes at home against Florida State on November 27.",
+      "date": "2026-12-16",
+      "source": "Southeastern Conference",
+      "url": "https://www.secsports.com/news/2026/12/sec-releases-2027-football-schedule"
     },
     {
       "id": "ab8dcbffc00c",
@@ -241,15 +259,6 @@
       "url": "https://sports.yahoo.com/college-football/articles/lsu-qb-sam-leavitt-expected-005353925.html"
     },
     {
-      "id": "36821b944d24",
-      "teamId": "florida",
-      "headline": "Jadan Baugh makes a national All-America team",
-      "summary": "The Associated Press put the Florida running back on its third team on Monday. He ran for 1,057 yards this season and scored 17 touchdowns on the ground, more than anyone else in the league.",
-      "date": "2026-12-14",
-      "source": "Florida Gators",
-      "url": "https://floridagators.com/news/2026/12/14/football-baugh-tabbed-ap-third-team-all-american"
-    },
-    {
       "id": "ef5c682ef8a2",
       "teamId": "saints",
       "headline": "Pete Werner misses practice with a sore hamstring",
@@ -266,15 +275,6 @@
       "date": "2026-12-16",
       "source": "LSU Athletics",
       "url": "https://lsusports.net/news/2026/12/16/sec-announces-playing-dates-for-2027-football-schedule/"
-    },
-    {
-      "id": "e87c93b6b9c9",
-      "teamId": "florida",
-      "headline": "Receiver TJ Abrams is leaving Florida",
-      "summary": "TJ Abrams played in every game this season and caught 12 passes for 193 yards and a touchdown. He is the ninth Florida player to say he is moving to another school.",
-      "date": "2026-12-12",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/college-football/articles/florida-wr-tj-abrams-plans-193033624.html"
     },
     {
       "id": "9edf1cb986f8",
@@ -295,15 +295,6 @@
       "url": "https://lsusports.net/news/2026/12/15/two-tigers-earn-fwaa-all-america-honors"
     },
     {
-      "id": "72e23284b9dd",
-      "teamId": "brother-martin",
-      "headline": "Easton Royal of Brother Martin signs with Florida",
-      "summary": "The Crusaders receiver signed his papers with the Florida Gators on Wednesday. He is rated the best receiver in the country, and he also holds the Louisiana record in the 100-meter dash at 10.17 seconds.",
-      "date": "2026-12-02",
-      "source": "Gators Wire",
-      "url": "https://sports.yahoo.com/college-football/articles/record-setting-5-star-wr-204555129.html"
-    },
-    {
       "id": "9272a0810a1a",
       "teamId": "lsu",
       "headline": "Running back Harlem Berry is leaving LSU",
@@ -311,6 +302,15 @@
       "date": "2026-12-15",
       "source": "Yahoo Sports",
       "url": "https://sports.yahoo.com/college-football/articles/lsu-rb-harlem-berry-enter-214343435.html"
+    },
+    {
+      "id": "36821b944d24",
+      "teamId": "florida",
+      "headline": "Jadan Baugh makes a national All-America team",
+      "summary": "The Associated Press put the Florida running back on its third team on Monday. He ran for 1,057 yards this season and scored 17 touchdowns on the ground, more than anyone else in the league.",
+      "date": "2026-12-14",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/14/football-baugh-tabbed-ap-third-team-all-american"
     },
     {
       "id": "039b3e6f493c",
@@ -331,15 +331,6 @@
       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-rule-out-tyler-shough-for-week-15"
     },
     {
-      "id": "18c3f6e9d4ed",
-      "teamId": "florida",
-      "headline": "Sumrall says the bowl game was an easy yes",
-      "summary": "Coach Jon Sumrall said playing Nebraska close to home on New Year's Eve was an easy choice for his team. A win would give Florida nine wins in a season for the first time since 2019.",
-      "date": "2026-12-11",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/college-football/articles/florida-hc-reveals-why-bowl-130004104.html"
-    },
-    {
       "id": "9e68a79c7330",
       "teamId": "lsu",
       "headline": "Backup quarterback Landen Clark is leaving LSU",
@@ -347,6 +338,60 @@
       "date": "2026-12-14",
       "source": "Sports Illustrated",
       "url": "https://www.si.com/college/lsu/football/lsu-qb-landen-clark-announces-transfer-portal-decision"
+    },
+    {
+      "id": "4f44409afcac",
+      "teamId": "saints",
+      "headline": "Carolina beats the Saints 52-35",
+      "summary": "The Saints lost Sunday in Charlotte, and that loss means they cannot make the playoffs this season. Spencer Rattler threw for 327 yards and two touchdowns and ran for two more, the best day of his career, but Carolina scored seven touchdowns.",
+      "date": "2026-12-13",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/spencer-rattler-s-career-day-not-enough-as-saints-fall-to-panthers-are-eliminated-from-playoffs"
+    },
+    {
+      "id": "8cc64d628a7b",
+      "teamId": "saints",
+      "headline": "Cameron Jordan says the Saints let the city down",
+      "summary": "Cameron Jordan, who has played for the Saints since 2011, sat at his locker after Sunday's loss and said it feels like the team failed New Orleans. He is 37, he has four games left, and in the spring he will be free to sign with any team.",
+      "date": "2026-12-13",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50775831/cameron-jordan-new-orleans-saints-playoff-drought"
+    },
+    {
+      "id": "43a517ff744c",
+      "teamId": "tulane",
+      "headline": "Eleven Wyoming players will miss the bowl game",
+      "summary": "Eleven Wyoming players have said they are transferring to other schools, and Wyoming says none of them will play against Tulane on Christmas Eve. One of them is Wyoming's starting right tackle.",
+      "date": "2026-12-12",
+      "source": "Wyoming News Now",
+      "url": "https://www.wyomingnewsnow.tv/sports/wyoming-football-2026-transfer-portal-tracker/article_879ec212-7d23-4f73-813c-cc2d2b33efeb.html"
+    },
+    {
+      "id": "e87c93b6b9c9",
+      "teamId": "florida",
+      "headline": "Receiver TJ Abrams is leaving Florida",
+      "summary": "TJ Abrams played in every game this season and caught 12 passes for 193 yards and a touchdown. He is the ninth Florida player to say he is moving to another school.",
+      "date": "2026-12-12",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/florida-wr-tj-abrams-plans-193033624.html"
+    },
+    {
+      "id": "1c994bc0ad67",
+      "teamId": "saints",
+      "headline": "Saints move two players up for Sunday",
+      "summary": "The Saints moved cornerback Jayden Price and receiver Jalen Cropper up from the practice squad for Sunday's game at Carolina. Both are allowed to play in this one game and then go back to the practice squad.",
+      "date": "2026-12-12",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/saints-roster-moves-week-14-elevations-game-status-panthers-2026"
+    },
+    {
+      "id": "18c3f6e9d4ed",
+      "teamId": "florida",
+      "headline": "Sumrall says the bowl game was an easy yes",
+      "summary": "Coach Jon Sumrall said playing Nebraska close to home on New Year's Eve was an easy choice for his team. A win would give Florida nine wins in a season for the first time since 2019.",
+      "date": "2026-12-11",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/florida-hc-reveals-why-bowl-130004104.html"
     },
     {
       "id": "78458c16995b",
@@ -365,60 +410,6 @@
       "date": "2026-12-11",
       "source": "Yahoo Sports",
       "url": "https://sports.yahoo.com/college-football/articles/charlie-weis-jr-leaves-lsu-111918727.html"
-    },
-    {
-      "id": "dbffb8de3eeb",
-      "teamId": "florida",
-      "headline": "Lincoln Anderson makes the all-freshman team",
-      "summary": "The Florida freshman was picked for the league's all-freshman team. He is the long snapper, the player who snaps the ball back on punts and field goals.",
-      "date": "2026-12-10",
-      "source": "Florida Gators",
-      "url": "https://floridagators.com/news/2026/12/10/football-lincoln-anderson-earns-nod-to-freshman-all-sec-team"
-    },
-    {
-      "id": "4f44409afcac",
-      "teamId": "saints",
-      "headline": "Carolina beats the Saints 52-35",
-      "summary": "The Saints lost Sunday in Charlotte, and that loss means they cannot make the playoffs this season. Spencer Rattler threw for 327 yards and two touchdowns and ran for two more, the best day of his career, but Carolina scored seven touchdowns.",
-      "date": "2026-12-13",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/spencer-rattler-s-career-day-not-enough-as-saints-fall-to-panthers-are-eliminated-from-playoffs"
-    },
-    {
-      "id": "30361f048d8b",
-      "teamId": "lsu",
-      "headline": "Deuce Geralds is named the best freshman in the SEC",
-      "summary": "The writers who cover the league picked the LSU defensive lineman on Thursday. He started all twelve games, made 38 tackles and had six sacks, the most by any first-year player in the country, and he is the first LSU player given the honor since 1995.",
-      "date": "2026-12-10",
-      "source": "LSU Athletics",
-      "url": "https://lsusports.net/news/2026/12/10/six-football-tigers-among-ap-all-sec-teams-geralds-top-freshman"
-    },
-    {
-      "id": "8cc64d628a7b",
-      "teamId": "saints",
-      "headline": "Cameron Jordan says the Saints let the city down",
-      "summary": "Cameron Jordan, who has played for the Saints since 2011, sat at his locker after Sunday's loss and said it feels like the team failed New Orleans. He is 37, he has four games left, and in the spring he will be free to sign with any team.",
-      "date": "2026-12-13",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50775831/cameron-jordan-new-orleans-saints-playoff-drought"
-    },
-    {
-      "id": "1c994bc0ad67",
-      "teamId": "saints",
-      "headline": "Saints move two players up for Sunday",
-      "summary": "The Saints moved cornerback Jayden Price and receiver Jalen Cropper up from the practice squad for Sunday's game at Carolina. Both are allowed to play in this one game and then go back to the practice squad.",
-      "date": "2026-12-12",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/saints-roster-moves-week-14-elevations-game-status-panthers-2026"
-    },
-    {
-      "id": "bd24dd4eff8e",
-      "teamId": "lsu",
-      "headline": "LSU's kicking game coach will not be back",
-      "summary": "Joe Houston, who coached LSU's kicking and punting teams, is leaving after one season on the job. LSU was one of the worst teams in the country at kicking and returning this year, and nobody has been named to replace him.",
-      "date": "2026-12-10",
-      "source": "Athlon Sports",
-      "url": "https://sports.yahoo.com/college-football/articles/lsus-special-teams-struggles-gave-180003140.html"
     },
     {
       "id": "e388aca45274",
@@ -455,6 +446,33 @@
       "date": "2026-12-11",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/cedric-tillman-cj-donaldson-tanner-brown-saints-roster-moves-transaction-alert-12-11-2026"
+    },
+    {
+      "id": "dbffb8de3eeb",
+      "teamId": "florida",
+      "headline": "Lincoln Anderson makes the all-freshman team",
+      "summary": "The Florida freshman was picked for the league's all-freshman team. He is the long snapper, the player who snaps the ball back on punts and field goals.",
+      "date": "2026-12-10",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/10/football-lincoln-anderson-earns-nod-to-freshman-all-sec-team"
+    },
+    {
+      "id": "30361f048d8b",
+      "teamId": "lsu",
+      "headline": "Deuce Geralds is named the best freshman in the SEC",
+      "summary": "The writers who cover the league picked the LSU defensive lineman on Thursday. He started all twelve games, made 38 tackles and had six sacks, the most by any first-year player in the country, and he is the first LSU player given the honor since 1995.",
+      "date": "2026-12-10",
+      "source": "LSU Athletics",
+      "url": "https://lsusports.net/news/2026/12/10/six-football-tigers-among-ap-all-sec-teams-geralds-top-freshman"
+    },
+    {
+      "id": "bd24dd4eff8e",
+      "teamId": "lsu",
+      "headline": "LSU's kicking game coach will not be back",
+      "summary": "Joe Houston, who coached LSU's kicking and punting teams, is leaving after one season on the job. LSU was one of the worst teams in the country at kicking and returning this year, and nobody has been named to replace him.",
+      "date": "2026-12-10",
+      "source": "Athlon Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/lsus-special-teams-struggles-gave-180003140.html"
     },
     {
       "id": "7c1644b570ff",
@@ -619,6 +637,15 @@
       "url": "https://www.neworleanssaints.com/news/morning-break-etienne-jr-shines-saints-look-ahead-to-week-14-new-orleans-news-headlines-12-8-2026"
     },
     {
+      "id": "694680dec36f",
+      "teamId": "tulane",
+      "headline": "Tulane plays Wyoming in the New Mexico Bowl",
+      "summary": "The Green Wave got its bowl spot on Sunday and will play Wyoming in Albuquerque, New Mexico, on Christmas Eve. It is the first time Tulane has ever played in this bowl game.",
+      "date": "2026-12-06",
+      "source": "WDSU",
+      "url": "https://www.wdsu.com/article/tulane-to-face-wyoming-in-the-new-mexico-bowl/74624253"
+    },
+    {
       "id": "24ab3ee409bb",
       "teamId": "lsu",
       "headline": "Whit Weeks is leaving LSU for the NFL draft",
@@ -718,6 +745,15 @@
       "url": "https://www.neworleanssaints.com/news/cam-jordan-nflpa-community-mvp-week-13-2026-nfl-season"
     },
     {
+      "id": "5cfe0b5ae2c0",
+      "teamId": "tulane",
+      "headline": "Tulane quarterback Kadin Semonza is leaving",
+      "summary": "Kadin Semonza, who started four games for Tulane this season, is leaving to find another school. He threw for 804 yards and four touchdowns before he lost the starting job.",
+      "date": "2026-12-03",
+      "source": "RotoWire",
+      "url": "https://www.rotowire.com/cfootball/headlines/kadin-semonza-news-leaving-green-wave-242629"
+    },
+    {
       "id": "4aca296b09c1",
       "teamId": "florida",
       "headline": "Aaron Philo is cleared and will start the bowl game",
@@ -743,6 +779,15 @@
       "date": "2026-12-03",
       "source": "NFL.com",
       "url": "https://www.nfl.com/news/saints-owner-gayle-benson-kellen-moore-mickey-loomis-safe-2026-season"
+    },
+    {
+      "id": "72e23284b9dd",
+      "teamId": "brother-martin",
+      "headline": "Easton Royal of Brother Martin signs with Florida",
+      "summary": "The Crusaders receiver signed his papers with the Florida Gators on Wednesday. He is rated the best receiver in the country, and he also holds the Louisiana record in the 100-meter dash at 10.17 seconds.",
+      "date": "2026-12-02",
+      "source": "Gators Wire",
+      "url": "https://sports.yahoo.com/college-football/articles/record-setting-5-star-wr-204555129.html"
     },
     {
       "id": "8883acfd004e",
@@ -4460,51 +4505,6 @@
       "date": "2026-09-07",
       "source": "Yahoo Sports",
       "url": "https://sports.yahoo.com/articles/jon-sumrall-seeks-growth-florida-212216317.html"
-    },
-    {
-      "id": "5efd0b5df518",
-      "teamId": "florida",
-      "headline": "Florida receiver Eric Singleton may miss Saturday",
-      "summary": "Coach Jon Sumrall said Singleton hurt his ankle in the win over Florida Atlantic and is highly questionable for the Campbell game. Sumrall said the team will not know for sure until later in the week.",
-      "date": "2026-09-07",
-      "source": "Florida Gators On SI",
-      "url": "https://www.si.com/college/florida/football/sumrall-updates-injury-status-gators-wr-eric-singleton-jr-01m1ygqg3ney"
-    },
-    {
-      "id": "6989da183cec",
-      "teamId": "lsu",
-      "headline": "Kiffin wants the same LSU team on Saturday",
-      "summary": "Lane Kiffin said Monday that everything has to look like it did in the 51-10 win over Clemson. LSU hosts Louisiana Tech on Saturday night in Baton Rouge.",
-      "date": "2026-09-07",
-      "source": "Tiger Rag",
-      "url": "https://www.tigerrag.com/lane-kiffin-wants-everything-exactly-the-way-it-was-last-saturday-this-saturday-against-louisiana-tech/"
-    },
-    {
-      "id": "8feca36fd244",
-      "teamId": "tulane",
-      "headline": "Tulane's coach says the mistakes can be fixed",
-      "summary": "Will Hall took the blame for the offense after Saturday's 17-3 loss at Duke. Tulane was flagged for 15 penalties, and Hall changed quarterbacks at halftime.",
-      "date": "2026-09-06",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/everything-tulane-hc-hall-said-013618609.html"
-    },
-    {
-      "id": "7f4df3cb252e",
-      "teamId": "florida",
-      "headline": "Two Florida players got hurt in the opener",
-      "summary": "Coach Jon Sumrall said receiver Eric Singleton Jr. hurt an ankle and running back Evan Pryor had a sore hip in Saturday's win. Sumrall did not know how bad either one is and will say more on Monday.",
-      "date": "2026-09-06",
-      "source": "Sports Illustrated",
-      "url": "https://www.si.com/college/florida/football/sumrall-provides-brief-injury-updates-gators-win-vs-fau-01m1tye44ag8"
-    },
-    {
-      "id": "5bbf9dc910ad",
-      "teamId": "saints",
-      "headline": "Longtime Saints radio voice Mike Detillier dies",
-      "summary": "Detillier talked about the Saints and LSU on WWL radio for more than 40 years. He died Sunday at age 65, and the Saints called him a true gentleman.",
-      "date": "2026-09-06",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/mike-detillier-wwl-passing-saints-statement"
     }
   ]
 }
