@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in steve.json and are never touched.",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "teams": {
     "tulane": {
       "record": "6-7",
@@ -118,7 +118,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Texas won its playoff game. The Longhorns beat Boise State 44-18 on Saturday at home in Austin in front of 101,150 people. Next they play Wake Forest in the Rose Bowl in Pasadena, California, on New Year's Day, Friday, January 1, at seven o'clock in the evening on ESPN. Texas has won eleven games and lost three. Wake Forest has won twelve and lost one, the most wins that school has ever had, and it had last week off. This is Wake Forest's first Rose Bowl. Their coach, Jake Dickert, left this month to coach Michigan, and Wake Forest will not let him coach this game. Justin Kramer is running the team instead. Arch Manning threw for 248 yards and three touchdowns against Boise State, and all three went to Ryan Wingo. Derrek Cooper ran for 143 yards. The winner of the Rose Bowl plays again for a place in the national title game. Bevo, the longhorn steer that stands on the sideline at Texas games, is making the trip to Pasadena with the team."
+        "note": "Texas plays Wake Forest in the Rose Bowl in Pasadena, California, on New Year's Day, Friday, January 1, at seven o'clock in the evening on ESPN. The team flies out to Los Angeles today and will walk through on Thursday. Coach Steve Sarkisian called off the usual Rose Bowl week trips to Disneyland and the Santa Monica Pier so the players stay on football. Texas has won eleven games and lost three. Wake Forest has won twelve and lost one, the most wins that school has ever had, and it had last week off. This is Wake Forest's first Rose Bowl. Their coach, Jake Dickert, left this month to coach Michigan, and Wake Forest will not let him coach this game. Justin Kramer is running the team instead. The Longhorns will wear white helmets with a Rose Bowl sticker on the back and a burnt orange Texas script with a small red rose on the front. Two weeks ago Texas beat Boise State 44-18 at home in Austin in front of 101,150 people. Arch Manning threw for 248 yards and three touchdowns in that game, and all three went to Ryan Wingo. Derrek Cooper ran for 143 yards. The winner of the Rose Bowl plays again for a place in the national title game. Bevo, the longhorn steer that stands on the sideline at Texas games, is making the trip to Pasadena with the team."
       },
       "lastGame": {
         "result": "W",
@@ -130,6 +130,24 @@
       },
       "news": [
         {
+          "id": "e4d7dc9042a6",
+          "teamId": "texas",
+          "headline": "Texas shows off its Rose Bowl helmet",
+          "summary": "The Longhorns will wear white helmets with a Rose Bowl sticker on the back and a burnt orange Texas script with a small red rose on the front. The team put the first look on social media Tuesday.",
+          "date": "2026-12-29",
+          "source": "Longhorns Wire",
+          "url": "https://sports.yahoo.com/college-football/articles/texas-football-reveals-special-helmet-200916523.html"
+        },
+        {
+          "id": "5e1c6c14df58",
+          "teamId": "texas",
+          "headline": "Texas flies to California with no side trips",
+          "summary": "The team leaves for Los Angeles on Wednesday and holds a walk-through on Thursday, the day before the game. Coach Steve Sarkisian called off the usual Rose Bowl week trips to Disneyland and the Santa Monica Pier so the players stay on football.",
+          "date": "2026-12-28",
+          "source": "SB Nation",
+          "url": "https://sports.yahoo.com/college-football/articles/texas-visit-rose-bowl-purely-154020264.html"
+        },
+        {
           "id": "49d78afff5d5",
           "teamId": "texas",
           "headline": "Bevo is going to the Rose Bowl",
@@ -137,24 +155,6 @@
           "date": "2026-12-26",
           "source": "Dallas Sports Journal",
           "url": "https://www.yardbarker.com/college_football/articles/texas_confirms_bevo_will_travel_for_rose_bowl_vs_wake_forest/s1_17810_44762688"
-        },
-        {
-          "id": "c2e0871ffd92",
-          "teamId": "texas",
-          "headline": "Texas beats Boise State 44-18 in the playoff",
-          "summary": "Texas won its first playoff game on Saturday at home in Austin in front of 101,150 people. The Longhorns now play Wake Forest in the Rose Bowl on New Year's Day.",
-          "date": "2026-12-19",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/recap/_/gameId/401874297"
-        },
-        {
-          "id": "a2602a955f88",
-          "teamId": "texas",
-          "headline": "Arch Manning throws three touchdowns to Ryan Wingo",
-          "summary": "Arch Manning completed 22 of his 31 passes for 248 yards and three touchdowns against Boise State, and all three went to Ryan Wingo. Wingo caught seven passes for 105 yards, and Derrek Cooper ran for 143 yards.",
-          "date": "2026-12-19",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-wingo-lead-texas-first-round-cfp-win-boise-st"
         }
       ]
     },

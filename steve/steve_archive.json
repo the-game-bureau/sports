@@ -2,10 +2,28 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-29",
+    "updated": "2026-12-30",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "c2e0871ffd92",
+      "teamId": "texas",
+      "headline": "Texas beats Boise State 44-18 in the playoff",
+      "summary": "Texas won its first playoff game on Saturday at home in Austin in front of 101,150 people. The Longhorns now play Wake Forest in the Rose Bowl on New Year's Day.",
+      "date": "2026-12-19",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/recap/_/gameId/401874297"
+    },
+    {
+      "id": "a2602a955f88",
+      "teamId": "texas",
+      "headline": "Arch Manning throws three touchdowns to Ryan Wingo",
+      "summary": "Arch Manning completed 22 of his 31 passes for 248 yards and three touchdowns against Boise State, and all three went to Ryan Wingo. Wingo caught seven passes for 105 yards, and Derrek Cooper ran for 143 yards.",
+      "date": "2026-12-19",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-wingo-lead-texas-first-round-cfp-win-boise-st"
+    },
     {
       "id": "d0bfbc451331",
       "teamId": "florida",
@@ -4487,24 +4505,6 @@
       "date": "2026-09-24",
       "source": "Yahoo Sports",
       "url": "https://sports.yahoo.com/articles/arch-manning-texas-intense-pressure-001458167.html"
-    },
-    {
-      "id": "366d05026c70",
-      "teamId": "florida",
-      "headline": "Only one Gator is on the injury list",
-      "summary": "Receiver Eric Singleton is still listed as questionable for Saturday with a hurt ankle. No other Florida player is on the list, so the rest of the team is healthy for Ole Miss.",
-      "date": "2026-09-24",
-      "source": "WRUF",
-      "url": "https://www.wruf.com/headlines/2026/09/24/gators-injury-report-eric-singleton-jr-watch-again/"
-    },
-    {
-      "id": "ee71034dc6f5",
-      "teamId": "saints",
-      "headline": "Chase Young practices fully on Thursday",
-      "summary": "The Saints pass rusher took part in all of Thursday's practice, and safety Jonas Sanker and lineman Nathan Shepherd did too. Receiver Barion Brown, cornerback Martin Emerson and lineman Christen Miller sat out again, and running back Travis Etienne was limited.",
-      "date": "2026-09-24",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/learned-updated-saints-vs-raiders-202717421.html"
     }
   ]
 }
