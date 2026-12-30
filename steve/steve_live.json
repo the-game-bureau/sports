@@ -118,7 +118,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Texas plays Wake Forest in the Rose Bowl in Pasadena, California, on New Year's Day, Friday, January 1, at seven o'clock in the evening on ESPN. The team flies out to Los Angeles today and will walk through on Thursday. Coach Steve Sarkisian called off the usual Rose Bowl week trips to Disneyland and the Santa Monica Pier so the players stay on football. Texas has won eleven games and lost three. Wake Forest has won twelve and lost one, the most wins that school has ever had, and it had last week off. This is Wake Forest's first Rose Bowl. Their coach, Jake Dickert, left this month to coach Michigan, and Wake Forest will not let him coach this game. Justin Kramer is running the team instead. The Longhorns will wear white helmets with a Rose Bowl sticker on the back and a burnt orange Texas script with a small red rose on the front. Two weeks ago Texas beat Boise State 44-18 at home in Austin in front of 101,150 people. Arch Manning threw for 248 yards and three touchdowns in that game, and all three went to Ryan Wingo. Derrek Cooper ran for 143 yards. The winner of the Rose Bowl plays again for a place in the national title game. Bevo, the longhorn steer that stands on the sideline at Texas games, is making the trip to Pasadena with the team."
+        "note": "Texas plays Wake Forest in the Rose Bowl in Pasadena, California, on New Year's Day, Friday, January 1, at seven o'clock in the evening on ESPN. It is going to rain hard. Los Angeles County is under a flood watch, four to eight inches of rain are expected before the game, and Pasadena has already had several wet days in a row. Rose Bowl officials said Tuesday night that the game starts on time anyway. They call it a rain-or-shine game and would only stop it for lightning or strong wind. It should be about 55 degrees at kickoff with steady rain and light wind. The team flew out to Los Angeles on Tuesday and will walk through on Thursday. Coach Steve Sarkisian called off the usual Rose Bowl week trips to Disneyland and the Santa Monica Pier so the players stay on football. Texas has won eleven games and lost three. Wake Forest has won twelve and lost one, the most wins that school has ever had, and it had last week off. This is Wake Forest's first Rose Bowl. Their coach, Jake Dickert, left this month to coach Michigan, and Wake Forest will not let him coach this game. Justin Kramer is running the team instead. The Longhorns will wear white helmets with a Rose Bowl sticker on the back and a burnt orange Texas script with a small red rose on the front. Two weeks ago Texas beat Boise State 44-18 at home in Austin in front of 101,150 people. Arch Manning threw for 248 yards and three touchdowns in that game, and all three went to Ryan Wingo. Derrek Cooper ran for 143 yards. The winner of the Rose Bowl plays again for a place in the national title game. Bevo, the longhorn steer that stands on the sideline at Texas games, is making the trip to Pasadena with the team."
       },
       "lastGame": {
         "result": "W",
@@ -129,6 +129,15 @@
         "utc": "2026-12-19T20:30Z"
       },
       "news": [
+        {
+          "id": "896d1f76f4a6",
+          "teamId": "texas",
+          "headline": "The Rose Bowl will be played in the rain",
+          "summary": "Heavy rain is falling in California and there is a flood watch, but Rose Bowl officials said Tuesday night the game will still start on time Friday evening. They call it a rain-or-shine game and would only stop it for lightning or strong wind.",
+          "date": "2026-12-30",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/college/texas/football/rose-bowl-confirms-texas-longhorns-vs-wake-forest-status-amid-flood-watch"
+        },
         {
           "id": "e4d7dc9042a6",
           "teamId": "texas",
@@ -146,15 +155,6 @@
           "date": "2026-12-28",
           "source": "SB Nation",
           "url": "https://sports.yahoo.com/college-football/articles/texas-visit-rose-bowl-purely-154020264.html"
-        },
-        {
-          "id": "49d78afff5d5",
-          "teamId": "texas",
-          "headline": "Bevo is going to the Rose Bowl",
-          "summary": "Texas said Saturday that Bevo, the longhorn steer that stands on the sideline at Texas games, will travel with the team to Pasadena, California. The Longhorns play Wake Forest there on New Year's Day.",
-          "date": "2026-12-26",
-          "source": "Dallas Sports Journal",
-          "url": "https://www.yardbarker.com/college_football/articles/texas_confirms_bevo_will_travel_for_rose_bowl_vs_wake_forest/s1_17810_44762688"
         }
       ]
     },
@@ -174,7 +174,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play at Atlanta on Sunday, January 3, at noon our time on Channel 8. The Saints have won five games and lost ten. Atlanta has won four and lost eleven, and Tampa Bay beat the Falcons 26-9 on Sunday. Atlanta came to the Superdome back in October and won 45-24, so the Saints owe them one. New Orleans has won its last two games. On Sunday the Saints beat Arizona 41-16 at home in front of 70,076 people. Spencer Rattler completed 18 of his 27 passes for 293 yards and three touchdowns, to Juwan Johnson, Alvin Kamara and Chris Olave. Audric Estime ran for two touchdowns and 79 yards. The Saints took the ball away from Arizona four times. Julian Blackmon caught two passes Arizona's quarterback threw and Kaden Elliss caught another. Arizona did not score at all in the second half. After Atlanta the Saints have one more game. Tampa Bay comes to the Superdome the weekend after, but the league has not set the day and time yet."
+        "note": "The Saints play at Atlanta on Sunday, January 3, at noon our time on Channel 8. The Saints have won five games and lost ten. Atlanta has won four and lost eleven, and Tampa Bay beat the Falcons 26-9 on Sunday. Atlanta came to the Superdome back in October and won 45-24, so the Saints owe them one. New Orleans has won its last two games. On Sunday the Saints beat Arizona 41-16 at home in front of 70,076 people. Spencer Rattler completed 18 of his 27 passes for 293 yards and three touchdowns, to Juwan Johnson, Alvin Kamara and Chris Olave. Audric Estime ran for two touchdowns and 79 yards. The Saints took the ball away from Arizona four times. On Wednesday the team put quarterback Tyler Shough on injured reserve, so he is finished for the year and Spencer Rattler starts the last two games. The Saints also signed a center, Seth McLaughlin, who had been with Detroit. Six Saints were on Wednesday's injury report: Alvin Kamara was given the day off to rest, Audric Estime was sick, and Barion Brown, David Edwards and Anfernee Jennings did light work with a knee, an elbow and a hamstring. Drake London, Atlanta's best receiver, has a head injury and did light work too. After Atlanta the Saints have one more game. Tampa Bay comes to the Superdome the weekend after, but the league has not set the day and time yet."
       },
       "lastGame": {
         "result": "W",
@@ -186,6 +186,24 @@
       },
       "news": [
         {
+          "id": "679985f23a46",
+          "teamId": "saints",
+          "headline": "Tyler Shough's season is over",
+          "summary": "The Saints put quarterback Tyler Shough on injured reserve on Wednesday, so he will not play again this year. His right shoulder is hurt, and Spencer Rattler will start the last two games.",
+          "date": "2026-12-30",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/seth-mclaughlin-tyler-shough-saints-roster-moves-transaction-alert-12-30-2026"
+        },
+        {
+          "id": "3761d98b175a",
+          "teamId": "saints",
+          "headline": "Chris Olave wins the Ed Block Courage Award",
+          "summary": "His teammates voted him the Saints' winner of an award that goes to one player on each team who has come back from hard times. Olave had two concussions in 2024 and a blood clot in his lung last season.",
+          "date": "2026-12-30",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/chris-olave-saints-ed-block-courage-award-winner-2026"
+        },
+        {
           "id": "64d1622f2be5",
           "teamId": "saints",
           "headline": "Jahri Evans is up for the Hall of Fame again",
@@ -193,24 +211,6 @@
           "date": "2026-12-29",
           "source": "New Orleans Saints",
           "url": "https://www.neworleanssaints.com/news/jahri-evans-pro-football-hall-of-fame-class-of-2027-finalists-fourth-consecutive-time-saints-guard"
-        },
-        {
-          "id": "3b0052d54a62",
-          "teamId": "saints",
-          "headline": "Saints take the ball away nine times in two games",
-          "summary": "New Orleans took the ball away five times at Tampa Bay and four more times from Arizona. The team says no Saints team has ever taken the ball away four times and scored thirty points in two games in a row.",
-          "date": "2026-12-28",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/new-orleans-saints-created-rash-of-turnovers-in-last-two-games"
-        },
-        {
-          "id": "b71d48678a2d",
-          "teamId": "saints",
-          "headline": "Tyler Shough is still hurt and not back yet",
-          "summary": "Coach Kellen Moore said after Sunday's win that Shough is still being treated and that the team is not thinking about football for him yet. Spencer Rattler keeps starting, and Moore said Rattler is playing really good football.",
-          "date": "2026-12-27",
-          "source": "ClutchPoints",
-          "url": "https://clutchpoints.com/nfl/new-orleans-saints/saints-news-kellen-moore-loves-spencer-rattler-playing-not-enough-start-over-tyler-shough"
         }
       ]
     },
@@ -284,6 +284,15 @@
       },
       "news": [
         {
+          "id": "8254354af999",
+          "teamId": "yankees",
+          "headline": "Yankees bring back Tyler Austin",
+          "summary": "New York agreed on Wednesday to a minor league deal with first baseman Tyler Austin, who came up with the Yankees ten years ago. He would make $2.25 million if he makes the big league team, and minor league deals like this one are still allowed during the lockout.",
+          "date": "2026-12-30",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/12/yankees-to-sign-tyler-austin-to-minor-league-deal.html"
+        },
+        {
           "id": "80d5a98e7170",
           "teamId": "yankees",
           "headline": "A pitcher the Yankees wanted will stay in Japan",
@@ -300,15 +309,6 @@
           "date": "2026-12-17",
           "source": "Associated Press",
           "url": "https://sports.yahoo.com/mlb/articles/mlb-union-talk-again-no-201942685.html"
-        },
-        {
-          "id": "db34058c69b5",
-          "teamId": "yankees",
-          "headline": "Yankees sign pitcher Eli Morgan to a minor league deal",
-          "summary": "The Yankees signed the 30-year-old relief pitcher on Wednesday and sent him to their top minor league team in Scranton. No team can sign a big league player during the shutdown, but minor league deals are still allowed.",
-          "date": "2026-12-16",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mlb/articles/yankees-sign-ex-guardians-reliever-194315802.html"
         }
       ]
     },

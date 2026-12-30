@@ -7,22 +7,22 @@
   },
   "items": [
     {
-      "id": "c2e0871ffd92",
-      "teamId": "texas",
-      "headline": "Texas beats Boise State 44-18 in the playoff",
-      "summary": "Texas won its first playoff game on Saturday at home in Austin in front of 101,150 people. The Longhorns now play Wake Forest in the Rose Bowl on New Year's Day.",
-      "date": "2026-12-19",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/recap/_/gameId/401874297"
+      "id": "3b0052d54a62",
+      "teamId": "saints",
+      "headline": "Saints take the ball away nine times in two games",
+      "summary": "New Orleans took the ball away five times at Tampa Bay and four more times from Arizona. The team says no Saints team has ever taken the ball away four times and scored thirty points in two games in a row.",
+      "date": "2026-12-28",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/new-orleans-saints-created-rash-of-turnovers-in-last-two-games"
     },
     {
-      "id": "a2602a955f88",
-      "teamId": "texas",
-      "headline": "Arch Manning throws three touchdowns to Ryan Wingo",
-      "summary": "Arch Manning completed 22 of his 31 passes for 248 yards and three touchdowns against Boise State, and all three went to Ryan Wingo. Wingo caught seven passes for 105 yards, and Derrek Cooper ran for 143 yards.",
-      "date": "2026-12-19",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-wingo-lead-texas-first-round-cfp-win-boise-st"
+      "id": "b71d48678a2d",
+      "teamId": "saints",
+      "headline": "Tyler Shough is still hurt and not back yet",
+      "summary": "Coach Kellen Moore said after Sunday's win that Shough is still being treated and that the team is not thinking about football for him yet. Spencer Rattler keeps starting, and Moore said Rattler is playing really good football.",
+      "date": "2026-12-27",
+      "source": "ClutchPoints",
+      "url": "https://clutchpoints.com/nfl/new-orleans-saints/saints-news-kellen-moore-loves-spencer-rattler-playing-not-enough-start-over-tyler-shough"
     },
     {
       "id": "d0bfbc451331",
@@ -68,6 +68,15 @@
       "date": "2026-12-27",
       "source": "ESPN",
       "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873148"
+    },
+    {
+      "id": "49d78afff5d5",
+      "teamId": "texas",
+      "headline": "Bevo is going to the Rose Bowl",
+      "summary": "Texas said Saturday that Bevo, the longhorn steer that stands on the sideline at Texas games, will travel with the team to Pasadena, California. The Longhorns play Wake Forest there on New Year's Day.",
+      "date": "2026-12-26",
+      "source": "Dallas Sports Journal",
+      "url": "https://www.yardbarker.com/college_football/articles/texas_confirms_bevo_will_travel_for_rose_bowl_vs_wake_forest/s1_17810_44762688"
     },
     {
       "id": "270b5f8cb478",
@@ -169,6 +178,24 @@
       "url": "https://www.neworleanssaints.com/news/tampa-bay-buccaneers-vs-new-orleans-saints-2026-week-15-game-recap"
     },
     {
+      "id": "c2e0871ffd92",
+      "teamId": "texas",
+      "headline": "Texas beats Boise State 44-18 in the playoff",
+      "summary": "Texas won its first playoff game on Saturday at home in Austin in front of 101,150 people. The Longhorns now play Wake Forest in the Rose Bowl on New Year's Day.",
+      "date": "2026-12-19",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/recap/_/gameId/401874297"
+    },
+    {
+      "id": "a2602a955f88",
+      "teamId": "texas",
+      "headline": "Arch Manning throws three touchdowns to Ryan Wingo",
+      "summary": "Arch Manning completed 22 of his 31 passes for 248 yards and three touchdowns against Boise State, and all three went to Ryan Wingo. Wingo caught seven passes for 105 yards, and Derrek Cooper ran for 143 yards.",
+      "date": "2026-12-19",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-wingo-lead-texas-first-round-cfp-win-boise-st"
+    },
+    {
       "id": "ec7178aabf88",
       "teamId": "florida",
       "headline": "Vernell Brown III is coming back to Florida",
@@ -221,6 +248,15 @@
       "date": "2026-12-17",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-thursday"
+    },
+    {
+      "id": "db34058c69b5",
+      "teamId": "yankees",
+      "headline": "Yankees sign pitcher Eli Morgan to a minor league deal",
+      "summary": "The Yankees signed the 30-year-old relief pitcher on Wednesday and sent him to their top minor league team in Scranton. No team can sign a big league player during the shutdown, but minor league deals are still allowed.",
+      "date": "2026-12-16",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/mlb/articles/yankees-sign-ex-guardians-reliever-194315802.html"
     },
     {
       "id": "14bb79d11552",
@@ -4469,42 +4505,6 @@
       "date": "2026-09-24",
       "source": "Orangebloods",
       "url": "https://www.orangebloods.com/2026/09/24/texas-longhorn-football-injury-report-thursday/"
-    },
-    {
-      "id": "0a9fdf5dc6d9",
-      "teamId": "tulane",
-      "headline": "Jamauri McClure misses another game",
-      "summary": "Tulane's running back will sit out Saturday's game against Southern Miss with a foot injury, and he has not played at all this season. The Green Wave have a bye next week and hope he can come back October 10 at Army.",
-      "date": "2026-09-24",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/tulane-news-green-wave-dealt-151531726.html"
-    },
-    {
-      "id": "f463424f0bcc",
-      "teamId": "yankees",
-      "headline": "Aaron Judge aims for Game 1 on Tuesday",
-      "summary": "Judge said the plan is to have his body ready for the first playoff game at Yankee Stadium on Tuesday. He has been out since September 16 with a calf strain, and manager Aaron Boone said the team is getting ready to play without him.",
-      "date": "2026-09-24",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/yankees-aaron-judge-says-plans-000724700.html"
-    },
-    {
-      "id": "5adfd3c26d4b",
-      "teamId": "saints",
-      "headline": "Cam Jordan is back on the field",
-      "summary": "Cam Jordan hurt his hamstring in training camp and missed the first game of the season. He played Sunday at Baltimore and made two tackles in the win.",
-      "date": "2026-09-24",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/cam-jordan-getting-back-in-rhythm-for-new-orleans-saints-after-extended-injury-absence"
-    },
-    {
-      "id": "29f26319993f",
-      "teamId": "texas",
-      "headline": "Arch Manning plays at Neyland Stadium for the first time",
-      "summary": "Manning said he has never been to Knoxville, where his uncle Peyton played, and that he is excited for the noise. Texas is ranked No. 1 and plays No. 14 Tennessee there Saturday morning.",
-      "date": "2026-09-24",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/arch-manning-texas-intense-pressure-001458167.html"
     }
   ]
 }

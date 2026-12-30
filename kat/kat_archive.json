@@ -7,6 +7,24 @@
   },
   "items": [
     {
+      "id": "3b0052d54a62",
+      "teamId": "saints",
+      "headline": "Saints take the ball away nine times in two games",
+      "summary": "New Orleans took the ball away five times at Tampa Bay and four more times from Arizona. The team says no Saints team has ever taken the ball away four times and scored thirty points in two games in a row.",
+      "date": "2026-12-28",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/new-orleans-saints-created-rash-of-turnovers-in-last-two-games"
+    },
+    {
+      "id": "b71d48678a2d",
+      "teamId": "saints",
+      "headline": "Tyler Shough is still hurt and not back yet",
+      "summary": "Coach Kellen Moore said after Sunday's win that Shough is still being treated and that the team is not thinking about football for him yet. Spencer Rattler keeps starting, and Moore said Rattler is playing really good football.",
+      "date": "2026-12-27",
+      "source": "ClutchPoints",
+      "url": "https://clutchpoints.com/nfl/new-orleans-saints/saints-news-kellen-moore-loves-spencer-rattler-playing-not-enough-start-over-tyler-shough"
+    },
+    {
       "id": "c41c7694560b",
       "teamId": "saints",
       "headline": "Saints beat Arizona 41-16 in the Superdome",
@@ -4487,24 +4505,6 @@
       "date": "2026-08-31",
       "source": "Tiger Rag",
       "url": "https://www.tigerrag.com/lsu-football-depth-chart-before-opener-vs-clemson-battle-at-defensive-tackle-says-lane-kiffin/"
-    },
-    {
-      "id": "9faff4ec6a97",
-      "teamId": "lsu",
-      "headline": "LSU great Jerry Stovall dies at 85",
-      "summary": "Stovall died Monday in Baton Rouge. He was an All-America running back for LSU in 1962, later coached the Tigers from 1980 to 1983, and his number 21 hangs retired in Tiger Stadium.",
-      "date": "2026-08-31",
-      "source": "LSU Athletics",
-      "url": "https://lsusports.net/news/2026/08/31/lsu-college-football-hall-of-famer-jerry-stovall-passes-away-85"
-    },
-    {
-      "id": "14796ff6dd0a",
-      "teamId": "lsu",
-      "headline": "Kiffin waits on a court ruling before setting his roster",
-      "summary": "Two players who had been in the NFL are practicing with LSU but cannot be on the game roster yet. A judge hears the case Thursday, and LSU has to turn in its roster Friday, one day before it plays Clemson.",
-      "date": "2026-08-31",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/lsus-lane-kiffin-awaits-courtroom-decision-before-following-secs-orders-were-focused-on-clemson/"
     }
   ]
 }

@@ -18,7 +18,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play at Atlanta on Sunday, January 3, at noon our time on Channel 8. The Saints have won five games and lost ten. Atlanta has won four and lost eleven, and Tampa Bay beat the Falcons 26-9 on Sunday. Atlanta came to the Superdome back in October and won 45-24, so the Saints owe them one. New Orleans has won its last two games. On Sunday the Saints beat Arizona 41-16 at home in front of 70,076 people. Spencer Rattler completed 18 of his 27 passes for 293 yards and three touchdowns, to Juwan Johnson, Alvin Kamara and Chris Olave. Audric Estime ran for two touchdowns and 79 yards. The Saints took the ball away from Arizona four times. Julian Blackmon caught two passes Arizona's quarterback threw and Kaden Elliss caught another. Arizona did not score at all in the second half. After Atlanta the Saints have one more game. Tampa Bay comes to the Superdome the weekend after, but the league has not set the day and time yet."
+        "note": "The Saints play at Atlanta on Sunday, January 3, at noon our time on Channel 8. The Saints have won five games and lost ten. Atlanta has won four and lost eleven, and Tampa Bay beat the Falcons 26-9 on Sunday. Atlanta came to the Superdome back in October and won 45-24, so the Saints owe them one. New Orleans has won its last two games. On Sunday the Saints beat Arizona 41-16 at home in front of 70,076 people. Spencer Rattler completed 18 of his 27 passes for 293 yards and three touchdowns, to Juwan Johnson, Alvin Kamara and Chris Olave. Audric Estime ran for two touchdowns and 79 yards. The Saints took the ball away from Arizona four times. On Wednesday the team put quarterback Tyler Shough on injured reserve, so he is finished for the year and Spencer Rattler starts the last two games. The Saints also signed a center, Seth McLaughlin, who had been with Detroit. Six Saints were on Wednesday's injury report: Alvin Kamara was given the day off to rest, Audric Estime was sick, and Barion Brown, David Edwards and Anfernee Jennings did light work with a knee, an elbow and a hamstring. Drake London, Atlanta's best receiver, has a head injury and did light work too. After Atlanta the Saints have one more game. Tampa Bay comes to the Superdome the weekend after, but the league has not set the day and time yet."
       },
       "lastGame": {
         "result": "W",
@@ -30,6 +30,24 @@
       },
       "news": [
         {
+          "id": "679985f23a46",
+          "teamId": "saints",
+          "headline": "Tyler Shough's season is over",
+          "summary": "The Saints put quarterback Tyler Shough on injured reserve on Wednesday, so he will not play again this year. His right shoulder is hurt, and Spencer Rattler will start the last two games.",
+          "date": "2026-12-30",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/seth-mclaughlin-tyler-shough-saints-roster-moves-transaction-alert-12-30-2026"
+        },
+        {
+          "id": "3761d98b175a",
+          "teamId": "saints",
+          "headline": "Chris Olave wins the Ed Block Courage Award",
+          "summary": "His teammates voted him the Saints' winner of an award that goes to one player on each team who has come back from hard times. Olave had two concussions in 2024 and a blood clot in his lung last season.",
+          "date": "2026-12-30",
+          "source": "New Orleans Saints",
+          "url": "https://www.neworleanssaints.com/news/chris-olave-saints-ed-block-courage-award-winner-2026"
+        },
+        {
           "id": "64d1622f2be5",
           "teamId": "saints",
           "headline": "Jahri Evans is up for the Hall of Fame again",
@@ -37,24 +55,6 @@
           "date": "2026-12-29",
           "source": "New Orleans Saints",
           "url": "https://www.neworleanssaints.com/news/jahri-evans-pro-football-hall-of-fame-class-of-2027-finalists-fourth-consecutive-time-saints-guard"
-        },
-        {
-          "id": "3b0052d54a62",
-          "teamId": "saints",
-          "headline": "Saints take the ball away nine times in two games",
-          "summary": "New Orleans took the ball away five times at Tampa Bay and four more times from Arizona. The team says no Saints team has ever taken the ball away four times and scored thirty points in two games in a row.",
-          "date": "2026-12-28",
-          "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/new-orleans-saints-created-rash-of-turnovers-in-last-two-games"
-        },
-        {
-          "id": "b71d48678a2d",
-          "teamId": "saints",
-          "headline": "Tyler Shough is still hurt and not back yet",
-          "summary": "Coach Kellen Moore said after Sunday's win that Shough is still being treated and that the team is not thinking about football for him yet. Spencer Rattler keeps starting, and Moore said Rattler is playing really good football.",
-          "date": "2026-12-27",
-          "source": "ClutchPoints",
-          "url": "https://clutchpoints.com/nfl/new-orleans-saints/saints-news-kellen-moore-loves-spencer-rattler-playing-not-enough-start-over-tyler-shough"
         }
       ]
     },
