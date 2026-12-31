@@ -7,6 +7,33 @@
   },
   "items": [
     {
+      "id": "8dc015d8644d",
+      "teamId": "florida",
+      "headline": "Myles Graham needs two tackles for 100",
+      "summary": "Florida linebacker Myles Graham has 98 tackles this season. Two more today would make him the first Gator with 100 tackles in a season since 2017, and he plays in the same stadium where his father finished his own Florida career.",
+      "date": "2026-12-30",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/30/football-gators-notebook-sumrall-says-nebraska-compares-favorably-to-sec-grahams-moment-singletons-recovery-more-tidbits-florida-vs-nebraska-reliaquest-bowl"
+    },
+    {
+      "id": "1313b778e25a",
+      "teamId": "florida",
+      "headline": "Freshman Will Griffin is still waiting for his first game",
+      "summary": "Griffin has not played a down this season, but he has been taking more snaps in practice and could play on Thursday. Florida practiced this week at Jesuit High School in Tampa, where Griffin threw for 11,605 yards before he came to college.",
+      "date": "2026-12-29",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/29/football-familiar-turf-unfamiliar-territory-for-gators-qb-griffin-buster-faulkner-aaron-philo-jon-sumrall-reliaquestbowl"
+    },
+    {
+      "id": "326557f7cda0",
+      "teamId": "florida",
+      "headline": "LJ McCray will not play and is leaving Florida",
+      "summary": "Defensive lineman LJ McCray said Tuesday he is leaving Florida to look for another school, so he does not play today. Receiver Justin Williams was also added to the hurt list, which now has five Gators on it.",
+      "date": "2026-12-29",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/30/football-gators-notebook-sumrall-says-nebraska-compares-favorably-to-sec-grahams-moment-singletons-recovery-more-tidbits-florida-vs-nebraska-reliaquest-bowl"
+    },
+    {
       "id": "64d1622f2be5",
       "teamId": "saints",
       "headline": "Jahri Evans is up for the Hall of Fame again",
@@ -4478,33 +4505,6 @@
       "date": "2026-09-02",
       "source": "Saturday Down South",
       "url": "https://www.saturdaydownsouth.com/news/college-football/lsu-confirms-clemson-season-opener-as-most-credentialed-game-in-tiger-stadium-history/"
-    },
-    {
-      "id": "c09e234fb810",
-      "teamId": "saints",
-      "headline": "Saints claim a cornerback off waivers",
-      "summary": "New Orleans picked up cornerback Decamerion Richardson from Las Vegas on Wednesday. Safety Lorenzo Styles Jr. went on injured reserve, and wide receiver Kevin Austin Jr. and tight end Treyton Welch joined the practice squad.",
-      "date": "2026-09-02",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/decamerion-richardson-treyton-welch-kevin-austin-jr-saints-roster-moves-transaction-alert-september-1-2026"
-    },
-    {
-      "id": "ead0e94fad5c",
-      "teamId": "saints",
-      "headline": "Kamara and Cameron Jordan miss practice this week",
-      "summary": "Coach Kellen Moore said Tuesday that running back Alvin Kamara and defensive end Cameron Jordan are not expected to practice this week. Moore said he will know more about them at the end of next week.",
-      "date": "2026-09-01",
-      "source": "Sports Illustrated",
-      "url": "https://www.si.com/nfl/saints/onsi/saints-notebook-roster-moves-injury-updates-along-with-some-lagniappe-01m1d0jae34b"
-    },
-    {
-      "id": "424616312a6c",
-      "teamId": "lsu",
-      "headline": "Former pro tight end practices with LSU",
-      "summary": "Dae'Quan Wright took part in LSU's walk-through on Monday. A judge hears the case Thursday, and coach Lane Kiffin will not put him or two other former pro players on the roster before then.",
-      "date": "2026-09-01",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/lsu-set-play-nfl-returnees-075829304.html"
     }
   ]
 }

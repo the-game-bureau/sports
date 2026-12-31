@@ -7,6 +7,51 @@
   },
   "items": [
     {
+      "id": "8dc015d8644d",
+      "teamId": "florida",
+      "headline": "Myles Graham needs two tackles for 100",
+      "summary": "Florida linebacker Myles Graham has 98 tackles this season. Two more today would make him the first Gator with 100 tackles in a season since 2017, and he plays in the same stadium where his father finished his own Florida career.",
+      "date": "2026-12-30",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/30/football-gators-notebook-sumrall-says-nebraska-compares-favorably-to-sec-grahams-moment-singletons-recovery-more-tidbits-florida-vs-nebraska-reliaquest-bowl"
+    },
+    {
+      "id": "40fd62787a3e",
+      "teamId": "texas",
+      "headline": "The Rose Parade is called off for Friday",
+      "summary": "Pasadena put off the Rose Parade on Wednesday because of the storm, the first time in 138 years it has not gone ahead on New Year's Day. Organizers hope to hold it Saturday instead, and the football game still starts Friday evening.",
+      "date": "2026-12-30",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50924550/rose-parade-postponed-game-remains-scheduled"
+    },
+    {
+      "id": "1313b778e25a",
+      "teamId": "florida",
+      "headline": "Freshman Will Griffin is still waiting for his first game",
+      "summary": "Griffin has not played a down this season, but he has been taking more snaps in practice and could play on Thursday. Florida practiced this week at Jesuit High School in Tampa, where Griffin threw for 11,605 yards before he came to college.",
+      "date": "2026-12-29",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/29/football-familiar-turf-unfamiliar-territory-for-gators-qb-griffin-buster-faulkner-aaron-philo-jon-sumrall-reliaquestbowl"
+    },
+    {
+      "id": "326557f7cda0",
+      "teamId": "florida",
+      "headline": "LJ McCray will not play and is leaving Florida",
+      "summary": "Defensive lineman LJ McCray said Tuesday he is leaving Florida to look for another school, so he does not play today. Receiver Justin Williams was also added to the hurt list, which now has five Gators on it.",
+      "date": "2026-12-29",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/30/football-gators-notebook-sumrall-says-nebraska-compares-favorably-to-sec-grahams-moment-singletons-recovery-more-tidbits-florida-vs-nebraska-reliaquest-bowl"
+    },
+    {
+      "id": "e4d7dc9042a6",
+      "teamId": "texas",
+      "headline": "Texas shows off its Rose Bowl helmet",
+      "summary": "The Longhorns will wear white helmets with a Rose Bowl sticker on the back and a burnt orange Texas script with a small red rose on the front. The team put the first look on social media Tuesday.",
+      "date": "2026-12-29",
+      "source": "Longhorns Wire",
+      "url": "https://sports.yahoo.com/college-football/articles/texas-football-reveals-special-helmet-200916523.html"
+    },
+    {
       "id": "64d1622f2be5",
       "teamId": "saints",
       "headline": "Jahri Evans is up for the Hall of Fame again",
@@ -4460,51 +4505,6 @@
       "date": "2026-09-26",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/new-orleans-saints-roster-moves-announced-transactions-2026-nfl-week-3-elevations"
-    },
-    {
-      "id": "b147a5d289a0",
-      "teamId": "florida",
-      "headline": "Eric Singleton plays again and catches a long pass",
-      "summary": "Singleton had not played since he hurt his ankle in the first game of the year. He caught one pass for 38 yards against Ole Miss, the longest catch Florida had all day.",
-      "date": "2026-09-26",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856699"
-    },
-    {
-      "id": "04d91df13f04",
-      "teamId": "warren-easton",
-      "headline": "Warren Easton loses at Zachary",
-      "summary": "Zachary won 49-28 on Friday night. Warren Easton is 0-4 and plays at Riverdale on Thursday, October 1.",
-      "date": "2026-09-25",
-      "source": "MaxPreps",
-      "url": "https://www.maxpreps.com/la/football/game/warren-easton-fighting-eagles-new-orleans-vs-zachary/9-25-2026/?c=7af1b934-8db0-48cb-876f-c2b6f93a5ed8"
-    },
-    {
-      "id": "6f9d63c2f0a5",
-      "teamId": "iup",
-      "headline": "IUP wins its ninth match in a row",
-      "summary": "The Crimson Hawks beat Slippery Rock 3-1 on Friday night and have not lost since August 29. Charlotte Potvin had 14 kills without a single miss, and IUP is now 10-3.",
-      "date": "2026-09-25",
-      "source": "IUP Athletics",
-      "url": "https://iupathletics.com/news/2026/9/25/womens-volleyball-volleyball-extends-win-streak-to-nine-with-four-set-victory-at-slippery-rock.aspx"
-    },
-    {
-      "id": "966e6468784c",
-      "teamId": "yankees",
-      "headline": "Clarke Schmidt goes on the injured list",
-      "summary": "The Yankees put the pitcher on the injured list Friday with a nerve problem in his right arm, so he will not pitch in the playoff series against Boston. Manager Aaron Boone said Schmidt should be able to train normally over the winter.",
-      "date": "2026-09-25",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/yankees-playoff-roster-updates-judge-004358342.html"
-    },
-    {
-      "id": "10bec9052258",
-      "teamId": "saints",
-      "headline": "Two Saints are out for Sunday's home game",
-      "summary": "Receiver Barion Brown and lineman Christen Miller will not play against the Raiders. Cornerback Martin Emerson practiced for the first time this week and is listed as a maybe.",
-      "date": "2026-09-25",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/injury-report-las-vegas-raiders-vs-new-orleans-saints-2026-nfl-week-3-friday"
     }
   ]
 }

@@ -18,7 +18,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play at Atlanta on Sunday, January 3, at noon our time on Channel 8. The Saints have won five games and lost ten. Atlanta has won four and lost eleven, and Tampa Bay beat the Falcons 26-9 on Sunday. Atlanta came to the Superdome back in October and won 45-24, so the Saints owe them one. New Orleans has won its last two games. On Sunday the Saints beat Arizona 41-16 at home in front of 70,076 people. Spencer Rattler completed 18 of his 27 passes for 293 yards and three touchdowns, to Juwan Johnson, Alvin Kamara and Chris Olave. Audric Estime ran for two touchdowns and 79 yards. The Saints took the ball away from Arizona four times. On Wednesday the team put quarterback Tyler Shough on injured reserve, so he is finished for the year and Spencer Rattler starts the last two games. The Saints also signed a center, Seth McLaughlin, who had been with Detroit. Chase Young, who rushes the passer for the Saints, was picked for the Pro Bowl on Wednesday. He has 10 sacks this year. Six Saints were on Wednesday's injury report: Alvin Kamara was given the day off to rest, Audric Estime was sick, and Barion Brown, David Edwards and Anfernee Jennings did light work with a knee, an elbow and a hamstring. Drake London, Atlanta's best receiver, has a head injury and did light work too. After Atlanta the Saints have one more game. Tampa Bay comes to the Superdome the weekend after, but the league has not set the day and time yet."
+        "note": "The Saints play at Atlanta on Sunday, January 3, at noon our time on Channel 8. The Saints have won five games and lost ten. Atlanta has won four and lost eleven, and Tampa Bay beat the Falcons 26-9 on Sunday. Atlanta came to the Superdome back in October and won 45-24, so the Saints owe them one. New Orleans has won its last two games. On Sunday the Saints beat Arizona 41-16 at home in front of 70,076 people. Spencer Rattler completed 18 of his 27 passes for 293 yards and three touchdowns, to Juwan Johnson, Alvin Kamara and Chris Olave. Audric Estime ran for two touchdowns and 79 yards. The Saints took the ball away from Arizona four times. On Wednesday the team put quarterback Tyler Shough on injured reserve, so he is finished for the year and Spencer Rattler starts the last two games. The Saints also signed a center, Seth McLaughlin, who had been with Detroit. Chase Young, who rushes the passer for the Saints, was picked for the Pro Bowl on Wednesday. He has 10 sacks this year. At Thursday's practice Audric Estime was still out sick and did not work at all. Barion Brown, with a sore knee, and David Edwards, with a sore elbow, did light work. Anfernee Jennings, who has a sore hamstring, practiced all the way and looks ready. Alvin Kamara was given Wednesday off to rest. For Atlanta, their best receiver, Drake London, practiced all the way Thursday after a head injury, and their running back Bijan Robinson did too. After Atlanta the Saints have one more game. Tampa Bay comes to the Superdome the weekend after, but the league has not set the day and time yet. Chris Myers, Mark Schlereth and Jennifer Hale will call Sunday's game on television."
       },
       "lastGame": {
         "result": "W",
@@ -59,7 +59,7 @@
       ]
     },
     "florida": {
-      "record": "8-4",
+      "record": "8-5",
       "nextGame": {
         "homeAway": "neutral",
         "opponent": "Nebraska Cornhuskers",
@@ -74,43 +74,43 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Florida plays today. The Gators play Nebraska in the ReliaQuest Bowl in Tampa, Florida, this morning at eleven o'clock on ESPN. Florida won eight games and lost four and has won its last three. The Gators are ranked nineteenth in the country. Nebraska won seven and lost five. The team has been in Tampa since Saturday and practiced on Sunday and Monday at Jesuit High School. Quarterback Aaron Philo is expected to start, and freshman Will Griffin, who went to high school at Jesuit, may get his first playing time. Safety Elijah Owens is also in line to play his first game for Florida after sitting out the whole season. Linebacker Myles Graham has 98 tackles and needs two more today to be the first Florida player with 100 in a season since 2017. Running back Jadan Baugh, who ran for 1,057 yards and 17 touchdowns this season, is not playing. He is getting ready for the professional draft, but he traveled with the team and will stand on the sideline. Duke Clark is expected to run the ball instead. Clark grew up in Tampa and played at Jesuit High School there, so this one is at home for him. Defensive lineman LJ McCray is not playing either. He said Tuesday he is leaving to find another school. Five Gators are out hurt: Vernell Brown III, Bailey Stockton, Justin Williams, Evan Chieca and Jaden Robinson. Jayden Woods leads the team with 10 sacks and needs three more today to tie the Florida record for a season. Joe Craddock, who coaches the quarterbacks, is leaving for Wake Forest after this game. Coach Jon Sumrall says Nebraska runs the ball hard and reminds him of Georgia. Florida and Nebraska have played each other only twice, and Nebraska won both times. The last one was in January 1996, and Nebraska won that game 62-24. If Florida wins, it will have nine wins in a season for the first time since 2019."
+        "note": "Florida played this morning and lost. Nebraska beat the Gators 22-18 in the ReliaQuest Bowl in Tampa, Florida. Florida was ahead 18-8 early in the fourth quarter. Nebraska scored a touchdown with 3:13 left to make it 18-15, and then Anthony Colandrea threw a 35-yard touchdown pass to Quinn Clark with 1:16 left to put Nebraska in front. Florida got the ball back and drove to the Nebraska 32-yard line. Aaron Philo was hit there, the ball came loose, and Nebraska fell on it to end the game. Philo completed 23 of his 31 passes for 212 yards and ran for a touchdown, but he lost the ball twice. Duke Clark ran 13 times for 90 yards and scored Florida's first touchdown. He grew up in Tampa and played his high school football there. Myles Graham made six tackles and finished the season with 104. Jayden Woods did not get a sack, so he did not tie the Florida record. Freshman Will Griffin did not get into the game. Florida had won its last 133 games when leading by ten points or more in the fourth quarter. There were 49,487 people at Raymond James Stadium. The Gators finish the season with eight wins and five losses. Football starts again next fall."
       },
       "lastGame": {
-        "result": "W",
-        "teamScore": 26,
-        "opponentScore": 10,
-        "opponent": "Florida State Seminoles",
-        "date": "2026-11-27",
-        "utc": "2026-11-27T20:30Z"
+        "result": "L",
+        "teamScore": 18,
+        "opponentScore": 22,
+        "opponent": "Nebraska Cornhuskers",
+        "date": "2026-12-31",
+        "utc": "2026-12-31T17:00Z"
       },
       "news": [
         {
-          "id": "8dc015d8644d",
+          "id": "a5a2bffed458",
           "teamId": "florida",
-          "headline": "Myles Graham needs two tackles for 100",
-          "summary": "Florida linebacker Myles Graham has 98 tackles this season. Two more today would make him the first Gator with 100 tackles in a season since 2017, and he plays in the same stadium where his father finished his own Florida career.",
-          "date": "2026-12-30",
-          "source": "Florida Gators",
-          "url": "https://floridagators.com/news/2026/12/30/football-gators-notebook-sumrall-says-nebraska-compares-favorably-to-sec-grahams-moment-singletons-recovery-more-tidbits-florida-vs-nebraska-reliaquest-bowl"
+          "headline": "Nebraska beats Florida 22-18 in the ReliaQuest Bowl",
+          "summary": "Florida led 18-8 in the fourth quarter and Nebraska scored the last 14 points, the winning touchdown coming with 1:16 to play. The Gators had won their last 133 games when they led by ten points or more in the fourth quarter.",
+          "date": "2026-12-31",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50932218/cornhuskers-rally-late-top-gators-reliaquest-bowl"
         },
         {
-          "id": "1313b778e25a",
+          "id": "4142d37da8f3",
           "teamId": "florida",
-          "headline": "Freshman Will Griffin is still waiting for his first game",
-          "summary": "Griffin has not played a down this season, but he has been taking more snaps in practice and could play on Thursday. Florida practiced this week at Jesuit High School in Tampa, where Griffin threw for 11,605 yards before he came to college.",
-          "date": "2026-12-29",
-          "source": "Florida Gators",
-          "url": "https://floridagators.com/news/2026/12/29/football-familiar-turf-unfamiliar-territory-for-gators-qb-griffin-buster-faulkner-aaron-philo-jon-sumrall-reliaquestbowl"
+          "headline": "Myles Graham finishes the season with 104 tackles",
+          "summary": "Graham needed two tackles to reach 100 for the year and made six in the bowl game. He went into the game with 98.",
+          "date": "2026-12-31",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874429"
         },
         {
-          "id": "326557f7cda0",
+          "id": "23e7423abfc9",
           "teamId": "florida",
-          "headline": "LJ McCray will not play and is leaving Florida",
-          "summary": "Defensive lineman LJ McCray said Tuesday he is leaving Florida to look for another school, so he does not play today. Receiver Justin Williams was also added to the hurt list, which now has five Gators on it.",
-          "date": "2026-12-29",
-          "source": "Florida Gators",
-          "url": "https://floridagators.com/news/2026/12/30/football-gators-notebook-sumrall-says-nebraska-compares-favorably-to-sec-grahams-moment-singletons-recovery-more-tidbits-florida-vs-nebraska-reliaquest-bowl"
+          "headline": "Duke Clark runs for 90 yards in his hometown",
+          "summary": "Clark started in place of Jadan Baugh and ran 13 times for 90 yards, including a 6-yard touchdown that put Florida ahead 7-3. He grew up in Tampa and played his high school football there.",
+          "date": "2026-12-31",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874429"
         }
       ]
     },
@@ -130,7 +130,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "LSU has its bowl game. The Tigers play Iowa State in the Liberty Bowl in Memphis, Tennessee, on Saturday, January 2, at half past six in the evening on Channel 26. LSU won seven games and lost five, and Iowa State won six and lost six. It is Lane Kiffin's first bowl game as LSU's coach and the first time LSU has played in this bowl since 1985. Five LSU players are getting ready for the professional draft and will not play: tight end Trey'Dez Green, linebacker Whit Weeks, safety Ty Benefield, linebacker TJ Dottery and defensive end Princewill Umanmielen. Ten more are leaving to look for another school, among them running back Harlem Berry, safety Jhase Thomas and receiver Jayce Brown. Quarterback Sam Leavitt has been practicing and is expected to play. The coaching staff has changed too. Charlie Weis Jr., who ran the offense this season, is leaving to take the same job at Alabama, and Blake Baker, who ran the defense, left to coach Ohio State's defense. For this game Lane Kiffin's brother, Chris Kiffin, will call the defense and Joe Cox will call the offense. Next season Joe Judge and Joe Cox will both run the offense, and Daniel Da Prato will coach the kicking teams."
+        "note": "LSU has its bowl game. The Tigers play Iowa State in the Liberty Bowl in Memphis, Tennessee, on Saturday, January 2, at half past six in the evening on Channel 26. LSU won seven games and lost five, and Iowa State won six and lost six. It is Lane Kiffin's first bowl game as LSU's coach. This is only the third time LSU has played in the Liberty Bowl and the first since 1985, and the Tigers have never won it. They lost to Missouri 20-15 in 1978 and to Baylor 21-7 in 1985. Five LSU players are getting ready for the professional draft and will not play: tight end Trey'Dez Green, linebacker Whit Weeks, safety Ty Benefield, linebacker TJ Dottery and defensive end Princewill Umanmielen. Ten more are leaving to look for another school, among them running back Harlem Berry, safety Jhase Thomas and receiver Jayce Brown. Quarterback Sam Leavitt has been practicing and is expected to play. The coaching staff has changed too. Charlie Weis Jr., who ran the offense this season, is leaving to take the same job at Alabama, and Blake Baker, who ran the defense, left to coach Ohio State's defense. For this game Lane Kiffin's brother, Chris Kiffin, will call the defense and Joe Cox will call the offense. Next season Joe Judge and Joe Cox will both run the offense, and Daniel Da Prato will coach the kicking teams."
       },
       "lastGame": {
         "result": "W",
