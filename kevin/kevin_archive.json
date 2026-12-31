@@ -2,10 +2,28 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "The Game Bureau",
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "64d1622f2be5",
+      "teamId": "saints",
+      "headline": "Jahri Evans is up for the Hall of Fame again",
+      "summary": "Jahri Evans blocked for the Saints for eleven seasons and was on the team that won the Super Bowl after the 2009 season. On Tuesday he was named one of fifteen finalists for the Pro Football Hall of Fame, the fourth year in a row he has made the list, and the new class is announced on February 13.",
+      "date": "2026-12-29",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/jahri-evans-pro-football-hall-of-fame-class-of-2027-finalists-fourth-consecutive-time-saints-guard"
+    },
+    {
+      "id": "82ee09eabcfc",
+      "teamId": "lsu",
+      "headline": "Thirteen LSU players will miss the bowl game",
+      "summary": "Four of them are getting ready for the professional draft and nine are leaving to look for another school. Quarterback Sam Leavitt is not on that list.",
+      "date": "2026-12-29",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/tracking-iowa-state-football-lsu-134943163.html"
+    },
     {
       "id": "3b0052d54a62",
       "teamId": "saints",
@@ -14,6 +32,24 @@
       "date": "2026-12-28",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/new-orleans-saints-created-rash-of-turnovers-in-last-two-games"
+    },
+    {
+      "id": "77945c26b042",
+      "teamId": "florida",
+      "headline": "Florida's quarterback coach is leaving after the bowl game",
+      "summary": "Joe Craddock, who coaches the Florida quarterbacks, is leaving to run the offense at Wake Forest. He will stay with the Gators through Thursday's game against Nebraska.",
+      "date": "2026-12-28",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/28/football-gators-notebook-craddock-moving-on-woods-late-season-surge-more-tidbits-reliaquest-bowl"
+    },
+    {
+      "id": "105808c923b2",
+      "teamId": "florida",
+      "headline": "Jayden Woods can tie Florida's record for sacks",
+      "summary": "Woods has 10 sacks this season and had three of them in the win at Florida State. Three more on Thursday would tie the Florida record of 13 in a season, set by Alex Brown in 1999.",
+      "date": "2026-12-28",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/28/football-gators-notebook-craddock-moving-on-woods-late-season-surge-more-tidbits-reliaquest-bowl"
     },
     {
       "id": "b71d48678a2d",
@@ -4469,42 +4505,6 @@
       "date": "2026-09-09",
       "source": "ESPN",
       "url": "https://www.espn.com/college-football/story/_/id/49883607/lsu-tells-sec-tigers-complied-disrupt-meeting"
-    },
-    {
-      "id": "712adad28b0b",
-      "teamId": "saints",
-      "headline": "Cam Jordan will miss Sunday; Kamara back at practice",
-      "summary": "Coach Kellen Moore said Wednesday that Cam Jordan's hurt hamstring will keep him out of the opener at Detroit. Alvin Kamara practiced for the first time since he hurt his knee in August, but he was held to a light workload.",
-      "date": "2026-09-09",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cam-jordan-wont-play-this-week-alvin-kamara-returns-to-practice"
-    },
-    {
-      "id": "9891c87c72fb",
-      "teamId": "tulane",
-      "headline": "Tulane names a new starting quarterback",
-      "summary": "Coach Will Hall said Tuesday that Kadin Semonza will start Saturday against South Alabama. Semonza came off the bench at halftime at Duke and led Tulane's only scoring drive.",
-      "date": "2026-09-08",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/tulane-switches-qbs-week-2-182948933.html"
-    },
-    {
-      "id": "f17ff3ce2f2a",
-      "teamId": "saints",
-      "headline": "Saints name nine captains for the new season",
-      "summary": "Cam Jordan, Erik McCoy, Justin Reid and Zach Wood are captains again, and five more players earned it for the first time. New starting quarterback Tyler Shough is one of them.",
-      "date": "2026-09-08",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/saints-captains-2026-announced-roster"
-    },
-    {
-      "id": "3e9aeeb35923",
-      "teamId": "lsu",
-      "headline": "LSU moves up to No. 8 in the new poll",
-      "summary": "The Associated Press poll came out Tuesday and LSU climbed from 11th to 8th after beating Clemson 51-10. The Tigers host Louisiana Tech on Saturday night.",
-      "date": "2026-09-08",
-      "source": "Tiger Rag",
-      "url": "https://www.tigerrag.com/lsu-football-jumps-to-no-8-in-associated-press-poll-after-historic-win-over-clemson/"
     }
   ]
 }

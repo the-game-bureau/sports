@@ -2,10 +2,28 @@
   "meta": {
     "title": "Older Stories",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "note": "Stories that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "64d1622f2be5",
+      "teamId": "saints",
+      "headline": "Jahri Evans is up for the Hall of Fame again",
+      "summary": "Jahri Evans blocked for the Saints for eleven seasons and was on the team that won the Super Bowl after the 2009 season. On Tuesday he was named one of fifteen finalists for the Pro Football Hall of Fame, the fourth year in a row he has made the list, and the new class is announced on February 13.",
+      "date": "2026-12-29",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/jahri-evans-pro-football-hall-of-fame-class-of-2027-finalists-fourth-consecutive-time-saints-guard"
+    },
+    {
+      "id": "82ee09eabcfc",
+      "teamId": "lsu",
+      "headline": "Thirteen LSU players will miss the bowl game",
+      "summary": "Four of them are getting ready for the professional draft and nine are leaving to look for another school. Quarterback Sam Leavitt is not on that list.",
+      "date": "2026-12-29",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/articles/tracking-iowa-state-football-lsu-134943163.html"
+    },
     {
       "id": "3b0052d54a62",
       "teamId": "saints",
@@ -14,6 +32,24 @@
       "date": "2026-12-28",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/new-orleans-saints-created-rash-of-turnovers-in-last-two-games"
+    },
+    {
+      "id": "77945c26b042",
+      "teamId": "florida",
+      "headline": "Florida's quarterback coach is leaving after the bowl game",
+      "summary": "Joe Craddock, who coaches the Florida quarterbacks, is leaving to run the offense at Wake Forest. He will stay with the Gators through Thursday's game against Nebraska.",
+      "date": "2026-12-28",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/28/football-gators-notebook-craddock-moving-on-woods-late-season-surge-more-tidbits-reliaquest-bowl"
+    },
+    {
+      "id": "105808c923b2",
+      "teamId": "florida",
+      "headline": "Jayden Woods can tie Florida's record for sacks",
+      "summary": "Woods has 10 sacks this season and had three of them in the win at Florida State. Three more on Thursday would tie the Florida record of 13 in a season, set by Alex Brown in 1999.",
+      "date": "2026-12-28",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/28/football-gators-notebook-craddock-moving-on-woods-late-season-surge-more-tidbits-reliaquest-bowl"
     },
     {
       "id": "b71d48678a2d",
@@ -4469,42 +4505,6 @@
       "date": "2026-09-01",
       "source": "Yahoo Sports",
       "url": "https://sports.yahoo.com/articles/lsu-set-play-nfl-returnees-075829304.html"
-    },
-    {
-      "id": "3aed49797fb0",
-      "teamId": "saints",
-      "headline": "Saints add two more to the practice squad",
-      "summary": "New Orleans signed wide receiver Cedric Tillman and tight end Stone Smartt on Tuesday. Tillman spent three seasons with Cleveland, and Smartt was with the Jets last season.",
-      "date": "2026-09-01",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/cedric-tillman-stone-smartt-practice-squad-saints-roster-moves-transactions-9-1-2026"
-    },
-    {
-      "id": "2503a46ec39c",
-      "teamId": "florida",
-      "headline": "Florida is healthy going into Saturday's opener",
-      "summary": "Coach Jon Sumrall said Tuesday that the Gators are pretty healthy and almost everyone is ready to play. Walk-on running back Kelvin Jimenez is out for the year, and tight end Evan Chieca is questionable.",
-      "date": "2026-09-01",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/florida-enters-week-1-encouraging-035756134.html"
-    },
-    {
-      "id": "56c407183322",
-      "teamId": "florida",
-      "headline": "Florida posts its first lineup chart of the year",
-      "summary": "The Gators listed their starters Monday for Saturday's opener against Florida Atlantic. Aaron Philo is the quarterback and Jadan Baugh is the running back, while three players are still competing for the last spot on the defensive line.",
-      "date": "2026-08-31",
-      "source": "Saturday Down South",
-      "url": "https://www.saturdaydownsouth.com/news/college-football/florida-unveils-depth-chart-for-season-opener-against-fau/"
-    },
-    {
-      "id": "c4c9fda0461d",
-      "teamId": "lsu",
-      "headline": "Kiffin will not show his lineup until game day",
-      "summary": "LSU will not hand out its list of starters until Saturday, an hour-of-the-game change from past coaches. Lane Kiffin said Monday that most spots are settled except defensive tackle, where he plans to rotate players.",
-      "date": "2026-08-31",
-      "source": "Tiger Rag",
-      "url": "https://www.tigerrag.com/lsu-football-depth-chart-before-opener-vs-clemson-battle-at-defensive-tackle-says-lane-kiffin/"
     }
   ]
 }

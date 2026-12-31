@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in steve.json and are never touched.",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "teams": {
     "tulane": {
       "record": "6-7",
@@ -62,7 +62,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Florida has its bowl game. The Gators play Nebraska in the ReliaQuest Bowl in Tampa, Florida, on Thursday, December 31, at eleven o'clock in the morning on ESPN. The team has been in Tampa since Saturday and practiced on Sunday and Monday at Jesuit High School. Florida won eight games and lost four and has won its last three. The Gators are ranked nineteenth in the country. Nebraska won seven and lost five. Quarterback Aaron Philo is expected to start, and freshman Will Griffin, who went to high school at Jesuit, may get his first playing time. Running back Jadan Baugh, who ran for 1,057 yards and 17 touchdowns this season, is not playing. He is getting ready for the professional draft, but he traveled with the team and will stand on the sideline. Duke Clark is expected to run the ball instead. Clark grew up in Tampa and played at Jesuit High School there, so this one is at home for him. Four other Gators are out hurt: Bailey Stockton, Vernell Brown III, Evan Chieca and Jaden Robinson. Jayden Woods leads the team with 10 sacks and needs three more on Thursday to tie the Florida record for a season. Joe Craddock, who coaches the quarterbacks, is leaving for Wake Forest after this game. Florida and Nebraska have played each other only twice, and Nebraska won both times. The last one was in January 1996, and Nebraska won that game 62-24. If Florida wins, it will have nine wins in a season for the first time since 2019."
+        "note": "Florida plays today. The Gators play Nebraska in the ReliaQuest Bowl in Tampa, Florida, this morning at eleven o'clock on ESPN. Florida won eight games and lost four and has won its last three. The Gators are ranked nineteenth in the country. Nebraska won seven and lost five. The team has been in Tampa since Saturday and practiced on Sunday and Monday at Jesuit High School. Quarterback Aaron Philo is expected to start, and freshman Will Griffin, who went to high school at Jesuit, may get his first playing time. Safety Elijah Owens is also in line to play his first game for Florida after sitting out the whole season. Linebacker Myles Graham has 98 tackles and needs two more today to be the first Florida player with 100 in a season since 2017. Running back Jadan Baugh, who ran for 1,057 yards and 17 touchdowns this season, is not playing. He is getting ready for the professional draft, but he traveled with the team and will stand on the sideline. Duke Clark is expected to run the ball instead. Clark grew up in Tampa and played at Jesuit High School there, so this one is at home for him. Defensive lineman LJ McCray is not playing either. He said Tuesday he is leaving to find another school. Five Gators are out hurt: Vernell Brown III, Bailey Stockton, Justin Williams, Evan Chieca and Jaden Robinson. Jayden Woods leads the team with 10 sacks and needs three more today to tie the Florida record for a season. Joe Craddock, who coaches the quarterbacks, is leaving for Wake Forest after this game. Coach Jon Sumrall says Nebraska runs the ball hard and reminds him of Georgia. Florida and Nebraska have played each other only twice, and Nebraska won both times. The last one was in January 1996, and Nebraska won that game 62-24. If Florida wins, it will have nine wins in a season for the first time since 2019."
       },
       "lastGame": {
         "result": "W",
@@ -74,6 +74,15 @@
       },
       "news": [
         {
+          "id": "8dc015d8644d",
+          "teamId": "florida",
+          "headline": "Myles Graham needs two tackles for 100",
+          "summary": "Florida linebacker Myles Graham has 98 tackles this season. Two more today would make him the first Gator with 100 tackles in a season since 2017, and he plays in the same stadium where his father finished his own Florida career.",
+          "date": "2026-12-30",
+          "source": "Florida Gators",
+          "url": "https://floridagators.com/news/2026/12/30/football-gators-notebook-sumrall-says-nebraska-compares-favorably-to-sec-grahams-moment-singletons-recovery-more-tidbits-florida-vs-nebraska-reliaquest-bowl"
+        },
+        {
           "id": "1313b778e25a",
           "teamId": "florida",
           "headline": "Freshman Will Griffin is still waiting for his first game",
@@ -83,22 +92,13 @@
           "url": "https://floridagators.com/news/2026/12/29/football-familiar-turf-unfamiliar-territory-for-gators-qb-griffin-buster-faulkner-aaron-philo-jon-sumrall-reliaquestbowl"
         },
         {
-          "id": "77945c26b042",
+          "id": "326557f7cda0",
           "teamId": "florida",
-          "headline": "Florida's quarterback coach is leaving after the bowl game",
-          "summary": "Joe Craddock, who coaches the Florida quarterbacks, is leaving to run the offense at Wake Forest. He will stay with the Gators through Thursday's game against Nebraska.",
-          "date": "2026-12-28",
+          "headline": "LJ McCray will not play and is leaving Florida",
+          "summary": "Defensive lineman LJ McCray said Tuesday he is leaving Florida to look for another school, so he does not play today. Receiver Justin Williams was also added to the hurt list, which now has five Gators on it.",
+          "date": "2026-12-29",
           "source": "Florida Gators",
-          "url": "https://floridagators.com/news/2026/12/28/football-gators-notebook-craddock-moving-on-woods-late-season-surge-more-tidbits-reliaquest-bowl"
-        },
-        {
-          "id": "105808c923b2",
-          "teamId": "florida",
-          "headline": "Jayden Woods can tie Florida's record for sacks",
-          "summary": "Woods has 10 sacks this season and had three of them in the win at Florida State. Three more on Thursday would tie the Florida record of 13 in a season, set by Alex Brown in 1999.",
-          "date": "2026-12-28",
-          "source": "Florida Gators",
-          "url": "https://floridagators.com/news/2026/12/28/football-gators-notebook-craddock-moving-on-woods-late-season-surge-more-tidbits-reliaquest-bowl"
+          "url": "https://floridagators.com/news/2026/12/30/football-gators-notebook-sumrall-says-nebraska-compares-favorably-to-sec-grahams-moment-singletons-recovery-more-tidbits-florida-vs-nebraska-reliaquest-bowl"
         }
       ]
     },
@@ -118,7 +118,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Texas plays Wake Forest in the Rose Bowl in Pasadena, California, on New Year's Day, Friday, January 1, at seven o'clock in the evening on ESPN. It is going to rain hard. Los Angeles County is under a flood watch, four to eight inches of rain are expected before the game, and Pasadena has already had several wet days in a row. Rose Bowl officials said Tuesday night that the game starts on time anyway. They call it a rain-or-shine game and would only stop it for lightning or strong wind. It should be about 55 degrees at kickoff with steady rain and light wind. The team flew out to Los Angeles on Tuesday and will walk through on Thursday. Coach Steve Sarkisian called off the usual Rose Bowl week trips to Disneyland and the Santa Monica Pier so the players stay on football. Texas has won eleven games and lost three. Wake Forest has won twelve and lost one, the most wins that school has ever had, and it had last week off. This is Wake Forest's first Rose Bowl. Their coach, Jake Dickert, left this month to coach Michigan, and Wake Forest will not let him coach this game. Justin Kramer is running the team instead. The Longhorns will wear white helmets with a Rose Bowl sticker on the back and a burnt orange Texas script with a small red rose on the front. Two weeks ago Texas beat Boise State 44-18 at home in Austin in front of 101,150 people. Arch Manning threw for 248 yards and three touchdowns in that game, and all three went to Ryan Wingo. Derrek Cooper ran for 143 yards. The winner of the Rose Bowl plays again for a place in the national title game. Bevo, the longhorn steer that stands on the sideline at Texas games, is making the trip to Pasadena with the team."
+        "note": "Texas plays Wake Forest in the Rose Bowl in Pasadena, California, on New Year's Day, Friday, January 1, at seven o'clock in the evening on ESPN. It is going to rain hard. Los Angeles County is under a flood watch, four to eight inches of rain are expected before the game, and Pasadena has already had several wet days in a row. Rose Bowl officials said Tuesday night that the game starts on time anyway. They call it a rain-or-shine game and would only stop it for lightning or strong wind. It should be about 55 degrees at kickoff with steady rain and light wind. The Rose Parade that goes through Pasadena every New Year's Day morning was called off on Wednesday because of the storm. It is the first time in 138 years the parade has not gone ahead on New Year's Day, and the people who run it hope to hold it on Saturday instead. The football game is not affected and still starts Friday evening. The team flew out to Los Angeles on Tuesday and will walk through on Thursday. Coach Steve Sarkisian called off the usual Rose Bowl week trips to Disneyland and the Santa Monica Pier so the players stay on football. Texas has won eleven games and lost three. Wake Forest has won twelve and lost one, the most wins that school has ever had, and it had last week off. This is Wake Forest's first Rose Bowl. Their coach, Jake Dickert, left this month to coach Michigan, and Wake Forest will not let him coach this game. Justin Kramer is running the team instead. The Longhorns will wear white helmets with a Rose Bowl sticker on the back and a burnt orange Texas script with a small red rose on the front. Two weeks ago Texas beat Boise State 44-18 at home in Austin in front of 101,150 people. Arch Manning threw for 248 yards and three touchdowns in that game, and all three went to Ryan Wingo. Derrek Cooper ran for 143 yards. The winner of the Rose Bowl plays again for a place in the national title game. Bevo, the longhorn steer that stands on the sideline at Texas games, is making the trip to Pasadena with the team."
       },
       "lastGame": {
         "result": "W",
@@ -139,6 +139,15 @@
           "url": "https://www.si.com/college/texas/football/rose-bowl-confirms-texas-longhorns-vs-wake-forest-status-amid-flood-watch"
         },
         {
+          "id": "40fd62787a3e",
+          "teamId": "texas",
+          "headline": "The Rose Parade is called off for Friday",
+          "summary": "Pasadena put off the Rose Parade on Wednesday because of the storm, the first time in 138 years it has not gone ahead on New Year's Day. Organizers hope to hold it Saturday instead, and the football game still starts Friday evening.",
+          "date": "2026-12-30",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50924550/rose-parade-postponed-game-remains-scheduled"
+        },
+        {
           "id": "e4d7dc9042a6",
           "teamId": "texas",
           "headline": "Texas shows off its Rose Bowl helmet",
@@ -146,15 +155,6 @@
           "date": "2026-12-29",
           "source": "Longhorns Wire",
           "url": "https://sports.yahoo.com/college-football/articles/texas-football-reveals-special-helmet-200916523.html"
-        },
-        {
-          "id": "5e1c6c14df58",
-          "teamId": "texas",
-          "headline": "Texas flies to California with no side trips",
-          "summary": "The team leaves for Los Angeles on Wednesday and holds a walk-through on Thursday, the day before the game. Coach Steve Sarkisian called off the usual Rose Bowl week trips to Disneyland and the Santa Monica Pier so the players stay on football.",
-          "date": "2026-12-28",
-          "source": "SB Nation",
-          "url": "https://sports.yahoo.com/college-football/articles/texas-visit-rose-bowl-purely-154020264.html"
         }
       ]
     },
@@ -174,7 +174,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play at Atlanta on Sunday, January 3, at noon our time on Channel 8. The Saints have won five games and lost ten. Atlanta has won four and lost eleven, and Tampa Bay beat the Falcons 26-9 on Sunday. Atlanta came to the Superdome back in October and won 45-24, so the Saints owe them one. New Orleans has won its last two games. On Sunday the Saints beat Arizona 41-16 at home in front of 70,076 people. Spencer Rattler completed 18 of his 27 passes for 293 yards and three touchdowns, to Juwan Johnson, Alvin Kamara and Chris Olave. Audric Estime ran for two touchdowns and 79 yards. The Saints took the ball away from Arizona four times. On Wednesday the team put quarterback Tyler Shough on injured reserve, so he is finished for the year and Spencer Rattler starts the last two games. The Saints also signed a center, Seth McLaughlin, who had been with Detroit. Six Saints were on Wednesday's injury report: Alvin Kamara was given the day off to rest, Audric Estime was sick, and Barion Brown, David Edwards and Anfernee Jennings did light work with a knee, an elbow and a hamstring. Drake London, Atlanta's best receiver, has a head injury and did light work too. After Atlanta the Saints have one more game. Tampa Bay comes to the Superdome the weekend after, but the league has not set the day and time yet."
+        "note": "The Saints play at Atlanta on Sunday, January 3, at noon our time on Channel 8. The Saints have won five games and lost ten. Atlanta has won four and lost eleven, and Tampa Bay beat the Falcons 26-9 on Sunday. Atlanta came to the Superdome back in October and won 45-24, so the Saints owe them one. New Orleans has won its last two games. On Sunday the Saints beat Arizona 41-16 at home in front of 70,076 people. Spencer Rattler completed 18 of his 27 passes for 293 yards and three touchdowns, to Juwan Johnson, Alvin Kamara and Chris Olave. Audric Estime ran for two touchdowns and 79 yards. The Saints took the ball away from Arizona four times. On Wednesday the team put quarterback Tyler Shough on injured reserve, so he is finished for the year and Spencer Rattler starts the last two games. The Saints also signed a center, Seth McLaughlin, who had been with Detroit. Chase Young, who rushes the passer for the Saints, was picked for the Pro Bowl on Wednesday. He has 10 sacks this year. Six Saints were on Wednesday's injury report: Alvin Kamara was given the day off to rest, Audric Estime was sick, and Barion Brown, David Edwards and Anfernee Jennings did light work with a knee, an elbow and a hamstring. Drake London, Atlanta's best receiver, has a head injury and did light work too. After Atlanta the Saints have one more game. Tampa Bay comes to the Superdome the weekend after, but the league has not set the day and time yet."
       },
       "lastGame": {
         "result": "W",
@@ -204,13 +204,13 @@
           "url": "https://www.neworleanssaints.com/news/chris-olave-saints-ed-block-courage-award-winner-2026"
         },
         {
-          "id": "64d1622f2be5",
+          "id": "dfa93a001e29",
           "teamId": "saints",
-          "headline": "Jahri Evans is up for the Hall of Fame again",
-          "summary": "Jahri Evans blocked for the Saints for eleven seasons and was on the team that won the Super Bowl after the 2009 season. On Tuesday he was named one of fifteen finalists for the Pro Football Hall of Fame, the fourth year in a row he has made the list, and the new class is announced on February 13.",
-          "date": "2026-12-29",
+          "headline": "Chase Young is going to the Pro Bowl",
+          "summary": "The league picked Saints pass rusher Chase Young for the Pro Bowl on Wednesday. He has 10 sacks this season and three fumble recoveries, which leads the league, and this is his first Pro Bowl as a Saint.",
+          "date": "2026-12-30",
           "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/jahri-evans-pro-football-hall-of-fame-class-of-2027-finalists-fourth-consecutive-time-saints-guard"
+          "url": "https://www.neworleanssaints.com/news/chase-young-saints-edge-rusher-2026-nfl-pro-bowl-roster"
         }
       ]
     },

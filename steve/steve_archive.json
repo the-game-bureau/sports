@@ -2,10 +2,19 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "64d1622f2be5",
+      "teamId": "saints",
+      "headline": "Jahri Evans is up for the Hall of Fame again",
+      "summary": "Jahri Evans blocked for the Saints for eleven seasons and was on the team that won the Super Bowl after the 2009 season. On Tuesday he was named one of fifteen finalists for the Pro Football Hall of Fame, the fourth year in a row he has made the list, and the new class is announced on February 13.",
+      "date": "2026-12-29",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/jahri-evans-pro-football-hall-of-fame-class-of-2027-finalists-fourth-consecutive-time-saints-guard"
+    },
     {
       "id": "3b0052d54a62",
       "teamId": "saints",
@@ -14,6 +23,33 @@
       "date": "2026-12-28",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/new-orleans-saints-created-rash-of-turnovers-in-last-two-games"
+    },
+    {
+      "id": "77945c26b042",
+      "teamId": "florida",
+      "headline": "Florida's quarterback coach is leaving after the bowl game",
+      "summary": "Joe Craddock, who coaches the Florida quarterbacks, is leaving to run the offense at Wake Forest. He will stay with the Gators through Thursday's game against Nebraska.",
+      "date": "2026-12-28",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/28/football-gators-notebook-craddock-moving-on-woods-late-season-surge-more-tidbits-reliaquest-bowl"
+    },
+    {
+      "id": "105808c923b2",
+      "teamId": "florida",
+      "headline": "Jayden Woods can tie Florida's record for sacks",
+      "summary": "Woods has 10 sacks this season and had three of them in the win at Florida State. Three more on Thursday would tie the Florida record of 13 in a season, set by Alex Brown in 1999.",
+      "date": "2026-12-28",
+      "source": "Florida Gators",
+      "url": "https://floridagators.com/news/2026/12/28/football-gators-notebook-craddock-moving-on-woods-late-season-surge-more-tidbits-reliaquest-bowl"
+    },
+    {
+      "id": "5e1c6c14df58",
+      "teamId": "texas",
+      "headline": "Texas flies to California with no side trips",
+      "summary": "The team leaves for Los Angeles on Wednesday and holds a walk-through on Thursday, the day before the game. Coach Steve Sarkisian called off the usual Rose Bowl week trips to Disneyland and the Santa Monica Pier so the players stay on football.",
+      "date": "2026-12-28",
+      "source": "SB Nation",
+      "url": "https://sports.yahoo.com/college-football/articles/texas-visit-rose-bowl-purely-154020264.html"
     },
     {
       "id": "b71d48678a2d",
@@ -4469,42 +4505,6 @@
       "date": "2026-09-25",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/injury-report-las-vegas-raiders-vs-new-orleans-saints-2026-nfl-week-3-friday"
-    },
-    {
-      "id": "0cae52af6054",
-      "teamId": "yankees",
-      "headline": "Yankees will play the Red Sox on Tuesday",
-      "summary": "Boston made the playoffs on Friday, so the Yankees will host the Red Sox at Yankee Stadium starting Tuesday. It is the second year in a row the two teams have met in the first round.",
-      "date": "2026-09-25",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/yankees-vs-red-sox-al-195025556.html"
-    },
-    {
-      "id": "ab0140061cd1",
-      "teamId": "yankees",
-      "headline": "Yankees split two games with Baltimore",
-      "summary": "Baltimore won the first game 10-2 on Friday, and the Yankees came back to win the second one 6-3. Spencer Jones and Anthony Volpe both drove in runs in a three-run sixth inning.",
-      "date": "2026-09-25",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/yankees-pitchers-strike-whopping-17-025757395.html"
-    },
-    {
-      "id": "f9a7bd6b426d",
-      "teamId": "yankees",
-      "headline": "Yankees play two today because of the storm",
-      "summary": "A big storm is coming to New York this weekend, so Saturday's game was called off and moved up to today. The Yankees and the Orioles play at 3:05 PM our time and again about 6:05 PM.",
-      "date": "2026-09-25",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/time-yankees-vs-orioles-today-150200693.html"
-    },
-    {
-      "id": "b47bcafa5238",
-      "teamId": "texas",
-      "headline": "Colin Simmons is cleared to play at Tennessee",
-      "summary": "Colin Simmons hurt his foot last week against UTSA, but he is off the injury list and can play Saturday. Tight end Nick Townsend is out and running back Hollywood Smothers is still questionable.",
-      "date": "2026-09-24",
-      "source": "Orangebloods",
-      "url": "https://www.orangebloods.com/2026/09/24/texas-longhorn-football-injury-report-thursday/"
     }
   ]
 }
