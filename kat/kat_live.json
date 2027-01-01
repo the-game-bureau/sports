@@ -18,7 +18,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play at Atlanta on Sunday, January 3, at noon our time on Channel 8. The Saints have won five games and lost ten. Atlanta has won four and lost eleven, and Tampa Bay beat the Falcons 26-9 on Sunday. Atlanta came to the Superdome back in October and won 45-24, so the Saints owe them one. New Orleans has won its last two games. On Sunday the Saints beat Arizona 41-16 at home in front of 70,076 people. Spencer Rattler completed 18 of his 27 passes for 293 yards and three touchdowns, to Juwan Johnson, Alvin Kamara and Chris Olave. Audric Estime ran for two touchdowns and 79 yards. The Saints took the ball away from Arizona four times. On Wednesday the team put quarterback Tyler Shough on injured reserve, so he is finished for the year and Spencer Rattler starts the last two games. The Saints also signed a center, Seth McLaughlin, who had been with Detroit. Chase Young, who rushes the passer for the Saints, was picked for the Pro Bowl on Wednesday. He has 10 sacks this year. At Thursday's practice Audric Estime was still out sick and did not work at all. Barion Brown, with a sore knee, and David Edwards, with a sore elbow, did light work. Anfernee Jennings, who has a sore hamstring, practiced all the way and looks ready. Alvin Kamara was given Wednesday off to rest. For Atlanta, their best receiver, Drake London, practiced all the way Thursday after a head injury, and their running back Bijan Robinson did too. After Atlanta the Saints have one more game. Tampa Bay comes to the Superdome the weekend after, but the league has not set the day and time yet. Chris Myers, Mark Schlereth and Jennifer Hale will call Sunday's game on television. One more thing: Jahri Evans, who played guard for the Saints from 2006 to 2016 and won the Super Bowl with them, is again one of fifteen people still in the running for the Pro Football Hall of Fame. That class is named on February 13."
+        "note": "The Saints play at Atlanta on Sunday, January 3, at noon our time on Channel 8. The Saints have won five games and lost ten. Atlanta has won four and lost eleven, and Tampa Bay beat the Falcons 26-9 last Sunday. Atlanta came to the Superdome back in October and won 45-24, so the Saints owe them one. New Orleans has won its last two games. A week ago the Saints beat Arizona 41-16 at home in front of 70,076 people. Spencer Rattler completed 18 of his 27 passes for 293 yards and three touchdowns, to Juwan Johnson, Alvin Kamara and Chris Olave. Audric Estime ran for two touchdowns and 79 yards. The Saints took the ball away from Arizona four times. Rattler starts again Sunday. The team put quarterback Tyler Shough on injured reserve last Wednesday, so he is finished for the year, but coach Kellen Moore said Shough will be the starting quarterback again next season. The Saints also signed a center, Seth McLaughlin, who had been with Detroit. Chase Young, who rushes the passer for the Saints, was picked for the Pro Bowl last Wednesday. He has 10 sacks this year. The team put out its last injury report on Friday. Audric Estime is listed as questionable because he has been sick all week and only did light work. Everybody else is clear to play. Alvin Kamara, Barion Brown, who has a sore knee, David Edwards, who has a sore elbow, and Anfernee Jennings, who has a sore hamstring, all practiced all the way Friday. Atlanta is starting Daniel Jones at quarterback. He is the fourth quarterback they have used this season, and this is only his second start. Atlanta's best receiver, Drake London, is over his head injury and practiced all the way Friday, and their running back Bijan Robinson did too. Atlanta will be without one of its pass rushers, Zach Harrison, who has a sore knee. After Atlanta the Saints have one more game. Tampa Bay comes to the Superdome the weekend after, but the league has not set the day and time yet. Chris Myers, Mark Schlereth and Jennifer Hale will call Sunday's game on television. One more thing: Jahri Evans, who played guard for the Saints from 2006 to 2016 and won the Super Bowl with them, is again one of fifteen people still in the running for the Pro Football Hall of Fame. That class is named on February 13."
       },
       "lastGame": {
         "result": "W",
@@ -30,13 +30,13 @@
       },
       "news": [
         {
-          "id": "679985f23a46",
+          "id": "decb14f33563",
           "teamId": "saints",
-          "headline": "Tyler Shough's season is over",
-          "summary": "The Saints put quarterback Tyler Shough on injured reserve on Wednesday, so he will not play again this year. His right shoulder is hurt, and Spencer Rattler will start the last two games.",
-          "date": "2026-12-30",
+          "headline": "Audric Estime is the only Saint who might miss Sunday",
+          "summary": "The team's last injury report before the Atlanta game lists running back Audric Estime as questionable because he has been sick all week. Everybody else is clear, including Alvin Kamara, Barion Brown, David Edwards and Anfernee Jennings, who all practiced all the way on Friday.",
+          "date": "2027-01-01",
           "source": "New Orleans Saints",
-          "url": "https://www.neworleanssaints.com/news/seth-mclaughlin-tyler-shough-saints-roster-moves-transaction-alert-12-30-2026"
+          "url": "https://www.neworleanssaints.com/news/injury-report-atlanta-falcons-vs-new-orleans-saints-2026-nfl-week-17-friday"
         },
         {
           "id": "3761d98b175a",
@@ -74,6 +74,15 @@
       },
       "news": [
         {
+          "id": "cec4d9b81695",
+          "teamId": "florida",
+          "headline": "Jon Sumrall says he would make the same call again",
+          "summary": "With Florida ahead 18-15 and 2:13 left, Sumrall chose to run the ball on fourth down and one yard to go instead of punting, and London Montgomery was stopped for a two-yard loss. Nebraska scored the winning touchdown a minute later, and Sumrall said afterward, \"I regret the outcome of it. I don't regret the decision.\"",
+          "date": "2027-01-01",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/florida-hc-jon-sumrall-blunt-135346876.html"
+        },
+        {
           "id": "a5a2bffed458",
           "teamId": "florida",
           "headline": "Nebraska beats Florida 22-18 in the ReliaQuest Bowl",
@@ -87,15 +96,6 @@
           "teamId": "florida",
           "headline": "Myles Graham finishes the season with 104 tackles",
           "summary": "Graham needed two tackles to reach 100 for the year and made six in the bowl game. He went into the game with 98.",
-          "date": "2026-12-31",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874429"
-        },
-        {
-          "id": "23e7423abfc9",
-          "teamId": "florida",
-          "headline": "Duke Clark runs for 90 yards in his hometown",
-          "summary": "Clark started in place of Jadan Baugh and ran 13 times for 90 yards, including a 6-yard touchdown that put Florida ahead 7-3. He grew up in Tampa and played his high school football there.",
           "date": "2026-12-31",
           "source": "ESPN",
           "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874429"

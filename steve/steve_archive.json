@@ -7,6 +7,33 @@
   },
   "items": [
     {
+      "id": "45326391cea4",
+      "teamId": "texas",
+      "headline": "Colin Simmons says his ankle feels great again",
+      "summary": "The Texas pass rusher hurt his ankle on October 17 and missed two games, and he said Thursday he is as close to healthy as he has been since. He has 10 and a half sacks this season.",
+      "date": "2026-12-31",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50930899/arch-manning-avoids-future-talk-says-texas-ready-rai"
+    },
+    {
+      "id": "23e7423abfc9",
+      "teamId": "florida",
+      "headline": "Duke Clark runs for 90 yards in his hometown",
+      "summary": "Clark started in place of Jadan Baugh and ran 13 times for 90 yards, including a 6-yard touchdown that put Florida ahead 7-3. He grew up in Tampa and played his high school football there.",
+      "date": "2026-12-31",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874429"
+    },
+    {
+      "id": "679985f23a46",
+      "teamId": "saints",
+      "headline": "Tyler Shough's season is over",
+      "summary": "The Saints put quarterback Tyler Shough on injured reserve on Wednesday, so he will not play again this year. His right shoulder is hurt, and Spencer Rattler will start the last two games.",
+      "date": "2026-12-30",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/seth-mclaughlin-tyler-shough-saints-roster-moves-transaction-alert-12-30-2026"
+    },
+    {
       "id": "896d1f76f4a6",
       "teamId": "texas",
       "headline": "The Rose Bowl will be played in the rain",
@@ -4478,33 +4505,6 @@
       "date": "2026-09-27",
       "source": "Saints On SI",
       "url": "https://www.si.com/nfl/saints/onsi/saints-raiders-announce-inactives-vegas-tight-end-to-start-01m3j5yzc4z3"
-    },
-    {
-      "id": "86066cc43421",
-      "teamId": "tulane",
-      "headline": "Tulane wins the Battle for the Bell 24-21",
-      "summary": "Maurice Turner ran for 200 yards Saturday at Yulman Stadium, and his 74-yard touchdown run with 5:26 left put Tulane ahead. TJ Smith then blocked a Southern Miss field goal to save the win for coach Will Hall against his old team.",
-      "date": "2026-09-26",
-      "source": "Fox 8 (WVUE)",
-      "url": "https://www.fox8live.com/2026/09/27/maurice-turner-rushes-200-yards-2-tds-tulane-survives-southern-miss-24-21/"
-    },
-    {
-      "id": "e3540655e07b",
-      "teamId": "texas",
-      "headline": "Texas holds off Tennessee 20-17",
-      "summary": "Raleek Brown ran for two touchdowns Saturday in Knoxville, and his 4-yard run with 5:41 left was the one that won it. Colin Simmons had five sacks to tie the Texas record, and the Longhorns are 4-0.",
-      "date": "2026-09-26",
-      "source": "Associated Press",
-      "url": "https://www.ksat.com/sports/2026/09/26/colin-simmons-ties-program-record-with-5-sacks-as-no-1-texas-beats-no-14-tennessee-20-17/"
-    },
-    {
-      "id": "84cf7a5d549a",
-      "teamId": "iup",
-      "headline": "IUP wins a five-set thriller at Clarion",
-      "summary": "The Crimson Hawks won 25-19, 19-25, 23-25, 25-22, 15-9 on Saturday afternoon for their tenth win in a row. Delaney Concannon had 17 kills and 18 digs, and IUP is 11-3 and unbeaten in the conference.",
-      "date": "2026-09-26",
-      "source": "Clarion Athletics",
-      "url": "https://clariongoldeneagles.com/boxscore.aspx?id=12635&path=wvball"
     }
   ]
 }

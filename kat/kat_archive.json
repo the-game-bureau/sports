@@ -7,6 +7,24 @@
   },
   "items": [
     {
+      "id": "23e7423abfc9",
+      "teamId": "florida",
+      "headline": "Duke Clark runs for 90 yards in his hometown",
+      "summary": "Clark started in place of Jadan Baugh and ran 13 times for 90 yards, including a 6-yard touchdown that put Florida ahead 7-3. He grew up in Tampa and played his high school football there.",
+      "date": "2026-12-31",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874429"
+    },
+    {
+      "id": "679985f23a46",
+      "teamId": "saints",
+      "headline": "Tyler Shough's season is over",
+      "summary": "The Saints put quarterback Tyler Shough on injured reserve on Wednesday, so he will not play again this year. His right shoulder is hurt, and Spencer Rattler will start the last two games.",
+      "date": "2026-12-30",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/seth-mclaughlin-tyler-shough-saints-roster-moves-transaction-alert-12-30-2026"
+    },
+    {
       "id": "4304cf9b59b7",
       "teamId": "saints",
       "headline": "Jahri Evans is a Hall of Fame finalist again",
@@ -4487,24 +4505,6 @@
       "date": "2026-09-03",
       "source": "Yahoo Sports",
       "url": "https://sports.yahoo.com/articles/where-college-gameday-week-location-110103472.html"
-    },
-    {
-      "id": "603a734f60d9",
-      "teamId": "florida",
-      "headline": "Florida's opener Saturday is sold out",
-      "summary": "Florida says every seat is taken for the Florida Atlantic game. It is the 19th home game in a row that has sold out.",
-      "date": "2026-09-03",
-      "source": "Florida Gators",
-      "url": "https://floridagators.com/news/2026/9/3/football-sold-out-florida-atlantic-game-marks-19th-straight-sellout-for-gators"
-    },
-    {
-      "id": "84324a250923",
-      "teamId": "saints",
-      "headline": "Saints let go of two hurt players",
-      "summary": "The Saints released running back Devin Neal and pass rusher Michael Heldman, who were both hurt in the preseason. The team paid them for their recovery time, and it can sign them again later.",
-      "date": "2026-09-03",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/saints-surprisingly-waive-two-players-215850908.html"
     }
   ]
 }

@@ -7,6 +7,24 @@
   },
   "items": [
     {
+      "id": "23e7423abfc9",
+      "teamId": "florida",
+      "headline": "Duke Clark runs for 90 yards in his hometown",
+      "summary": "Clark started in place of Jadan Baugh and ran 13 times for 90 yards, including a 6-yard touchdown that put Florida ahead 7-3. He grew up in Tampa and played his high school football there.",
+      "date": "2026-12-31",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874429"
+    },
+    {
+      "id": "679985f23a46",
+      "teamId": "saints",
+      "headline": "Tyler Shough's season is over",
+      "summary": "The Saints put quarterback Tyler Shough on injured reserve on Wednesday, so he will not play again this year. His right shoulder is hurt, and Spencer Rattler will start the last two games.",
+      "date": "2026-12-30",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/seth-mclaughlin-tyler-shough-saints-roster-moves-transaction-alert-12-30-2026"
+    },
+    {
       "id": "4304cf9b59b7",
       "teamId": "saints",
       "headline": "Jahri Evans is a Hall of Fame finalist again",
@@ -4487,24 +4505,6 @@
       "date": "2026-09-10",
       "source": "NBC Sports",
       "url": "https://www.nbcsports.com/college-football/news/sec-presidents-and-chancellors-meet-without-voting-on-lsus-membership"
-    },
-    {
-      "id": "7efaab37065a",
-      "teamId": "florida",
-      "headline": "Florida's game with Campbell is sold out",
-      "summary": "Every ticket is gone for Saturday afternoon's game in Gainesville. It is the 20th home game in a row the Gators have sold out.",
-      "date": "2026-09-10",
-      "source": "Florida Gators",
-      "url": "https://floridagators.com/news/2026/9/10/football-sold-out-campbell-game-marks-20th-straight-sellout-for-gators"
-    },
-    {
-      "id": "b79caae116ad",
-      "teamId": "florida",
-      "headline": "Florida will wear blue helmets Saturday",
-      "summary": "The Gators announced Thursday that they will wear blue helmets, orange jerseys and white pants against Campbell. They have not worn the blue helmets since 2020.",
-      "date": "2026-09-10",
-      "source": "Saturday Down South",
-      "url": "https://www.saturdaydownsouth.com/news/college-football/florida-to-debut-new-uniform-combo-for-saturdays-week-2-game/"
     }
   ]
 }
