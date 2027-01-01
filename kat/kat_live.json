@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in kat.json and are never touched.",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "teams": {
     "saints": {
       "record": "5-10",
@@ -18,7 +18,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play at Atlanta on Sunday, January 3, at noon our time on Channel 8. The Saints have won five games and lost ten. Atlanta has won four and lost eleven, and Tampa Bay beat the Falcons 26-9 on Sunday. Atlanta came to the Superdome back in October and won 45-24, so the Saints owe them one. New Orleans has won its last two games. On Sunday the Saints beat Arizona 41-16 at home in front of 70,076 people. Spencer Rattler completed 18 of his 27 passes for 293 yards and three touchdowns, to Juwan Johnson, Alvin Kamara and Chris Olave. Audric Estime ran for two touchdowns and 79 yards. The Saints took the ball away from Arizona four times. On Wednesday the team put quarterback Tyler Shough on injured reserve, so he is finished for the year and Spencer Rattler starts the last two games. The Saints also signed a center, Seth McLaughlin, who had been with Detroit. Chase Young, who rushes the passer for the Saints, was picked for the Pro Bowl on Wednesday. He has 10 sacks this year. At Thursday's practice Audric Estime was still out sick and did not work at all. Barion Brown, with a sore knee, and David Edwards, with a sore elbow, did light work. Anfernee Jennings, who has a sore hamstring, practiced all the way and looks ready. Alvin Kamara was given Wednesday off to rest. For Atlanta, their best receiver, Drake London, practiced all the way Thursday after a head injury, and their running back Bijan Robinson did too. After Atlanta the Saints have one more game. Tampa Bay comes to the Superdome the weekend after, but the league has not set the day and time yet. Chris Myers, Mark Schlereth and Jennifer Hale will call Sunday's game on television."
+        "note": "The Saints play at Atlanta on Sunday, January 3, at noon our time on Channel 8. The Saints have won five games and lost ten. Atlanta has won four and lost eleven, and Tampa Bay beat the Falcons 26-9 on Sunday. Atlanta came to the Superdome back in October and won 45-24, so the Saints owe them one. New Orleans has won its last two games. On Sunday the Saints beat Arizona 41-16 at home in front of 70,076 people. Spencer Rattler completed 18 of his 27 passes for 293 yards and three touchdowns, to Juwan Johnson, Alvin Kamara and Chris Olave. Audric Estime ran for two touchdowns and 79 yards. The Saints took the ball away from Arizona four times. On Wednesday the team put quarterback Tyler Shough on injured reserve, so he is finished for the year and Spencer Rattler starts the last two games. The Saints also signed a center, Seth McLaughlin, who had been with Detroit. Chase Young, who rushes the passer for the Saints, was picked for the Pro Bowl on Wednesday. He has 10 sacks this year. At Thursday's practice Audric Estime was still out sick and did not work at all. Barion Brown, with a sore knee, and David Edwards, with a sore elbow, did light work. Anfernee Jennings, who has a sore hamstring, practiced all the way and looks ready. Alvin Kamara was given Wednesday off to rest. For Atlanta, their best receiver, Drake London, practiced all the way Thursday after a head injury, and their running back Bijan Robinson did too. After Atlanta the Saints have one more game. Tampa Bay comes to the Superdome the weekend after, but the league has not set the day and time yet. Chris Myers, Mark Schlereth and Jennifer Hale will call Sunday's game on television. One more thing: Jahri Evans, who played guard for the Saints from 2006 to 2016 and won the Super Bowl with them, is again one of fifteen people still in the running for the Pro Football Hall of Fame. That class is named on February 13."
       },
       "lastGame": {
         "result": "W",
@@ -61,20 +61,8 @@
     "florida": {
       "record": "8-5",
       "nextGame": {
-        "homeAway": "neutral",
-        "opponent": "Nebraska Cornhuskers",
-        "date": "2026-12-31",
-        "utc": "2026-12-31T17:00Z",
-        "time": "11:00 AM",
-        "venue": "Raymond James Stadium",
-        "city": "Tampa, FL",
-        "tv": {
-          "name": "ESPN",
-          "logo": "images/espn.webp",
-          "url": "",
-          "note": "On YouTube TV"
-        },
-        "note": "Florida played this morning and lost. Nebraska beat the Gators 22-18 in the ReliaQuest Bowl in Tampa, Florida. Florida was ahead 18-8 early in the fourth quarter. Nebraska scored a touchdown with 3:13 left to make it 18-15, and then Anthony Colandrea threw a 35-yard touchdown pass to Quinn Clark with 1:16 left to put Nebraska in front. Florida got the ball back and drove to the Nebraska 32-yard line. Aaron Philo was hit there, the ball came loose, and Nebraska fell on it to end the game. Philo completed 23 of his 31 passes for 212 yards and ran for a touchdown, but he lost the ball twice. Duke Clark ran 13 times for 90 yards and scored Florida's first touchdown. He grew up in Tampa and played his high school football there. Myles Graham made six tackles and finished the season with 104. Jayden Woods did not get a sack, so he did not tie the Florida record. Freshman Will Griffin did not get into the game. Florida had won its last 133 games when leading by ten points or more in the fourth quarter. There were 49,487 people at Raymond James Stadium. The Gators finish the season with eight wins and five losses. Football starts again next fall."
+        "label": "Season over",
+        "note": "Florida's season is over. Nebraska beat the Gators 22-18 in the ReliaQuest Bowl in Tampa, Florida, on Thursday, December 31. Florida was ahead 18-8 early in the fourth quarter. Nebraska scored a touchdown with 3:13 left to make it 18-15, and then Anthony Colandrea threw a 35-yard touchdown pass to Quinn Clark with 1:16 left to put Nebraska in front. Florida got the ball back and drove to the Nebraska 32-yard line. Aaron Philo was hit there, the ball came loose, and Nebraska fell on it to end the game. Philo completed 23 of his 31 passes for 212 yards and ran for a touchdown, but he lost the ball twice. Duke Clark ran 13 times for 90 yards and scored Florida's first touchdown. He grew up in Tampa and played his high school football there. Myles Graham made six tackles and finished the season with 104. There were 49,487 people at Raymond James Stadium. The Gators finish Jon Sumrall's first season with eight wins and five losses. Football starts again next fall."
       },
       "lastGame": {
         "result": "L",

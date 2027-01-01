@@ -2,10 +2,28 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "896d1f76f4a6",
+      "teamId": "texas",
+      "headline": "The Rose Bowl will be played in the rain",
+      "summary": "Heavy rain is falling in California and there is a flood watch, but Rose Bowl officials said Tuesday night the game will still start on time Friday evening. They call it a rain-or-shine game and would only stop it for lightning or strong wind.",
+      "date": "2026-12-30",
+      "source": "Sports Illustrated",
+      "url": "https://www.si.com/college/texas/football/rose-bowl-confirms-texas-longhorns-vs-wake-forest-status-amid-flood-watch"
+    },
+    {
+      "id": "4304cf9b59b7",
+      "teamId": "saints",
+      "headline": "Jahri Evans is a Hall of Fame finalist again",
+      "summary": "Jahri Evans played guard for the Saints from 2006 to 2016 and won the Super Bowl with them. He is one of fifteen people still in the running for the Pro Football Hall of Fame, and the class will be named on February 13.",
+      "date": "2026-12-29",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/jahri-evans-pro-football-hall-of-fame-class-of-2027-finalists-fourth-consecutive-time-saints-guard"
+    },
     {
       "id": "8dc015d8644d",
       "teamId": "florida",
@@ -4487,24 +4505,6 @@
       "date": "2026-09-26",
       "source": "Clarion Athletics",
       "url": "https://clariongoldeneagles.com/boxscore.aspx?id=12635&path=wvball"
-    },
-    {
-      "id": "034f6e28f526",
-      "teamId": "florida",
-      "headline": "Florida runs over Ole Miss 52-28",
-      "summary": "Jadan Baugh ran for 142 yards and three touchdowns Saturday afternoon in Gainesville as Florida beat the fourth-ranked Rebels. The Gators are 4-0 for the first time since 2019.",
-      "date": "2026-09-26",
-      "source": "Associated Press",
-      "url": "https://www.ksat.com/sports/2026/09/26/jadan-baugh-and-no-21-florida-run-roughshod-over-4th-ranked-ole-miss-52-28/"
-    },
-    {
-      "id": "5cff9fb06f45",
-      "teamId": "saints",
-      "headline": "Saints add two receivers for Sunday",
-      "summary": "The Saints moved receivers Kevin Austin Jr. and Jalen Moreno-Cropper up from the practice squad Saturday so they can play against the Raiders. Barion Brown, one of the team's receivers, is out with an injury.",
-      "date": "2026-09-26",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/new-orleans-saints-roster-moves-announced-transactions-2026-nfl-week-3-elevations"
     }
   ]
 }

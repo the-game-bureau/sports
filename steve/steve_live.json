@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in steve.json and are never touched.",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "teams": {
     "tulane": {
       "record": "6-7",
@@ -49,20 +49,8 @@
     "florida": {
       "record": "8-5",
       "nextGame": {
-        "homeAway": "neutral",
-        "opponent": "Nebraska Cornhuskers",
-        "date": "2026-12-31",
-        "utc": "2026-12-31T17:00Z",
-        "time": "11:00 AM",
-        "venue": "Raymond James Stadium",
-        "city": "Tampa, FL",
-        "tv": {
-          "name": "ESPN",
-          "logo": "images/espn.webp",
-          "url": "",
-          "note": "On YouTube TV"
-        },
-        "note": "Florida played this morning and lost. Nebraska beat the Gators 22-18 in the ReliaQuest Bowl in Tampa, Florida. Florida was ahead 18-8 early in the fourth quarter. Nebraska scored a touchdown with 3:13 left to make it 18-15, and then Anthony Colandrea threw a 35-yard touchdown pass to Quinn Clark with 1:16 left to put Nebraska in front. Florida got the ball back and drove to the Nebraska 32-yard line. Aaron Philo was hit there, the ball came loose, and Nebraska fell on it to end the game. Philo completed 23 of his 31 passes for 212 yards and ran for a touchdown, but he lost the ball twice. Duke Clark ran 13 times for 90 yards and scored Florida's first touchdown. He grew up in Tampa and played his high school football there. Myles Graham made six tackles and finished the season with 104. Jayden Woods did not get a sack, so he did not tie the Florida record. Freshman Will Griffin did not get into the game. Florida had won its last 133 games when leading by ten points or more in the fourth quarter. There were 49,487 people at Raymond James Stadium. The Gators finish the season with eight wins and five losses. Football starts again next fall."
+        "label": "Season over",
+        "note": "Florida's season is over. Nebraska beat the Gators 22-18 in the ReliaQuest Bowl in Tampa, Florida, on Thursday, December 31. Florida was ahead 18-8 early in the fourth quarter. Nebraska scored a touchdown with 3:13 left to make it 18-15, and then Anthony Colandrea threw a 35-yard touchdown pass to Quinn Clark with 1:16 left to put Nebraska in front. Florida got the ball back and drove to the Nebraska 32-yard line. Aaron Philo was hit there, the ball came loose, and Nebraska fell on it to end the game. Philo completed 23 of his 31 passes for 212 yards and ran for a touchdown, but he lost the ball twice. Duke Clark ran 13 times for 90 yards and scored Florida's first touchdown. He grew up in Tampa and played his high school football there. Myles Graham made six tackles and finished the season with 104. There were 49,487 people at Raymond James Stadium. The Gators finish Jon Sumrall's first season with eight wins and five losses. Football starts again next fall."
       },
       "lastGame": {
         "result": "L",
@@ -118,7 +106,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "Texas plays Wake Forest in the Rose Bowl in Pasadena, California, on New Year's Day, Friday, January 1, at seven o'clock in the evening on ESPN. It is going to rain hard. The weather service has put parts of Southern California under its highest flood warning and says life-threatening flooding is expected, and two storms together could drop as much as ten inches of rain on the Pasadena area. Rose Bowl officials say the game still starts on time. They expect the worst of the weather to come outside the hours of the game, and they would only stop it for lightning or strong wind. It should be about 55 degrees at kickoff with steady rain and light wind. The Rose Parade that goes through Pasadena every New Year's Day morning was called off on Wednesday because of the storm. It is the first time in 138 years the parade has not gone ahead on New Year's Day. The people who run it hope to hold it on Saturday instead but have not said for sure. The football game is not affected and still starts Friday evening. Arch Manning said Thursday that the rain does not worry him, and that Texas practices with a wet ball every week. The team flew out to Los Angeles on Tuesday and will walk through on Thursday. Coach Steve Sarkisian called off the usual Rose Bowl week trips to Disneyland and the Santa Monica Pier so the players stay on football. Texas has won eleven games and lost three. Wake Forest has won twelve and lost one, the most wins that school has ever had, and it had last week off. This is Wake Forest's first Rose Bowl. Their coach, Jake Dickert, left this month to coach Michigan, and Wake Forest will not let him coach this game. Justin Kramer is running the team instead. The Longhorns will wear white helmets with a Rose Bowl sticker on the back and a burnt orange Texas script with a small red rose on the front. Two weeks ago Texas beat Boise State 44-18 at home in Austin in front of 101,150 people. Arch Manning threw for 248 yards and three touchdowns in that game, and all three went to Ryan Wingo. Derrek Cooper ran for 143 yards. The winner of the Rose Bowl plays again on January 14 for a place in the national title game, against the winner of Georgia and BYU. Bevo, the longhorn steer that stands on the sideline at Texas games, is making the trip to Pasadena with the team."
+        "note": "Texas plays Wake Forest in the Rose Bowl in Pasadena, California, tonight, New Year's Day, Friday, January 1, at seven o'clock in the evening on ESPN. It is going to rain hard. The weather service has put parts of Southern California under its highest flood warning and says life-threatening flooding is expected, and two storms together could drop as much as ten inches of rain on the Pasadena area. Rose Bowl officials say the game still starts on time. They expect the worst of the weather to come outside the hours of the game, and they would only stop it for lightning or strong wind. It should be about 55 degrees at kickoff with steady rain and light wind. The Rose Parade that goes through Pasadena every New Year's Day morning was called off because of the storm. It is the first time in 138 years the parade has not gone ahead on New Year's Day. It will now be held on Saturday morning instead, at eight o'clock out there, which is ten o'clock here, and every float, band and horse group will still take part. The football game is not affected and still starts Friday evening. Arch Manning said Thursday that the rain does not worry him, and that Texas practices with a wet ball every week. The team flew out to Los Angeles on Tuesday and walked through on Thursday. Coach Steve Sarkisian called off the usual Rose Bowl week trips to Disneyland and the Santa Monica Pier so the players stay on football. Texas has won eleven games and lost three. Wake Forest has won twelve and lost one, the most wins that school has ever had, and it had last week off. This is Wake Forest's first Rose Bowl. Their coach, Jake Dickert, left this month to coach Michigan, and Wake Forest will not let him coach this game. Justin Kramer is running the team instead. The Longhorns will wear white helmets with a Rose Bowl sticker on the back and a burnt orange Texas script with a small red rose on the front. Two weeks ago Texas beat Boise State 44-18 at home in Austin in front of 101,150 people. Arch Manning threw for 248 yards and three touchdowns in that game, and all three went to Ryan Wingo. Derrek Cooper ran for 143 yards. The winner of the Rose Bowl plays again on January 14 for a place in the national title game, against the winner of Georgia and BYU. Bevo, the longhorn steer that stands on the sideline at Texas games, is making the trip to Pasadena with the team."
       },
       "lastGame": {
         "result": "W",
@@ -148,13 +136,13 @@
           "url": "https://www.espn.com/college-football/story/_/id/50930899/arch-manning-avoids-future-talk-says-texas-ready-rai"
         },
         {
-          "id": "896d1f76f4a6",
+          "id": "e9371d3edb70",
           "teamId": "texas",
-          "headline": "The Rose Bowl will be played in the rain",
-          "summary": "Heavy rain is falling in California and there is a flood watch, but Rose Bowl officials said Tuesday night the game will still start on time Friday evening. They call it a rain-or-shine game and would only stop it for lightning or strong wind.",
-          "date": "2026-12-30",
-          "source": "Sports Illustrated",
-          "url": "https://www.si.com/college/texas/football/rose-bowl-confirms-texas-longhorns-vs-wake-forest-status-amid-flood-watch"
+          "headline": "The Rose Parade will be held Saturday morning",
+          "summary": "Pasadena called off the New Year's Day parade because of the storm, and the people who run it have now set it for Saturday, January 2, at eight o'clock in the morning out there, which is ten o'clock here. Every float, band and horse group will still take part.",
+          "date": "2026-12-31",
+          "source": "CBS News Los Angeles",
+          "url": "https://www.cbsnews.com/losangeles/news/postponed-rose-parade-saturday-jan-2-tournament-of-roses/"
         }
       ]
     },
@@ -174,7 +162,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Saints play at Atlanta on Sunday, January 3, at noon our time on Channel 8. The Saints have won five games and lost ten. Atlanta has won four and lost eleven, and Tampa Bay beat the Falcons 26-9 on Sunday. Atlanta came to the Superdome back in October and won 45-24, so the Saints owe them one. New Orleans has won its last two games. On Sunday the Saints beat Arizona 41-16 at home in front of 70,076 people. Spencer Rattler completed 18 of his 27 passes for 293 yards and three touchdowns, to Juwan Johnson, Alvin Kamara and Chris Olave. Audric Estime ran for two touchdowns and 79 yards. The Saints took the ball away from Arizona four times. On Wednesday the team put quarterback Tyler Shough on injured reserve, so he is finished for the year and Spencer Rattler starts the last two games. The Saints also signed a center, Seth McLaughlin, who had been with Detroit. Chase Young, who rushes the passer for the Saints, was picked for the Pro Bowl on Wednesday. He has 10 sacks this year. At Thursday's practice Audric Estime was still out sick and did not work at all. Barion Brown, with a sore knee, and David Edwards, with a sore elbow, did light work. Anfernee Jennings, who has a sore hamstring, practiced all the way and looks ready. Alvin Kamara was given Wednesday off to rest. For Atlanta, their best receiver, Drake London, practiced all the way Thursday after a head injury, and their running back Bijan Robinson did too. After Atlanta the Saints have one more game. Tampa Bay comes to the Superdome the weekend after, but the league has not set the day and time yet. Chris Myers, Mark Schlereth and Jennifer Hale will call Sunday's game on television."
+        "note": "The Saints play at Atlanta on Sunday, January 3, at noon our time on Channel 8. The Saints have won five games and lost ten. Atlanta has won four and lost eleven, and Tampa Bay beat the Falcons 26-9 on Sunday. Atlanta came to the Superdome back in October and won 45-24, so the Saints owe them one. New Orleans has won its last two games. On Sunday the Saints beat Arizona 41-16 at home in front of 70,076 people. Spencer Rattler completed 18 of his 27 passes for 293 yards and three touchdowns, to Juwan Johnson, Alvin Kamara and Chris Olave. Audric Estime ran for two touchdowns and 79 yards. The Saints took the ball away from Arizona four times. On Wednesday the team put quarterback Tyler Shough on injured reserve, so he is finished for the year and Spencer Rattler starts the last two games. The Saints also signed a center, Seth McLaughlin, who had been with Detroit. Chase Young, who rushes the passer for the Saints, was picked for the Pro Bowl on Wednesday. He has 10 sacks this year. At Thursday's practice Audric Estime was still out sick and did not work at all. Barion Brown, with a sore knee, and David Edwards, with a sore elbow, did light work. Anfernee Jennings, who has a sore hamstring, practiced all the way and looks ready. Alvin Kamara was given Wednesday off to rest. For Atlanta, their best receiver, Drake London, practiced all the way Thursday after a head injury, and their running back Bijan Robinson did too. After Atlanta the Saints have one more game. Tampa Bay comes to the Superdome the weekend after, but the league has not set the day and time yet. Chris Myers, Mark Schlereth and Jennifer Hale will call Sunday's game on television. One more thing: Jahri Evans, who played guard for the Saints from 2006 to 2016 and won the Super Bowl with them, is again one of fifteen people still in the running for the Pro Football Hall of Fame. That class is named on February 13."
       },
       "lastGame": {
         "result": "W",
@@ -235,6 +223,15 @@
       },
       "news": [
         {
+          "id": "8dfa2538ae82",
+          "teamId": "iup",
+          "headline": "Four IUP players honored for their schoolwork",
+          "summary": "Ellie Rauch, Charlotte Potvin, Jessica Neiman and Delaney Concannon were picked Tuesday for an academic all-district team that honors good grades and good play. Each of the four has a grade average above 3.8.",
+          "date": "2026-12-15",
+          "source": "IUP Athletics",
+          "url": "https://iupathletics.com/news/2026/12/15/womens-volleyball-four-iup-volleyball-standouts-earn-csc-academic-all-district-honors.aspx"
+        },
+        {
           "id": "04b25db28118",
           "teamId": "iup",
           "headline": "Peyton Belcher finishes the season with 34 kills",
@@ -251,15 +248,6 @@
           "date": "2026-12-03",
           "source": "Wayne State Athletics box score",
           "url": "https://wscwildcats.com/boxscore.aspx?id=6576"
-        },
-        {
-          "id": "8dfa2538ae82",
-          "teamId": "iup",
-          "headline": "Four IUP players honored for their schoolwork",
-          "summary": "Ellie Rauch, Charlotte Potvin, Jessica Neiman and Delaney Concannon were picked Tuesday for an academic all-district team that honors good grades and good play. Each of the four has a grade average above 3.8.",
-          "date": "2026-12-15",
-          "source": "IUP Athletics",
-          "url": "https://iupathletics.com/news/2026/12/15/womens-volleyball-four-iup-volleyball-standouts-earn-csc-academic-all-district-honors.aspx"
         }
       ]
     },

@@ -2,10 +2,19 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "The Game Bureau",
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "4304cf9b59b7",
+      "teamId": "saints",
+      "headline": "Jahri Evans is a Hall of Fame finalist again",
+      "summary": "Jahri Evans played guard for the Saints from 2006 to 2016 and won the Super Bowl with them. He is one of fifteen people still in the running for the Pro Football Hall of Fame, and the class will be named on February 13.",
+      "date": "2026-12-29",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/jahri-evans-pro-football-hall-of-fame-class-of-2027-finalists-fourth-consecutive-time-saints-guard"
+    },
     {
       "id": "8dc015d8644d",
       "teamId": "florida",
@@ -4496,15 +4505,6 @@
       "date": "2026-09-10",
       "source": "Saturday Down South",
       "url": "https://www.saturdaydownsouth.com/news/college-football/florida-to-debut-new-uniform-combo-for-saturdays-week-2-game/"
-    },
-    {
-      "id": "eccd52f7863b",
-      "teamId": "saints",
-      "headline": "Travis Etienne will play his first game for the Saints",
-      "summary": "Running back Travis Etienne sat out the preseason, so Sunday at Detroit will be his first game in a Saints uniform. He grew up in Jennings, Louisiana, and ran for more than 1,000 yards in three of his four seasons with Jacksonville.",
-      "date": "2026-09-10",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/sunday-is-feeding-day-for-new-orleans-saints-running-back-travis-etienne"
     }
   ]
 }

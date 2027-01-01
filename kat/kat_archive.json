@@ -2,10 +2,19 @@
   "meta": {
     "title": "Older Stories",
     "byline": "by Kevin Kolb",
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "note": "Stories that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "4304cf9b59b7",
+      "teamId": "saints",
+      "headline": "Jahri Evans is a Hall of Fame finalist again",
+      "summary": "Jahri Evans played guard for the Saints from 2006 to 2016 and won the Super Bowl with them. He is one of fifteen people still in the running for the Pro Football Hall of Fame, and the class will be named on February 13.",
+      "date": "2026-12-29",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/jahri-evans-pro-football-hall-of-fame-class-of-2027-finalists-fourth-consecutive-time-saints-guard"
+    },
     {
       "id": "8dc015d8644d",
       "teamId": "florida",
@@ -4496,15 +4505,6 @@
       "date": "2026-09-03",
       "source": "Yahoo Sports",
       "url": "https://sports.yahoo.com/articles/saints-surprisingly-waive-two-players-215850908.html"
-    },
-    {
-      "id": "bc9360ef102f",
-      "teamId": "lsu",
-      "headline": "LSU game sets a record for media passes",
-      "summary": "LSU told ESPN that Saturday night against Clemson is the most heavily covered game in Tiger Stadium history. More reporters and celebrities have passes than for any game before it.",
-      "date": "2026-09-02",
-      "source": "Saturday Down South",
-      "url": "https://www.saturdaydownsouth.com/news/college-football/lsu-confirms-clemson-season-opener-as-most-credentialed-game-in-tiger-stadium-history/"
     }
   ]
 }
