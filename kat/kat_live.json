@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in kat.json and are never touched.",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "teams": {
     "saints": {
       "record": "5-10",
@@ -74,6 +74,15 @@
       },
       "news": [
         {
+          "id": "25ac5c4d3be0",
+          "teamId": "florida",
+          "headline": "Four Florida players are leaving the team",
+          "summary": "Quarterback Tramell Jones Jr., cornerback Cormani McClain, pass rusher Kamran James and defensive lineman Jeremiah McCloud all said Friday they will look for another school. Players can start moving on Monday, and coach Jon Sumrall has said he expects more Gators to go.",
+          "date": "2027-01-01",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/florida-gators-see-4-talented-233942265.html"
+        },
+        {
           "id": "cec4d9b81695",
           "teamId": "florida",
           "headline": "Jon Sumrall says he would make the same call again",
@@ -90,15 +99,6 @@
           "date": "2026-12-31",
           "source": "ESPN",
           "url": "https://www.espn.com/college-football/story/_/id/50932218/cornhuskers-rally-late-top-gators-reliaquest-bowl"
-        },
-        {
-          "id": "4142d37da8f3",
-          "teamId": "florida",
-          "headline": "Myles Graham finishes the season with 104 tackles",
-          "summary": "Graham needed two tackles to reach 100 for the year and made six in the bowl game. He went into the game with 98.",
-          "date": "2026-12-31",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874429"
         }
       ]
     },
@@ -108,8 +108,8 @@
         "homeAway": "neutral",
         "opponent": "Iowa State Cyclones",
         "date": "2027-01-02",
-        "utc": "2027-01-03T00:30Z",
-        "time": "6:30 PM",
+        "utc": "2027-01-03T00:50Z",
+        "time": "6:50 PM",
         "venue": "Simmons Bank Liberty Stadium",
         "city": "Memphis, TN",
         "tv": {
@@ -118,7 +118,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "LSU has its bowl game. The Tigers play Iowa State in the Liberty Bowl in Memphis, Tennessee, on Saturday, January 2, at half past six in the evening on Channel 26. LSU won seven games and lost five, and Iowa State won six and lost six. It is Lane Kiffin's first bowl game as LSU's coach. This is only the third time LSU has played in the Liberty Bowl and the first since 1985, and the Tigers have never won it. They lost to Missouri 20-15 in 1978 and to Baylor 21-7 in 1985. Five LSU players are getting ready for the professional draft and will not play: tight end Trey'Dez Green, linebacker Whit Weeks, safety Ty Benefield, linebacker TJ Dottery and defensive end Princewill Umanmielen. Ten more are leaving to look for another school, among them running back Harlem Berry, safety Jhase Thomas and receiver Jayce Brown. Quarterback Sam Leavitt has been practicing and is expected to play. The coaching staff has changed too. Charlie Weis Jr., who ran the offense this season, is leaving to take the same job at Alabama, and Blake Baker, who ran the defense, left to coach Ohio State's defense. For this game Lane Kiffin's brother, Chris Kiffin, will call the defense and Joe Cox will call the offense. Next season Joe Judge and Joe Cox will both run the offense, and Daniel Da Prato will coach the kicking teams."
+        "note": "LSU has its bowl game today. The Tigers play Iowa State in the Liberty Bowl in Memphis, Tennessee, this evening at ten minutes before seven on Channel 26. The start was moved back twenty minutes on Friday because the Rose Bowl was pushed to Saturday afternoon. LSU won seven games and lost five, and Iowa State won six and lost six. It is Lane Kiffin's first bowl game as LSU's coach. This is only the third time LSU has played in the Liberty Bowl and the first since 1985, and the Tigers have never won it. They lost to Missouri 20-15 in 1978 and to Baylor 21-7 in 1985. Five LSU players are getting ready for the professional draft and will not play: tight end Trey'Dez Green, linebacker Whit Weeks, safety Ty Benefield, linebacker TJ Dottery and defensive end Princewill Umanmielen. Ten more are leaving to look for another school, among them running back Harlem Berry, safety Jhase Thomas and receiver Jayce Brown. Quarterback Sam Leavitt has been practicing and is expected to play. The coaching staff has changed too. Charlie Weis Jr., who ran the offense this season, is leaving to take the same job at Alabama, and Blake Baker, who ran the defense, left to coach Ohio State's defense. For this game Lane Kiffin's brother, Chris Kiffin, will call the defense and Joe Cox will call the offense. Next season Joe Judge and Joe Cox will both run the offense, and Daniel Da Prato will coach the kicking teams."
       },
       "lastGame": {
         "result": "W",
@@ -129,6 +129,15 @@
         "utc": "2026-11-28T17:45Z"
       },
       "news": [
+        {
+          "id": "b42c7b54aeaa",
+          "teamId": "lsu",
+          "headline": "LSU's bowl game will start twenty minutes later",
+          "summary": "The Liberty Bowl now kicks off at ten minutes before seven Saturday evening instead of half past six. The start was moved because the Rose Bowl was pushed back a day into Saturday afternoon.",
+          "date": "2027-01-01",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/lsu-iowa-state-liberty-bowl-215506593.html"
+        },
         {
           "id": "65fe6e7f7d8d",
           "teamId": "lsu",
@@ -146,15 +155,6 @@
           "date": "2026-12-24",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/college-football/articles/lsu-loses-starting-safety-jhase-201434569.html"
-        },
-        {
-          "id": "7c3c73164907",
-          "teamId": "lsu",
-          "headline": "Blake Baker leaves LSU to coach Ohio State's defense",
-          "summary": "Ohio State said on Friday that it has hired Blake Baker, the coach who ran LSU's defense. He is the second LSU coach this month to leave for another school.",
-          "date": "2026-12-18",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50818965/ohio-state-announces-blake-baker-new-defensive-coordinator"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "note": "Written by Personal Sports Page Bot. Everything here is replaced on every run. Team identity, colors, links, photos and hand-entered events live in steve.json and are never touched.",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "teams": {
     "tulane": {
       "record": "6-7",
@@ -62,6 +62,15 @@
       },
       "news": [
         {
+          "id": "25ac5c4d3be0",
+          "teamId": "florida",
+          "headline": "Four Florida players are leaving the team",
+          "summary": "Quarterback Tramell Jones Jr., cornerback Cormani McClain, pass rusher Kamran James and defensive lineman Jeremiah McCloud all said Friday they will look for another school. Players can start moving on Monday, and coach Jon Sumrall has said he expects more Gators to go.",
+          "date": "2027-01-01",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/florida-gators-see-4-talented-233942265.html"
+        },
+        {
           "id": "cec4d9b81695",
           "teamId": "florida",
           "headline": "Jon Sumrall says he would make the same call again",
@@ -78,15 +87,6 @@
           "date": "2026-12-31",
           "source": "ESPN",
           "url": "https://www.espn.com/college-football/story/_/id/50932218/cornhuskers-rally-late-top-gators-reliaquest-bowl"
-        },
-        {
-          "id": "4142d37da8f3",
-          "teamId": "florida",
-          "headline": "Myles Graham finishes the season with 104 tackles",
-          "summary": "Graham needed two tackles to reach 100 for the year and made six in the bowl game. He went into the game with 98.",
-          "date": "2026-12-31",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874429"
         }
       ]
     },
@@ -106,7 +106,7 @@
           "url": "",
           "note": "On YouTube TV"
         },
-        "note": "The Rose Bowl has been moved. Texas was supposed to play Wake Forest on Friday night, but the storm in California pushed the game back a day. Texas now plays Wake Forest in Pasadena, California, on Saturday, January 2, at three o'clock in the afternoon our time on Channel 26. It is the first time in the history of the Rose Bowl that the game itself has been put off because of weather. The storm dropped hours of heavy rain on the Pasadena area and flooded roads, and a tornado touched down nearby in Altadena on Friday morning. Another band of rain was due Friday afternoon, right about when the teams would have been warming up. Officials said moving the game was the responsible thing to do. The weather is supposed to be better on Saturday, with no rain expected during the day. Fans were told to hold on to their tickets. The Rose Parade, which was also called off on New Year's Day for the first time in 138 years, now goes through Pasadena on Saturday morning at eight o'clock out there, which is ten o'clock here. So the parade and the game are on the same day. The parade is on Channel 26 and Channel 6 Saturday morning, and the game is on Channel 26 that afternoon. Texas has won eleven games and lost three. Wake Forest has won twelve and lost one, the most wins that school has ever had, and it had last week off. This is Wake Forest's first Rose Bowl. Their coach, Jake Dickert, left this month to coach Michigan, and Wake Forest will not let him coach this game. Justin Kramer is running the team instead. Arch Manning said Thursday that the rain does not worry him, and that Texas practices with a wet ball every week. The team flew out to Los Angeles on Tuesday. Coach Steve Sarkisian called off the usual Rose Bowl week trips to Disneyland and the Santa Monica Pier so the players stay on football. The Longhorns will wear white helmets with a Rose Bowl sticker on the back and a burnt orange Texas script with a small red rose on the front. Two weeks ago Texas beat Boise State 44-18 at home in Austin in front of 101,150 people. Arch Manning threw for 248 yards and three touchdowns in that game, and all three went to Ryan Wingo. Derrek Cooper ran for 143 yards. The winner of the Rose Bowl plays again on January 14 for a place in the national title game, against the winner of Georgia and BYU. Bevo, the longhorn steer that stands on the sideline at Texas games, is making the trip to Pasadena with the team."
+        "note": "Texas plays Wake Forest in the Rose Bowl in Pasadena, California, today at three o'clock in the afternoon our time on Channel 26. The game was supposed to be played Friday night, but the storm out there pushed it back a day. It is the first time in the history of the Rose Bowl that the game itself has been put off because of weather. The storm dropped hours of heavy rain on the Pasadena area and flooded roads, a tornado touched down nearby in Altadena on Friday morning, and another band of rain was due Friday afternoon, right about when the teams would have been warming up. Officials said moving the game was the responsible thing to do. Saturday is supposed to be better, with no rain expected during the day. Fans were told to hold on to their tickets. The Rose Parade, which was also called off on New Year's Day for the first time in 138 years, goes through Pasadena this morning at eight o'clock out there, which is ten o'clock here. So the parade and the game are on the same day. The parade is on Channel 26 and Channel 6 this morning, and the game is on Channel 26 this afternoon. Texas has won eleven games and lost three. Wake Forest has won twelve and lost one, the most wins that school has ever had, and it had last week off. This is Wake Forest's first Rose Bowl. Their coach, Jake Dickert, left this month to coach Michigan, and Wake Forest will not let him coach this game. Justin Kramer is running the team instead. Arch Manning said Thursday that the rain does not worry him, and that Texas practices with a wet ball every week. The team flew out to Los Angeles on Tuesday. Coach Steve Sarkisian called off the usual Rose Bowl week trips to Disneyland and the Santa Monica Pier so the players stay on football. The Longhorns will wear white helmets with a Rose Bowl sticker on the back and a burnt orange Texas script with a small red rose on the front. Two weeks ago Texas beat Boise State 44-18 at home in Austin in front of 101,150 people. Arch Manning threw for 248 yards and three touchdowns in that game, and all three went to Ryan Wingo. Derrek Cooper ran for 143 yards. The winner of the Rose Bowl plays again on January 14 for a place in the national title game, against the winner of Georgia and BYU. Bevo, the longhorn steer that stands on the sideline at Texas games, made the trip to Pasadena with the team."
       },
       "lastGame": {
         "result": "W",

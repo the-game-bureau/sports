@@ -2,10 +2,28 @@
   "meta": {
     "title": "Archived Posts",
     "byline": "The Game Bureau",
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "note": "Posts that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "7c3c73164907",
+      "teamId": "lsu",
+      "headline": "Blake Baker leaves LSU to coach Ohio State's defense",
+      "summary": "Ohio State said on Friday that it has hired Blake Baker, the coach who ran LSU's defense. He is the second LSU coach this month to leave for another school.",
+      "date": "2026-12-18",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50818965/ohio-state-announces-blake-baker-new-defensive-coordinator"
+    },
+    {
+      "id": "4142d37da8f3",
+      "teamId": "florida",
+      "headline": "Myles Graham finishes the season with 104 tackles",
+      "summary": "Graham needed two tackles to reach 100 for the year and made six in the bowl game. He went into the game with 98.",
+      "date": "2026-12-31",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874429"
+    },
     {
       "id": "23e7423abfc9",
       "teamId": "florida",
@@ -4487,24 +4505,6 @@
       "date": "2026-09-11",
       "source": "New Orleans Saints",
       "url": "https://www.neworleanssaints.com/news/quarterback-tyler-shough-has-taken-lead-entering-his-second-season-with-new-orleans-saints"
-    },
-    {
-      "id": "d40aff98e770",
-      "teamId": "saints",
-      "headline": "Cam Jordan is out Sunday, Kamara is a maybe",
-      "summary": "The Saints ruled out Cam Jordan, tight end Oscar Delp and running back Audric Estime for Sunday's opener at Detroit. Alvin Kamara is listed as questionable after he practiced fully on Friday.",
-      "date": "2026-09-11",
-      "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/injury-report-detroit-lions-vs-new-orleans-saints-2026-nfl-week-1-friday"
-    },
-    {
-      "id": "753eeb321ecd",
-      "teamId": "lsu",
-      "headline": "SEC meets but takes no vote on LSU",
-      "summary": "The league's school presidents met by video call Thursday and did not vote on LSU's membership. The SEC said afterward only that the talks will keep going.",
-      "date": "2026-09-10",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/college-football/news/sec-presidents-and-chancellors-meet-without-voting-on-lsus-membership"
     }
   ]
 }

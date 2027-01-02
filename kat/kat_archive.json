@@ -2,10 +2,28 @@
   "meta": {
     "title": "Older Stories",
     "byline": "by Kevin Kolb",
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "note": "Stories that have rolled off the front of the report. Newest first."
   },
   "items": [
+    {
+      "id": "7c3c73164907",
+      "teamId": "lsu",
+      "headline": "Blake Baker leaves LSU to coach Ohio State's defense",
+      "summary": "Ohio State said on Friday that it has hired Blake Baker, the coach who ran LSU's defense. He is the second LSU coach this month to leave for another school.",
+      "date": "2026-12-18",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50818965/ohio-state-announces-blake-baker-new-defensive-coordinator"
+    },
+    {
+      "id": "4142d37da8f3",
+      "teamId": "florida",
+      "headline": "Myles Graham finishes the season with 104 tackles",
+      "summary": "Graham needed two tackles to reach 100 for the year and made six in the bowl game. He went into the game with 98.",
+      "date": "2026-12-31",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874429"
+    },
     {
       "id": "23e7423abfc9",
       "teamId": "florida",
@@ -4487,24 +4505,6 @@
       "date": "2026-09-03",
       "source": "NBC Sports",
       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/judge-grants-injunction-allowing-lsu-to-sign-former-nfl-players"
-    },
-    {
-      "id": "75b3972937d4",
-      "teamId": "lsu",
-      "headline": "SEC sues LSU and coach Lane Kiffin",
-      "summary": "The Southeastern Conference sued LSU and Lane Kiffin in federal court on Thursday. It says they ran a campaign to bring former pro players onto the roster, which conference rules do not allow.",
-      "date": "2026-09-03",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/college-football/news/sec-lawsuit-lsu-lane-kiffin-nfl-players/"
-    },
-    {
-      "id": "8294a3248886",
-      "teamId": "lsu",
-      "headline": "College GameDay comes to LSU on Saturday",
-      "summary": "ESPN's Saturday morning football show will broadcast from the LSU campus before the Clemson game. Louisiana singer Lainey Wilson will pick the games and perform.",
-      "date": "2026-09-03",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/articles/where-college-gameday-week-location-110103472.html"
     }
   ]
 }
